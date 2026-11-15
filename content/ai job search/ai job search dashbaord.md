@@ -2,6 +2,52 @@
 
 <!-- NEW DAY BLOCKS GO DIRECTLY BELOW THIS LINE (latest day on top). One "## Month, Date, Year" block per day, table sorted by Score descending. -->
 
+## November 15, 2026
+
+**Source:** LinkedIn jobs-guest (`linkedin-search` CLI): 25 keywords x 3 locations (remote / Hyderabad / Bengaluru) + freehire public API: India
+**Queries:** `policy writer` | `policy researcher` | `culture writer` | `film critic` | `editorial writer` | `opinion writer` | `thought leadership` | `tech journalist` | `research writer` | `tech policy reporter` | `technology policy correspondent` | `digital policy analyst` | `internet governance fellow` | `staff writer` | `tech policy` | `assistant editor` | `content policy analyst` | `trust and safety analyst` | `editorial technologist` | `columnist` | `opinion editor` | `science writer` | `copy editor` | `sub-editor` | `features writer`
+**Results:** 31 new unique cards after dedupe
+**Filter:** posted in last 24 hours (`--jobage 1`), title gate applied | scored 2026-11-15 (title-level triage, no postings fetched)
+
+Ranking: same framework as the older blocks - Tech 30 / Exp 25 / Behavioral 15 / Career 30, title-level triage (no full postings fetched). `✓` = Remote / Hyderabad / Bengaluru | `?` = city not stated, remote unconfirmed | `⚠` = other city, relocation likely. Ties broken by location preference, then newer posting.
+
+| # | Score | Verdict | Role | Company | Loc | Posted | Apply | Notes |
+| --- | ----- | ------- | ---- | ------- | --- | ------ | ---- | ----- |
+| 1 | 67 | Good Fit | Product Safety Policy Lead, Regulatory Intelligence, Safety, and Compliance | Amazon | ✓ Remote | Nov 14 | [Apply](https://in.linkedin.com/jobs/view/product-safety-policy-lead-regulatory-intelligence-safety-and-compliance-at-amazon-4455930083) | [li] policy/regulatory content-safety lane, direct fit; senior lead |
+| 2 | 64 | Good Fit | Associate-Digital Content Producer-Policy | EY | ✓ Remote | Nov 14 | [Apply](https://in.linkedin.com/jobs/view/associate-digital-content-producer-policy-at-ey-4481681726) | [li] policy content production, direct lane |
+| 3 | 63 | Good Fit | Content Editor (Remote) | Joblet-AI | ✓ Remote | Nov 15 | [Apply](https://in.linkedin.com/jobs/view/content-editor-remote-at-joblet-ai-4490211495) | [li] editor role, remote, editorial-ops fit |
+| 4 | 60 | Good Fit | Content Writer – Technology & AI | Spore N Sprouts | ✓ Remote | Nov 14 | [Apply](https://in.linkedin.com/jobs/view/content-writer-%E2%80%93-technology-ai-at-spore-n-sprouts-4491209029) | [li] tech/AI content, direct writing skills |
+| 5 | 59 | Moderate Fit | General Data Research Associate | Abdul Latif Jameel Poverty Action Lab | ⚠ New Delhi | Nov 14 | [Apply](https://www.naukri.com/job-listings-general-data-research-associate-abdul-latif-jameel-poverty-action-lab-new-delhi-2-to-7-years-121126502439?utm_source=freehire.me) | [fh] policy/development research; Delhi onsite |
+| 6 | 53 | Moderate Fit | District Reporters | Worldview Newsline | ✓ Remote | Nov 15 | [Apply](https://www.linkedin.com/jobs/view/4490221219) | [li] newsroom reporting, general news desk |
+| 7 | 53 | Moderate Fit | Developmental Editor - Children's & YA | Educart | ✓ Remote | Nov 15 | [Apply](https://in.linkedin.com/jobs/view/developmental-editor-children-s-ya-at-educart-4490208628) | [li] editorial desk, publishing house |
+| 8 | 51 | Moderate Fit | Technical Writer | Tata Consultancy Services | ✓ Remote | Nov 14 | [Apply](https://in.linkedin.com/jobs/view/technical-writer-at-tata-consultancy-services-4489877951) | [li] technical writing, IT services |
+| 9 | 50 | Moderate Fit | Research and Content Intern | ThinkMBA | ✓ Remote | Nov 15 | [Apply](https://in.linkedin.com/jobs/view/research-and-content-intern-at-thinkmba-4490213737) | [li] research + content, intern level |
+| 10 | 49 | Moderate Fit | Copywriting | Velocitta India | ✓ Remote | Nov 15 | [Apply](https://in.linkedin.com/jobs/view/copywriting-at-velocitta-india-4490221390) | [li] copywriting, agency |
+| 11 | 48 | Moderate Fit | Creative Copywriter – Digital & Integrated Campaigns (Agency Experience Mandatory) | Sociapa | ✓ Remote | Nov 14 | [Apply](https://in.linkedin.com/jobs/view/creative-copywriter-%E2%80%93-digital-integrated-campaigns-agency-experience-mandatory-at-sociapa-4491094280) | [li] agency copywriting, campaigns |
+| 12 | 48 | Moderate Fit | Academic Content Writer | Global Estudiar Solutions Private Limited | ✓ Remote | Nov 14 | [Apply](https://in.linkedin.com/jobs/view/academic-content-writer-at-global-estudiar-solutions-private-limited-4489363006) | [li] academic content writing |
+| 13 | 48 | Moderate Fit | Senior Staff Research Specialist | Nokia | ✓ Bengaluru | Nov 14 | [Apply](https://in.linkedin.com/jobs/view/senior-staff-research-specialist-at-nokia-4463474732) | [li] telecom research, domain overlap |
+| 14 | 46 | Moderate Fit | Copy Writer | Ditto Insurance | ✓ Bengaluru | Nov 14 | [Apply](https://in.linkedin.com/jobs/view/copy-writer-at-ditto-insurance-4490201102) | [li] copywriting, insurtech |
+| 15 | 45 | Moderate Fit | Screenplay Writer For Short Film and Creative Director | Sunflower Pictures | ✓ Remote | Nov 15 | [Apply](https://in.linkedin.com/jobs/view/screenplay-writer-for-short-film-and-creative-director-at-sunflower-pictures-4490200341) | [li] scriptwriting, film lane |
+| 16 | 43 | Weak Fit | Short Form Script Writer (Social Media) | Trainedbyyvs | ✓ Remote | Nov 14 | [Apply](https://in.linkedin.com/jobs/view/short-form-script-writer-social-media-at-trainedbyyvs-4489886505) | [li] social scriptwriting, off-lane |
+| 17 | 43 | Weak Fit | Viral Script Copywriter | Alikeu Marketing | ✓ Remote | Nov 14 | [Apply](https://in.linkedin.com/jobs/view/viral-script-copywriter-at-alikeu-marketing-4489893351) | [li] marketing script/copy |
+| 18 | 38 | Weak Fit | Senior Analyst, Investigation Operations | Circle | ✓ Bengaluru | Nov 14 | [Apply](https://in.linkedin.com/jobs/view/senior-analyst-investigation-operations-at-circle-4454105442) | [li] crypto investigations ops, off-lane |
+| 19 | 36 | Weak Fit | Video Editor | Kho Social | ✓ Remote | Nov 15 | [Apply](https://in.linkedin.com/jobs/view/video-editor-at-kho-social-4486717086) | [li] video editing craft |
+| 20 | 36 | Weak Fit | Video Editor | Magic Boo Animation Studio | ✓ Remote | Nov 15 | [Apply](https://in.linkedin.com/jobs/view/video-editor-at-magic-boo-animation-studio-4490224370) | [li] video editing, animation |
+| 21 | 36 | Weak Fit | Senior Video Editor | Headout | ✓ Bengaluru | Nov 15 | [Apply](https://in.linkedin.com/jobs/view/senior-video-editor-at-headout-4488317127) | [li] video editing, travel brand |
+| 22 | 35 | Weak Fit | Video Editor - Vijayawada | Technical Avengers Pvt Ltd | ✓ Remote | Nov 14 | [Apply](https://in.linkedin.com/jobs/view/video-editor-vijayawada-at-technical-avengers-pvt-ltd-4489352135) | [li] video editing, off-lane |
+| 23 | 35 | Weak Fit | Senior Business Analyst – Data Governance | Talentgigs | ✓ Hyderabad | Nov 15 | [Apply](https://in.linkedin.com/jobs/view/senior-business-analyst-%E2%80%93-data-governance-at-talentgigs-4490217607) | [li] data governance BA, ops side |
+| 24 | 34 | Weak Fit | Lead Video Editor | Headout | ✓ Bengaluru | Nov 15 | [Apply](https://in.linkedin.com/jobs/view/lead-video-editor-at-headout-4479984080) | [li] video editing lead, off-lane |
+| 25 | 33 | Weak Fit | Analyst/Senior Analyst - Compliance (Core and Advisory Reporting) | D. E. Shaw India Private Limited | ✓ Hyderabad | Nov 15 | [Apply](https://in.linkedin.com/jobs/view/analyst-senior-analyst-compliance-core-and-advisory-reporting-at-d-e-shaw-india-private-limited-4385766898) | [li] compliance reporting, finance ops |
+| 26 | 33 | Weak Fit | Compliance Analyst | Cohere Health | ✓ Hyderabad | Nov 14 | [Apply](https://in.linkedin.com/jobs/view/compliance-analyst-at-cohere-health-4474324089) | [li] healthcare compliance ops |
+| 27 | 33 | Weak Fit | Principal Program Manager, Enterprise AI Strategy & Governance | Synopsys Inc | ✓ Bengaluru | Nov 15 | [Apply](https://in.linkedin.com/jobs/view/principal-program-manager-enterprise-ai-strategy-governance-at-synopsys-inc-4457308308) | [li] AI governance but PM/seniority mismatch |
+| 28 | 30 | Weak Fit | Senior Data Analyst | Kwalee | ✓ Bengaluru | Nov 14 | [Apply](https://in.linkedin.com/jobs/view/senior-data-analyst-at-kwalee-4472593310) | [li] data analyst, gaming |
+| 29 | 30 | Weak Fit | AI Trust and Governance Architect | Infosys | ✓ Bengaluru | Nov 14 | [Apply](https://in.linkedin.com/jobs/view/ai-trust-and-governance-architect-at-infosys-4472563283) | [li] AI governance architect, engineering |
+| 30 | 30 | Weak Fit | Business Intelligence Analyst -Data Engineering | Medpace Clinical Research India | ⚠ Navi Mumbai | Nov 15 | [Apply](https://www.naukri.com/job-listings-business-intelligence-analyst-data-engineering-medpace-clinical-research-india-navi-mumbai-0-to-5-years-280126012563?utm_source=freehire.me) | [fh] BI/data engineering, mismatch |
+| 31 | 29 | Poor Fit | Data Entry Operator - Copy Writing, SEO Copywriting, Marketing Copy | KSB ENTERPRISE | ? India | Nov 14 | [Apply](https://www.shine.com/jobs/data-entry-operator-copy-writing-seo-copywriting-marketing-copy/ksb-enterprise/20082768?utm_source=freehire.me) | [fh] data entry ops, below level |
+
+**Snapshot:** 0 Strong | 4 Good | 11 Moderate | 15 Weak | 1 Poor (28 linkedin / 3 freehire - title-level triage, no postings fetched)
+**Top pick:** #1 Product Safety Policy Lead, Regulatory Intelligence, Safety, and Compliance, Amazon (67, ✓ Remote) - policy/regulatory content-safety lane, direct fit; senior lead
+
 ## November 14, 2026
 
 **Source:** LinkedIn jobs-guest (`linkedin-search` CLI): 25 keywords x 3 locations (remote / Hyderabad / Bengaluru) + freehire public API: India
