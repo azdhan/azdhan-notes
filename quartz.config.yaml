@@ -12,33 +12,37 @@ configuration:
     - private
     - templates
     - .obsidian
+  # Same colours as https://azdhan.is-cool.dev.
+  # These font names are only used to draw the social preview images.
+  # The page itself uses Verdana (set in quartz/styles/custom.scss).
   theme:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
+      title: Schibsted Grotesk
       header: Schibsted Grotesk
       body: Source Sans Pro
       code: IBM Plex Mono
     colors:
       lightMode:
-        light: "#faf8f8"
-        lightgray: "#e5e5e5"
-        gray: "#b8b8b8"
-        darkgray: "#4e4e4e"
-        dark: "#2b2b2b"
-        secondary: "#284b63"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
+        light: "#ffffff"
+        lightgray: "#8cc2dd"
+        gray: "#666666"
+        darkgray: "#000000"
+        dark: "#000000"
+        secondary: "#1155cc"
+        tertiary: "#1155cc"
+        highlight: rgba(140, 194, 221, 0.15)
         textHighlight: "#fff23688"
       darkMode:
-        light: "#161618"
-        lightgray: "#393639"
-        gray: "#646464"
-        darkgray: "#d4d4d4"
-        dark: "#ebebec"
-        secondary: "#7b97aa"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
+        light: "#000000"
+        lightgray: "#8cc2dd"
+        gray: "#999999"
+        darkgray: "#ffffff"
+        dark: "#ffffff"
+        secondary: "#6cb6ff"
+        tertiary: "#6cb6ff"
+        highlight: rgba(108, 182, 255, 0.15)
         textHighlight: "#b3aa0288"
 plugins:
   - source: github:quartz-community/created-modified-date

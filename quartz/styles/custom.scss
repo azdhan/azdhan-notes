@@ -1,3 +1,377 @@
 @use "./variables.scss" as *;
 
-// put your custom CSS here!
+/* ==========================================================================
+   The look of the personal site (https://azdhan.is-cool.dev).
+   One narrow column, Verdana, black on white, blue links with a light blue
+   underline, thin blue rules, small caps for the site name and the footer.
+   ========================================================================== */
+
+:root {
+  --width: 720px;
+  --line: #8cc2dd;
+  --code-bg: #f2f2f2;
+  --code-font: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* the blog uses Verdana everywhere */
+  --titleFont: Verdana, sans-serif !important;
+  --headerFont: Verdana, sans-serif !important;
+  --bodyFont: Verdana, sans-serif !important;
+  --codeFont: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace !important;
+}
+
+:root[saved-theme="dark"] {
+  --line: #8cc2dd;
+  --code-bg: #141414;
+}
+
+/* ---- page: one column, same width as the blog ---- */
+
+.page {
+  max-width: calc(var(--width) + 40px);
+}
+
+.page > #quartz-body {
+  display: block;
+  padding: 20px;
+}
+
+.page > #quartz-body > .sidebar.right {
+  display: none;
+}
+
+.page > #quartz-body > .center,
+.page > #quartz-body > footer {
+  max-width: 100%;
+  min-width: 0;
+  width: 100%;
+}
+
+body {
+  font-size: 1em;
+  line-height: 1.5;
+}
+
+/* ---- top bar: site name on the left, search and theme button on the right ---- */
+
+.sidebar.left {
+  position: static;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.6rem;
+  padding: 0 0 0.7rem;
+  margin: 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.sidebar.left .spacer,
+.sidebar.left .explorer,
+.sidebar.left .explorer-toggle,
+.sidebar.left .readermode {
+  display: none;
+}
+
+.sidebar.left .page-title {
+  margin: 0 auto 0 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  font-variant-caps: all-small-caps;
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+}
+
+.sidebar.left .page-title a {
+  color: var(--dark);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+/* search button: small round button, like the theme button */
+.sidebar.left .search {
+  margin: 0;
+  min-width: 0;
+  max-width: none;
+  flex: 0 0 auto;
+}
+
+.sidebar.left .search > .search-button {
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  border: 1px solid var(--dark);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: none;
+}
+
+.sidebar.left .search > .search-button > p {
+  display: none;
+}
+
+.sidebar.left .search > .search-button svg {
+  width: 1rem;
+  height: 1rem;
+  margin: 0;
+}
+
+.sidebar.left .search > .search-button .search-path {
+  stroke: var(--dark);
+}
+
+.sidebar.left .search > .search-button:hover {
+  background: var(--dark);
+}
+
+.sidebar.left .search > .search-button:hover .search-path {
+  stroke: var(--background, var(--light));
+}
+
+/* theme button: round, same as the blog */
+.sidebar.left .darkmode {
+  width: 2rem;
+  height: 2rem;
+  margin: 0;
+  padding: 0;
+  border: 1px solid var(--dark);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  background: none;
+}
+
+.sidebar.left .darkmode svg {
+  position: static;
+  width: 1rem;
+  height: 1rem;
+  fill: var(--dark);
+}
+
+.sidebar.left .darkmode:hover {
+  background: var(--dark);
+}
+
+.sidebar.left .darkmode:hover svg {
+  fill: var(--light);
+}
+
+/* in light mode show the moon, in dark mode show the sun (same as the blog) */
+.sidebar.left .darkmode > .nightIcon {
+  display: inline;
+}
+
+.sidebar.left .darkmode > .dayIcon {
+  display: none;
+}
+
+:root[saved-theme="dark"] .sidebar.left .darkmode > .nightIcon {
+  display: none;
+}
+
+:root[saved-theme="dark"] .sidebar.left .darkmode > .dayIcon {
+  display: inline;
+}
+
+/* ---- text ---- */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  letter-spacing: 0.02em;
+  color: var(--dark);
+}
+
+.page-header {
+  margin: 0.9rem 0 0;
+}
+
+.page-header h1,
+article > h1 {
+  font-size: 1.5rem;
+  margin: 0.3em 0 0.4em;
+}
+
+h2 {
+  font-size: 1.25rem;
+  margin: 1.1em 0 0.35em;
+}
+
+h3,
+h4,
+h5,
+h6 {
+  font-size: 1.05rem;
+  margin: 0.9em 0 0.3em;
+}
+
+p,
+li,
+td,
+th {
+  line-height: 1.55;
+}
+
+article p {
+  margin: 0.65em 0;
+}
+
+article ul,
+article ol {
+  margin: 0.65em 0;
+  padding-left: 1.4em;
+}
+
+article li {
+  margin: 0.2em 0;
+}
+
+a {
+  font-weight: 400;
+  color: var(--secondary);
+  text-decoration: underline;
+  text-decoration-color: var(--line);
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+
+a:hover {
+  color: var(--secondary);
+  text-decoration-thickness: 2px;
+}
+
+/* internal links look like normal links, not coloured boxes */
+a.internal,
+a.internal:hover {
+  background: none;
+  padding: 0;
+  border-radius: 0;
+  color: var(--secondary);
+  text-decoration: underline;
+  text-decoration-color: var(--line);
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+
+a.internal:hover {
+  text-decoration-thickness: 2px;
+}
+
+article a[role="anchor"],
+article h1 > a[role="anchor"],
+article h2 > a[role="anchor"],
+article h3 > a[role="anchor"] {
+  color: var(--gray);
+  background: none;
+}
+
+blockquote {
+  border-left: 1px solid var(--line);
+  padding-left: 20px;
+  margin: 0.8em 0;
+  font-style: italic;
+}
+
+hr {
+  height: 1px;
+  margin: 1.6rem auto;
+  border: 0;
+  background-color: var(--line);
+}
+
+code {
+  font-family: var(--code-font);
+  font-size: 0.9em;
+  background: var(--code-bg);
+  border-radius: 3px;
+  padding: 2px 3px;
+}
+
+pre {
+  font-family: var(--code-font);
+  background: var(--code-bg);
+  border: 0;
+  border-radius: 3px;
+  margin: 1rem 0;
+}
+
+pre > code {
+  background: none;
+  padding: 0;
+}
+
+img {
+  border-radius: 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  border-bottom: 1px solid var(--line);
+}
+
+tr {
+  border-bottom: 1px solid var(--line);
+}
+
+/* ---- small print: date, breadcrumbs, properties, footer ---- */
+
+.content-meta,
+time {
+  font-family: var(--code-font);
+  font-size: 15px;
+  color: var(--darkgray);
+}
+
+.breadcrumb-container,
+.breadcrumb-container a,
+.breadcrumb-element,
+.breadcrumb-element a {
+  font-size: 0.85em;
+  font-variant-caps: all-small-caps;
+  letter-spacing: 0.02em;
+  color: var(--secondary);
+}
+
+footer {
+  padding: 25px 0;
+  text-align: center;
+  font-variant-caps: all-small-caps;
+  letter-spacing: 0.02em;
+  color: var(--darkgray);
+}
+
+footer a {
+  color: var(--secondary);
+}
+
+/* tags read as plain small links, not chips */
+a.internal.tag-link {
+  background: none;
+  padding: 0;
+  border-radius: 0;
+}
+
+/* ---- phones ---- */
+
+@media all and ($mobile) {
+  .page > #quartz-body {
+    padding: 20px;
+  }
+
+  .sidebar.left {
+    padding-bottom: 0.7rem;
+  }
+
+  .sidebar.left .page-title {
+    font-size: 1.3rem;
+  }
+}
