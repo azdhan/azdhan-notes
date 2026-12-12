@@ -1,9 +1,9 @@
 @use "./variables.scss" as *;
 
 /* ==========================================================================
-   The look of the personal site (https://azdhan.is-cool.dev).
-   One narrow column, Verdana, black on white, blue links with a light blue
-   underline, thin blue rules, small caps for the site name and the footer.
+   The look of the personal site (https://azdhan.is-cool.dev),
+   with the notes panels kept: note tree on the left, graph and backlinks
+   on the right.
    ========================================================================== */
 
 :root {
@@ -24,26 +24,14 @@
   --code-bg: #141414;
 }
 
-/* ---- page: one column, same width as the blog ---- */
+/* ---- page: reading column 720px, two narrow side panels ---- */
 
 .page {
-  max-width: calc(var(--width) + 40px);
+  max-width: calc(var(--width) + 520px);
 }
 
 .page > #quartz-body {
-  display: block;
-  padding: 20px;
-}
-
-.page > #quartz-body > .sidebar.right {
-  display: none;
-}
-
-.page > #quartz-body > .center,
-.page > #quartz-body > footer {
-  max-width: 100%;
-  min-width: 0;
-  width: 100%;
+  padding: 0 20px;
 }
 
 body {
@@ -51,52 +39,42 @@ body {
   line-height: 1.5;
 }
 
-/* ---- top bar: site name on the left, search and theme button on the right ---- */
+/* ---- side panels ---- */
 
-.sidebar.left {
-  position: static;
-  height: auto;
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  justify-content: flex-end;
-  gap: 0.6rem;
-  padding: 0 0 0.7rem;
+.sidebar {
+  padding: 2rem 1.2rem 2rem 0;
+  gap: 1.2rem;
+}
+
+.sidebar.right {
+  padding: 2rem 0 2rem 1.2rem;
+}
+
+/* ---- site name ---- */
+
+.page-title {
   margin: 0;
-  border-bottom: 1px solid var(--line);
-}
-
-.sidebar.left .spacer,
-.sidebar.left .explorer,
-.sidebar.left .explorer-toggle,
-.sidebar.left .readermode {
-  display: none;
-}
-
-.sidebar.left .page-title {
-  margin: 0 auto 0 0;
-  font-size: 1.5rem;
+  font-size: 1.15rem;
   font-weight: 700;
   font-variant-caps: all-small-caps;
   letter-spacing: 0.02em;
   line-height: 1.2;
 }
 
-.sidebar.left .page-title a {
+.page-title a {
   color: var(--dark);
   text-decoration: none;
   font-weight: 700;
 }
 
-/* search button: small round button, like the theme button */
-.sidebar.left .search {
+/* search and theme buttons: small round buttons, like the blog */
+.search {
   margin: 0;
   min-width: 0;
   max-width: none;
-  flex: 0 0 auto;
 }
 
-.sidebar.left .search > .search-button {
+.search > .search-button {
   width: 2rem;
   height: 2rem;
   padding: 0;
@@ -107,30 +85,29 @@ body {
   background: none;
 }
 
-.sidebar.left .search > .search-button > p {
+.search > .search-button > p {
   display: none;
 }
 
-.sidebar.left .search > .search-button svg {
+.search > .search-button svg {
   width: 1rem;
   height: 1rem;
   margin: 0;
 }
 
-.sidebar.left .search > .search-button .search-path {
+.search > .search-button .search-path {
   stroke: var(--dark);
 }
 
-.sidebar.left .search > .search-button:hover {
+.search > .search-button:hover {
   background: var(--dark);
 }
 
-.sidebar.left .search > .search-button:hover .search-path {
-  stroke: var(--background, var(--light));
+.search > .search-button:hover .search-path {
+  stroke: var(--light);
 }
 
-/* theme button: round, same as the blog */
-.sidebar.left .darkmode {
+.darkmode {
   width: 2rem;
   height: 2rem;
   margin: 0;
@@ -143,36 +120,100 @@ body {
   background: none;
 }
 
-.sidebar.left .darkmode svg {
+.darkmode svg {
   position: static;
   width: 1rem;
   height: 1rem;
   fill: var(--dark);
 }
 
-.sidebar.left .darkmode:hover {
+.darkmode:hover {
   background: var(--dark);
 }
 
-.sidebar.left .darkmode:hover svg {
+.darkmode:hover svg {
   fill: var(--light);
 }
 
 /* in light mode show the moon, in dark mode show the sun (same as the blog) */
-.sidebar.left .darkmode > .nightIcon {
+.darkmode > .nightIcon {
   display: inline;
 }
 
-.sidebar.left .darkmode > .dayIcon {
+.darkmode > .dayIcon {
   display: none;
 }
 
-:root[saved-theme="dark"] .sidebar.left .darkmode > .nightIcon {
+:root[saved-theme="dark"] .darkmode > .nightIcon {
   display: none;
 }
 
-:root[saved-theme="dark"] .sidebar.left .darkmode > .dayIcon {
+:root[saved-theme="dark"] .darkmode > .dayIcon {
   display: inline;
+}
+
+/* ---- left panel: file tree ---- */
+
+.sidebar.left .explorer {
+  font-size: 0.9rem;
+}
+
+.explorer .folder-title,
+.explorer .title-button {
+  font-variant-caps: all-small-caps;
+  letter-spacing: 0.02em;
+}
+
+.explorer button {
+  color: var(--darkgray);
+}
+
+.explorer .nav-file-title,
+.explorer a {
+  color: var(--secondary);
+}
+
+/* ---- right panel: graph, table of contents, backlinks, tags ---- */
+
+.sidebar.right h3,
+.sidebar.right h4,
+.sidebar.right .graph-outer > h3,
+.sidebar.right .backlinks > h3,
+.sidebar.right .toc > h3 {
+  font-variant-caps: all-small-caps;
+  letter-spacing: 0.02em;
+  font-size: 1rem;
+  margin: 0 0 0.4rem;
+}
+
+.sidebar.right a {
+  color: var(--secondary);
+  text-decoration: underline;
+  text-decoration-color: var(--line);
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+
+.sidebar.right a:hover {
+  text-decoration-thickness: 2px;
+}
+
+.sidebar.right .graph > .graph-outer {
+  border: 1px solid var(--line);
+  border-radius: 3px;
+}
+
+.toc-content,
+.backlinks {
+  font-size: 0.9rem;
+}
+
+.toc .depth-2 {
+  padding-left: 0.8rem;
+}
+
+.toc .depth-3 {
+  padding-left: 1.6rem;
 }
 
 /* ---- text ---- */
@@ -322,7 +363,7 @@ tr {
   border-bottom: 1px solid var(--line);
 }
 
-/* ---- small print: date, breadcrumbs, properties, footer ---- */
+/* ---- small print: date, breadcrumbs, footer ---- */
 
 .content-meta,
 time {
@@ -353,25 +394,24 @@ footer a {
   color: var(--secondary);
 }
 
-/* tags read as plain small links, not chips */
 a.internal.tag-link {
   background: none;
   padding: 0;
   border-radius: 0;
 }
 
-/* ---- phones ---- */
+/* ---- phones: panels stack, reading column fills the screen ---- */
 
 @media all and ($mobile) {
   .page > #quartz-body {
     padding: 20px;
   }
 
-  .sidebar.left {
-    padding-bottom: 0.7rem;
+  .sidebar {
+    padding: 0;
   }
 
-  .sidebar.left .page-title {
+  .page-title {
     font-size: 1.3rem;
   }
 }
