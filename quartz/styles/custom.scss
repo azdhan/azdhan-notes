@@ -400,6 +400,124 @@ a.internal.tag-link {
   border-radius: 0;
 }
 
+/* ---- search: plain panel, thin rules, blue links (like the blog) ---- */
+
+.search > .search-container {
+  background: var(--light);
+  backdrop-filter: none;
+}
+
+.search > .search-container > .search-space {
+  width: min(720px, 92%);
+}
+
+.search > .search-container > .search-space > .search-bar {
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  box-shadow: none;
+  background: none;
+  font-family: var(--bodyFont);
+  font-size: 1.2rem;
+  color: var(--dark);
+  padding: 0.4rem 0;
+  margin-bottom: 0;
+}
+
+.search > .search-container > .search-space > .ghost-text {
+  padding: 0.4rem 0;
+  font-size: 1.2rem;
+}
+
+.search > .search-container > .search-space > .search-layout {
+  border: 0;
+  border-top: 1px solid var(--line);
+  border-radius: 0;
+  box-shadow: none;
+  background: none;
+  margin-top: 0.8rem;
+  margin-bottom: 0;
+}
+
+.search > .search-container > .search-space > .search-layout > div {
+  border-radius: 0;
+  box-shadow: none;
+  background: none;
+}
+
+/* no preview pane: the result list uses the full width, with no side border */
+.search > .search-container > .search-space > .search-layout[data-preview="false"] > .results-container {
+  flex: 1 1 100%;
+  height: auto;
+  max-height: calc(80vh - 12vh);
+  border-right: 0 !important;
+}
+
+.search > .search-container > .search-space > .search-layout > .results-container .result-card {
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  background: none;
+}
+
+.search > .search-container > .search-space > .search-layout > .results-container .result-card:hover,
+.search > .search-container > .search-space > .search-layout > .results-container .result-card:focus,
+.search > .search-container > .search-space > .search-layout > .results-container .result-card.focus {
+  background: none;
+}
+
+.search > .search-container > .search-space > .search-layout > .results-container .result-card > h3 {
+  color: var(--secondary);
+  font-size: 1.05rem;
+  font-weight: 400;
+  text-decoration: underline;
+  text-decoration-color: var(--line);
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+
+.search > .search-container > .search-space > .search-layout > .results-container .result-card:hover > h3,
+.search > .search-container > .search-space > .search-layout > .results-container .result-card.focus > h3 {
+  text-decoration-thickness: 2px;
+}
+
+.search > .search-container > .search-space > .search-layout > .results-container .result-card > p {
+  color: var(--darkgray);
+  font-size: 0.9em;
+}
+
+.search > .search-container > .search-space > .search-layout > .results-container .result-card > ul > li > p {
+  background: none;
+  border-radius: 0;
+  padding: 0;
+  font-weight: 400;
+  font-size: 0.85rem;
+  color: var(--secondary);
+}
+
+.search > .search-container > .search-space > .search-layout > .preview-container {
+  border-left: 1px solid var(--line);
+  padding: 0 1.5rem;
+}
+
+.search > .search-container > .search-space > .search-layout .highlight,
+.search-scroll-target {
+  background: none;
+  border-radius: 0;
+}
+
+.search > .search-container > .search-space > .search-layout .highlight {
+  text-decoration: underline;
+  text-decoration-color: var(--line);
+  text-underline-offset: 3px;
+}
+
+.search > .search-container > .search-space > .tag-suggestions {
+  border: 1px solid var(--line);
+  border-radius: 0;
+  box-shadow: none;
+}
+
 /* ---- phones: panels stack, reading column fills the screen ---- */
 
 @media all and ($mobile) {

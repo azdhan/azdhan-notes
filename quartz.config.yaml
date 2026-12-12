@@ -168,6 +168,8 @@ plugins:
       priority: 10
   - source: github:quartz-community/search
     enabled: true
+    options:
+      enablePreview: false
     layout:
       position: left
       priority: 20
@@ -226,11 +228,7 @@ plugins:
       position: afterBody
       priority: 10
   - source: github:quartz-community/footer
-    enabled: true
-    options:
-      links:
-        GitHub: https://github.com/jackyzha0/quartz
-        Discord Community: https://discord.gg/cRFFHYye7t
+    enabled: false
   - source: github:quartz-community/recent-notes
     enabled: false
   - source: github:quartz-community/spacer
