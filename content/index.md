@@ -5,13 +5,13 @@
  
 follow what i'm watching and reading here:   [letterboxd](https://letterboxd.com/AzdhanBasha/)  |  [serializd](https://www.serializd.com/user/Azdhanbasha/profile)  |  [story graph](https://app.thestorygraph.com/profile/azdhan2k)  
 
-[[knowledge board]]
+[[wiki of azdhan's digital garden|the full index of my notes]]
 
 --- 
 ### somethings for you to explore
 - [[fellowships and scholarships (and some jobs) -- active and archived]]
 - [[tools and apps that i have vibe coded]]
-- [[tech tools that makes my life easier]]
+	- [[Tech tools that makes my life easier]]
 	- [[prompts that make my life easier and work faster]]
 - [[ideas that i want to build  (feel free to steal)]]
 - [[links for cinema and books  (piracy)]]
