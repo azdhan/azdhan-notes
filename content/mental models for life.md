@@ -44,4 +44,8 @@ you arrive at their best weekend and expect the best days feven from the rainy w
 - see the people fully for waht they are
 - but, once you stop being a tourist you start begin to see the seasons change and you adapt it. but, each adapt means that they are each compromise? this again conects with the idea discussed in [[mating in captivity notes]]
 - there is nothing wrong in calling out the behaviour of the partner rather than understanding/accepting all the time. how do we develop then? 
- 
+
+
+
+# explore later
+- 10 [here](https://x.com/Humanoholic/status/2122197962332020872)

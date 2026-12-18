@@ -5,6 +5,7 @@
 # latest discoveries 
 1. [, Sheila Chandra](https://open.spotify.com/playlist/37i9dQZF1DZ06evO4hFT5T) - [Moonsung](https://open.spotify.com/album/6USFyxlYUbd368ffqsYt2H?si=kx1qkJFbS6Gjm14CrdFKBA) | 
 2. [lava lamp](https://open.spotify.com/playlist/37i9dQZF1DWWtqHeytOZ8f?si=JNArXCFkTqyPfEmTCIn8gg)
+3. some telugu [indie](https://www.instagram.com/reel/DgffjRCRSsj/?cnvx=NTc4MTIwNjQ2YQ==)
 [[radio garden discoveries]]
 
 [[gulzar and music]]
@@ -37,3 +38,9 @@
 	2. [this](https://www.youtube.com/watch?v=MWjaK_nW72E) ghazal bit in dhurandhar, which i heard earlier is also good. 
 	3. aditya dhar [interview](https://www.youtube.com/watch?v=X2HtlLgU2Z0) on SWA, pakistan professor interview with [theprint](https://x.com/ShekharGupta/status/2000842325464113222?s=20)
 2. SANDEEP REDDY VANGA: [jamal jamaalo original song](https://www.youtube.com/watch?v=TrB6JCnawaU&list=RDTrB6JCnawaU&start_radio=1&pp=oAcB), there was one [article](https://ajammc.com/2024/07/20/jamal-kudu-iran-india/) on the orgins too. 
+
+
+# discovered and liked: 
+## telugu indie 
+- [telusa - acoustic version • ananya, RKmadeIT](https://open.spotify.com/artist/44c9Q8uuQtb7BXQO4Um7Zc)
+- [Aa Vaalu Kallu • Manoj Sharma Kuchi](https://open.spotify.com/album/6Y6Dqa4tiMMKaJ8Bl7ggL8) 

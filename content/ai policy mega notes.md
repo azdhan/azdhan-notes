@@ -23,4 +23,4 @@ intends to put export controls over the ai models, but not for APIs \ [press rel
 
 ## reports and studies 
 1. # International AI Safety Report 2026 - [link](https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026)
-2. 
+2. [Frontiers-of-privacy-defending-digital-rights-in-the-age-of-AI-part-1-cover](https://www.accessnow.org/wp-content/uploads/2026/12/Frontiers-of-privacy-defending-digital-rights-in-the-age-of-AI-part-01.pdf) 

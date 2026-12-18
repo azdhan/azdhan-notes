@@ -29,5 +29,9 @@ MEA: India’s Role in Global Tech Diplomacy, Digital Governance, Outer Space Di
 -
 
 
+# some references and resources
+NIXI and IIFG discussion: audio file. transcript ([nondiarised](https://mega.nz/file/X8RQUbCD#tME1MNwpitiEkbGPCVcHhPXWyiavWcb_OXQXybErxQQ))
+
+
 
 

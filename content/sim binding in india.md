@@ -38,3 +38,15 @@ people whom i can ttalk to: simbinding event [speakers](https://docs.google.com/
 
 calls: 
 [[meta akansha on technical feasibility]]
+
+MEDIANAMA EVENT STORIES: 
+[[What will stop working if DOT implements SIM binding and the technical reasons behind it]]
+[[Why SIM binding cannot be a solution for India's fraud problem.]]
+[[10 questions DOT  needs to answer regarding SIM binding]]
+
+
+
+anand on device binding and sim binding: https://x.com/iam_anandv/status/2132673010465390703 
+- https://x.com/iam_anandv/status/2132742130426957972
+- 
+**

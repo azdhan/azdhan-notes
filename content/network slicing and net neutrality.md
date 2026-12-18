@@ -1,5 +1,6 @@
 
 
+MediaNama report on India after net neutrality: [report](https://store.medianama.com/india-net-neutrality) | [transcript text ](https://mega.nz/file/rkoxGKqJ#VqlfjNLtmxDbje1tC6Ahna9MysbUmxWptqgq49lPkUM)(announcement)
 
 My coverage: 
 - [[explaining parag kar's video on TRAI consultation paper on network strength in 5g network slicing]]

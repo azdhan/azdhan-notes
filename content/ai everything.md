@@ -3,7 +3,7 @@
 #technology/ai
 # index
 [[ai policy mega notes]]
-[[future and philosophy of ai]]
+[[ai philosophy]]
 
 
 ISSUES WITH / IN AI:
@@ -17,6 +17,8 @@ ISSUES WITH / IN AI:
 6. [[trust problem with AI]]
 7. [[CINEMA and books on AI and tech]]
 8. [[predictions on AI]]
+9. [[ai bias]]
+10. 
 
 [[decision models - jev and laya]]
 

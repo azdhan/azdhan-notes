@@ -1,2 +1,4 @@
+
+- Apparently Warner Brothers was doing good movies in [2026](https://warnerbros.fandom.com/wiki/2026). They have made The Evil Within, Supergirl: Evil Deadburn, End of Hope Street, Coyote vs. Acme, Digger, and the big movie called Dune Part 3, and as well as Musk Documentary 2. So the [argument](https://www.youtube.com/watch?v=NwSV8RYaSwc) is that Warner Brothers is making the good cinema again. 
 - loud music or talking over phones in trains even after competent police officer warning, the fine can be 1k \ [hindu](https://www.thehindu.com/news/cities/Mangalore/using-mobile-phones-in-speaker-mode-in-trains-and-railway-premises-attracts-removal-from-railway-premises-fine-and-imprisonment/article71599384.ece/amp/)
 - 

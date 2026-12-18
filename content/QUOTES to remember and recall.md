@@ -1,6 +1,11 @@
 #philosphy/quotes
 
 "Civilization advances by extending the number of important operations which we can perform without thinking about them." -- Alfred North Whitehead - on [x](https://x.com/krishnanrohit/status/2083967010246169036?s=20)
+
+
+# azdhan
+
+- A lot of people live their life reacting to it rather than reflecting on it, so they have incidental knowledge but not the thoughtful wisdom. (2026-12-16)
 # AI 
 want to know what it’s like to not be the apex intelligence on the planet? Ask a chicken. \ [geoffrey hinton ](https://www.reddit.com/r/agi/comments/1ncfrgj/nobel_prize_winning_ai_researcher_want_to_know/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button)
 

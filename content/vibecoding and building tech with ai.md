@@ -1,10 +1,17 @@
+
+# building now 
+
+[[personal website of azdhan building]]
+
 # to do tech
 - cleanyourtv 
 - stremiosetup
-- 
-# tech stack discoveries 
+# tech stack discoveries
 
+- where people can [buy](https://x.com/thesahilgodara/status/2129080373799944564?a=-r0eYlx9R4CjJmjlDbY&s=20) robo parts for possibly DIY projects
+- [nostrapps](https://nostrapps.com/)
 - [GitHub - BookracyFOS/bookracy: Free, open-source book search, reader and library. · GitHub](https://github.com/BookracyFOS/bookracy) 
+- [Claude for people search: lead enrichment for agents | treg.to](https://treg.to/people-search) 
 - agents can search reddit and youtube with [this](https://x.com/DotTomedy/status/2117854044525842671?a=AUkDhhVvnRo11D5aZOw&s=20)
 - [Crawl4AI - README](https://crawl4ai.com/)
 - [hackertube](https://x.com/karpathy/status/2116957135661945283?a=uiO-OCU_-7tTccqrzTA&s=20), videos and playlists recommended on hackernews, built by andrej karpathy  + another [one](https://x.com/karpathy/status/2119114537442189652?a=Nawoi06rEaL269CEV2I&s=20)
@@ -48,8 +55,11 @@
 - which is better for on-device AI [models](https://llama.app/models) - [Chat](https://chat.z.ai/s/b5c804cb-25fb-423e-8e04-46d8e7f39ccf)
 
 Nikhil's tools: https://insights.medianama.com/impact 
-## design skills 
-- https://emilkowal.ski/skill 
+#  skills 
+
+- socratic tutor for learning
+- [skills/skills/research-depth at main · vtrivedy/skills](https://github.com/vtrivedy/skills/tree/main/skills/research-depth)
+- design: https://emilkowal.ski/skill 
 
 
 the  extionsion that i built for notetaking is now on [mozilla](https://addons.mozilla.org/en-US/firefox/addon/smart-note-side-bar/) 

@@ -2,6 +2,8 @@
 the reasons: [[ECI and SIR issues]]
 # October 2026
 
+[The (Un)making of Jantar Mantar 2.0](https://october10.peopleagainstsir.org/) 
+
 ## delhi police atrocities
 - the [scale](https://x.com/pranavpradhi1/status/2107846619140149707?s=20) of poice deployment
 - they [denied](https://x.com/ANI/status/2108589030883610988?s=20) the permission to protests

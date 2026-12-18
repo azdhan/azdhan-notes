@@ -125,3 +125,4 @@ It is vital to note that even parents don't have a legal right to surveil their 
 - [A decade-old Bill had proposed to regulate surveillance by govt agencies; this is what it said](https://www.medianama.com/2021/07/223-bill-surveillance-regulation-reform-2/)
 - [India’s Home Minister Amit Shah wants to revive NATGRID; Here’s what you need to know about NATGRID](https://www.medianama.com/2019/09/223-indias-home-minister-amit-shah-revive-natgrid-all-you-need-to-know-natgrid/)
 - [Explained: Why is the Indian Govt’s “Dragnet Surveillance” Being Challenged in Court?](https://www.medianama.com/2023/02/223-indian-govt-dragnet-surveillance-challenged-delhi-high-court-2/)
+- [this](https://sflc.in/legal-challenge-cpil-and-sflcin-surveillance-projects-cms-natgrid-and-netra/) has the previous court orders inthe sflc challenge against natgrid

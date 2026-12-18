@@ -5,6 +5,49 @@
 # yet to file
 what happened at the NCPCR [meetings](https://x.com/aseemmanchanda/status/2120887352180842860?a=1KHUTh0hWY8fT6ruJV0&s=20) with tech companies? 
 
+
+
+# SIM binding records dec 2026
+2026-12-18
+DOTEL/R/E/26/01720
+To the CPIO, Department of Telecommunications, Ministry of Communications.
+
+Under the RTI Act, 2005, please provide records concerning PIB releases 2348099 dated 10 December 2026, "Messaging app providers to ensure graded implementation of SIM binding", and 2348812 dated 12 December 2026, "SIM binding directions to messaging app providers effective from 1.1.2027". 
+
+URLs: [https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348099](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348099) and [https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2348812&reg=48&lang=2](https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2348812&reg=48&lang=2)
+
+Items 2 to 5 cover 1 January to 12 December 2026 and are limited to the preparation, approval and issuance of these releases and the directions they describe.
+
+1. The SIM-binding order or directions referred to in these releases, with file numbers, dates, annexures, and any amendments or supplementary directions issued up to 12 December 2026.
+2. Existing file index or file-number references, file notings, draft versions with recorded edits or comments, approval sheets, and dispatch or publication communications with PIB for each release.
+3. Notes, emails, correspondence and meeting minutes recording any discussion of differences between either release and the underlying order or directions, and any recorded proposals or decisions to amend, relax or clarify those directions. No fresh comparison or explanation is sought.
+4. Instructions, inputs and approvals received from, or correspondence sent to, the Ministry of Home Affairs and the Minister of Communications or the Minister's office concerning these releases or their implementation, including file notes recording oral instructions, if held.
+5. Existing index or register entries showing dates and subjects of the records in items 2 to 4, if maintained. If no record is held for an item, please state this expressly. No new compilation is requested.
+
+Only administrative records are sought, not investigative material, sources or operational security details. Personal information and safety-sensitive identifiers may be redacted under Section 10; disclose the remainder. Third-party confidences and commercial details may be severed. A confidentiality marking alone is not a statutory exemption. Under Section 8(2), the public interest in knowing requirements that affect messaging access outweighs the protected interests in these administrative records.
+
+Transfer any part held elsewhere under Section 6(3) within five days. Section 7(9) concerns form, not denial; offer inspection if necessary. Send the reply by email; raise additional fees through the RTI MIS online option.
+
+For any denial, cite the specific Section 8 or 9 clause with reasons under Section 7(8), with appeal particulars.
+ 
+# does meta has a list of protected accounts: 
+
+ filed on 2026-12-08 \ 
+
+Under the RTI Act, 2005, please provide the following information from records held by MeitY. A PTI report published by ThePrint on 28 July 2026 ([https://theprint.in/economy/govt-summons-top-meta-official-after-pm-modis-fb-post-removed-briefly-meity-says-glitch-explanation-not-adequate/2999458/](https://theprint.in/economy/govt-summons-top-meta-official-after-pm-modis-fb-post-removed-briefly-meity-says-glitch-explanation-not-adequate/2999458/)) says the ministry summoned a Meta official after a post by the Prime Minister was briefly restricted on Facebook, and that Meta offered to ringfence high-profile accounts. The report identifies the incident but does not establish that a written offer exists.
+
+1. For 23 July to 31 August 2026, copies of any summons or notice issued to Meta, Meta correspondence on the restriction and the proposed protection or ringfencing of high-profile accounts, and MeitY replies, meeting minutes, file notings and decisions on that proposal, insofar as MeitY holds them. If no written offer is held, please provide any record of an oral offer.
+2. For 1 January 2025 to 30 November 2026, copies of MeitY communications to Meta or another intermediary asking that a specified account, page, handle or entity be excluded from, or not subjected to, a blocking or takedown request or direction, and any recorded responses. I am asking only for MeitY-held communications, not intermediary internal records.
+3. For the same period, copies of any MeitY-held list, register, SOP, circular or instruction that identifies accounts or entities for exemption from blocking or takedown action, or describes the criteria, designation and approval process for high-profile or special-account treatment on social media platforms.
+4. For the same period, copies of MeitY-held correspondence with the Ministry of Home Affairs (including the Indian Cybercrime Coordination Centre) or intermediaries on protocols for designating high-profile or special accounts, and any MeitY-held minutes, approvals or file notings on such protocols.
+
+This request covers administrative records, not operational security methods or live investigations. Please provide records not marked confidential. Personal identifiers and genuinely exempt security or commercial details may be severed under section 10; please provide the rest. Disclosing administrative decisions does not itself endanger security, and the public interest in transparency about government involvement in account-level moderation warrants consideration under section 8(2).
+
+If any part is held by another public authority, please transfer that part under section 6(3) within five days. Kindly reply by email. If an additional fee is due, please raise it through the RTI MIS additional-fee option. For any denial, please specify the section 8 or 9 clause and give reasons under section 7(8).
+
+ 
+
+
 # how many section 69a orders were withdrawn
 2026-11-03
 Under the Right to Information Act, 2005, please provide the following information from records held by MeitY's Designated Officer/Cyber Law Division concerning directions issued under Section 69A of the Information Technology Act, 2000. Rules 14 and 15 of the Information Technology (Procedure and lSafeguards for Blocking for Access of Information by Public) Rules, 2009 (G.S.R. 781(E), 27 October 2009) provide for Review Committee findings and a register/electronic database of requests and action taken. An earlier MeitY RTI reply, reported by BOOM and MediaNama in August 2022, stated that MeitY had not received any communication revoking a blocking order on the Review Committee's disapproval. This request seeks updated, year-wise administrative figures, not blocked content or operational details.
