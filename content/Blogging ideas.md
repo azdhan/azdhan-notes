@@ -1,3 +1,26 @@
+# the internet experience of talking to strangers
+
+omegle was the OG sites of connecting strangers for the briefest moments with a very least chances of having a good conversation. bots arrived there before humans left it. infact, the video chat site was made to shutdown [because](https://www.bbc.com/news/business-67364634) of the abuse material on the site and he said it was "no longer sustainable, financially nor psychologically." In a personal essay-like statement, he wrote:  
+
+> "If something as simple as meeting random new people is forbidden, what’s next? That is far and away removed from anything that could be considered a reasonable compromise of the principle I outlined. Analogies are a limited tool, but a physical-world analogy might be shutting down Central Park because crime occurs there – or perhaps more provocatively, destroying the universe because it contains evil. A healthy, free society cannot endure when we are collectively afraid of each other to this extent." -- leif K-Brook, Omegle founder
+
+so, for me, speaking to strangers without fear and apprehensions is a testament to my liberty -- to speech and to the movement (movement is not just physical, the online wandering too. internet rights should be an extension of the fundamental rights IRL). 
+
+after omegle was shudown, i have very rarely wandered into stranger meeting apps. thanks to my loving girlfriend and the fantastic friends that i had hung around in the university of hyderabad. but, recently, the capabilities that agentic ai has given to the commoners made someone's idea of meeting strangers alive once again. and, therefore the birth of the following sites: 
+
+[twostrangers](https://twostrangers.social/): near and better alternative to omegle imo. met a few very interesting people there (more about it below).   
+
+
+
+
+
+
+
+
+
+
+
+
 (sorted by [ChatGPT](https://chatgpt.com/s/t_69b6c271eb6881918f3adb7e3df8b553)): 
 - how does NF created a buffer-free video stremaing platform? 
 	- how does streaming-tech is different from each other OTT?

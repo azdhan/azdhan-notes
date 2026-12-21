@@ -6,3 +6,6 @@
 - people nandan nilekani went for guidance: [T Koshy | LinkedIn](https://www.linkedin.com/in/koshy89/?isSelfProfile=false) 
 - aadhaar effect book also argues that nandna nilkeani had consulted and spoke to various other people which is really good,. but how much of the stuff that is implemented? what would be the real impact if they are speaking only to the folks of their own kind? did NN speak to the contrarians too? 
 - 
+
+
+- [[Nandan Nilekani hints at instant AI generated exam to prevent paper leaks]]

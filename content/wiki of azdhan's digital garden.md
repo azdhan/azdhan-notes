@@ -107,7 +107,7 @@ Long notes that explain one subject from the start.
 - [[uplinking downlinking guidelines and privacy]]
 - [[iptv regulation in india]]
 - [[trai attempts to regulate OTTs]]
-- [[Blog post ideas on OTTs - markets, product, regulation]]
+- [[Blogging ideas]]
 - [[career in OTT sector]]
 - [[how to fetch DRM content from OTTs]]
 
@@ -277,12 +277,9 @@ Long notes that explain one subject from the start.
 - [[mating in captivity notes]]
 - [[The Beginning of Infinity - Explanations That Transformed the World by David Deutsch]]
 - [[book notes and longform notes]]
-- [[library of azdhan]]
 - [[the great read list]]
 - [[a critical reading list for modi]]
 - [[prompt for reading list]]
-- [[articles that i have been reading lately]]
-- [[reeya and a unsent letters]]
 - [[not available on internet]]
 
 ## god, religion and history
@@ -300,7 +297,6 @@ Long notes that explain one subject from the start.
 
 # work, money and lists
 
-- [[fellowships and scholarships (and some jobs) -- active and archived]]
 - [[mega resource - scholarships and fellowships]]
 - [[career plan for tech-media policy roles]]
 - [[application answers for Insig fellowship 2026]]
@@ -328,5 +324,6 @@ Talk transcripts that I keep but do not link from other notes.
 - [[claude-cleaned transcript from the youtube live discussion]]
 - [[union home secretarty apologies for the internet shutdown]]
 - [[Meta to sell travel data eSIMs inside WhatsApp]]
-- [[Nandan Nilekani hints at instant AI generated exam to prevent paper leaks]]
+
 - [[nandan nilekani and india]]
+

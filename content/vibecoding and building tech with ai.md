@@ -21,7 +21,7 @@
 - clean your [TV](https://x.com/gathint/status/2112182577947926920?s=20) UI 
 - legal reserch [skill](https://x.com/danepps/status/2112521134717734969?s=20) - 
 - https://eden.so/features/mcp/
-- oracle [VPS](https://x.com/TheMaran/status/2109184735616680283?s=20)
+- oracle [VPS ](https://x.com/TheMaran/status/2109184735616680283?s=20) - another [alternative](https://x.com/nevzenly/status/2134017578725183603) 
 - ai agents as OS? -[link](https://x.com/nixxin/status/2108157270739894738?s=20)
 - reverse engineering anything - [link](https://x.com/MatthewBerman/status/2108245653843509415?s=20)
 - https://fly.io/

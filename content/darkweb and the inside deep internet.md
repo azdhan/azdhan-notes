@@ -20,3 +20,8 @@ My stories related to data leaks:
  - [[bank of baroda 1TB data breach]]
 
  
+
+
+# leak notes
+- the site of meduzalocker ([tor](http://t33zoj4qwv455fog7qnb2azi5xcdxkixughmmduzbw2rtdgryqfbh6id.onion/)) who claimed to have [GST dataleak](https://x.com/DailyDarkWeb/status/2133650235025191400) 
+- Coal govt data invoices being leaked. [forum link](https://xforums.st/threads/ministry-of-coal-india-ncl-x-ecl-x-cil-x-secl-x-wcl-x-mcl-x-ccl-x-bccl-x-nec-x-cmpdi-8tb-data-leaked-2026-latest-leaked-by-nexalites-cyber-force.721043/), not verified. srikanth [report](https://breachverify.cashlessconsumer.in/pages/coal-india-naxalites.html)

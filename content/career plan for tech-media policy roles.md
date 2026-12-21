@@ -6,7 +6,7 @@ What do i need to know (claude's full [response](https://claude.ai/share/ddac3ee
 - 
 
 
-- [[Blog post ideas on OTTs - markets, product, regulation]]
+- [[Blogging ideas]]
 - [[people to learn from and follow for tech-media career]]
 - 
 
