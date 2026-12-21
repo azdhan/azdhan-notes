@@ -1,3 +1,17 @@
+# why a (digital) second brain is must 
+
+because, we forget. everything. (duh!)
+
+but, seriously. memory is a very peculiar aspect of how we revisit our own thoughts in the order of importance. sometimes, you remember the sequence of details so clear that you are so certain that this is my flashbulb memory, technically referred as [engram](https://picower.mit.edu/news/engrams-emerging-basic-unit-memory). and, yet, you will forget it-- especially if there is no trigger or incentive that would initiate the synaptic connection associated with the particular part of the memory.  
+
+[https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEglsZSNfdx01p8Rh6snmre_siGuhLpU70-nJlhtXwPsKJY496AVh9hcSxtOEbbj7I8uT6-gwnyaS2ZwFtwgukvnuIEZoTc3m5tIT0-iB_LtvwOidEjbukDTGgKN2NfVcHr6iGikssM77EA/s1600/Ebbinghaus+Forgets.jpg]
+
+
+
+
+(quote about engram later) https://www.brainpreservation.org/quotes-on-synaptic-encoding-of-memory/ 
+
+
 # the internet experience of talking to strangers
 
 omegle was the OG sites of connecting strangers for the briefest moments with a very least chances of having a good conversation. bots arrived there before humans left it. infact, the video chat site was made to shutdown [because](https://www.bbc.com/news/business-67364634) of the abuse material on the site and he said it was "no longer sustainable, financially nor psychologically." In a personal essay-like statement, he wrote:  

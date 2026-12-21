@@ -1,167 +1,88 @@
+# Draft: SFLC.in–DigiPub discussion on online censorship (Chatham House rules)
+
+## Headline options
+
+- **Direct:** Creators, journalists say posts vanish with no reason
+- **Indirect:** Who decides what disappears from your feed?
+
  
 
- Regulating social media and gaming platforms for children: The lowdown of NCPCR draft guidelines:
+Content creators and journalists say posts on Manipur, the Election Commission, the delimitation bill and Rahul Gandhi lose reach or vanish without notice. Meta and YouTube give no reason, they said. The accounts come from a discussion that the Software Freedom Law Centre, India (SFLC.in) held under Chatham House rule and hence we have anonymised all the speakers at the discussion.   
 
-*Access a copy of the guidelines archived here: ([Pdf](https://www.medianama.com/wp-content/uploads/2026/12/draft-guidelines-social-media-gaming.pdf))*
+  **Is Sahyog integrated into Meta's takedown system?**
 
-The National Commission for Protection of Child Rights (NCPCR), the statutory child-rights body under the Union Ministry of Women and Child Development, has issued [draft guidelines ](https://ncpcr.gov.in/public/viewPdf/17975890186b25081ac891f_draft-guidelines-social-media-gaming.pdf)that would require social media and gaming platforms to switch on child-safety protections by default for every user below 18 in India. 
+At the discussion, a participant alleged that Meta had given the API access to Sahyog Portal. An API, or application programming interface, lets two computer systems talk directly. With this link, the participant said, any government body can submit a takedown request on Sahyog. A nodal officer approves the request, and the post comes down. SFLC.in's counsel also cited API access and a two-to-three-hour deadline to act on a legal order.
 
-Meanwhile, for the13–15-year-olds, the features like autoplay, algorithmic feeds, personalised advertising, monetisation and AI chatbots would be off from account creation. As the children grow, the next age band, 16-17 years old will slightly exposed access but with parental controls and supervision. 
+On August 20, the Press Information Bureau's (PIB) fact-check unit said the API integration took place in 2025 at Meta's request, MediaNama [reported](https://www.medianama.com/2026/11/223-youth-congress-delhi-hc-meta-rahul-gandhis/). The same day, the government said agencies sent about 298,000 URLs to platforms between March and July, 82% of them from states. The Indian Express [reported](https://indianexpress.com/article/business/india-social-media-blocking-orders-sahyog-portal-10837791/) that the government sent nearly 195,000 blocking orders to Instagram, Facebook and YouTube in those five months. The Home Ministry has told the Gujarat High Court that 16,000 police stations are enabled on Sahyog, the [May 2026 MediaNama event report](https://www.medianama.com/2026/05/223-event-report-it-rules-future-of-online-speech-in-india/) noted.
 
-The draft is open for public consultation until January 20, 2027. Readers can submit their response to these guidelines via [NCPCR's consultation page](https://ncpcr.gov.in/suggestion/index.php).
+> "The API integration with Meta took place in 2025 at the request of Meta." -- [PIB](https://x.com/PIBFactCheck/status/2090356817385971793)
 
-Here is a detailed lowdown of the "Guidelines on the Responsible, Safe and Age-Appropriate Use of Social Media and Gaming Platforms by Children"
+What the link does in practice is less clear. The Indian Express reported that directions sent through this system lead Meta to remove content "without a separate human review". Neither Meta nor the government has confirmed this, MediaNama reported on November 26. In May, Instagram blocked a reel and a photo on Rahul Gandhi's own account. MeitY sources said the ministry had no role and blamed Meta's internal system. The Youth Congress petition says Meta's notices cite only an automated system and "legal requirements".
 
-**1\. Who is a child under the draft?**
-
-The draft defines a **child** as “a person who has **not completed eighteen years of age**”
-
-It takes that definition from the Juvenile Justice (Care and Protection of Children) Act, 2015.
-
-**2\. Which platforms do the draft guidelines cover?**
-
-The draft applies to “social media platforms, online gaming platforms and similar services” and “other services that are used by, or are likely to be accessed by, children”
-
-It lists messaging, video-sharing, audio and other communication services, AI services and education services, and covers services offered in India “whether or not” the operator is located in India. A platform whose terms exclude children must still prevent and detect underage use and apply the guidelines to every child who uses it.
-
-The draft defines a **platform** as one that “primarily functions as a **social** **media intermediary** or an **online gaming intermediary.**”
-
-This could include major services children use in India, like Facebook, Instagram, X (formerly Twitter), Snapchat, Reddit, Discord and WhatsApp, video-sharing services such as YouTube, and gaming platforms such as Roblox.
-
-The scope can also reache stranger-chat services. Omegle, which paired users at random by video or text, shut down in November 2023 after 14 years; its founder wrote that some had misused it, “including to commit unspeakably heinous crimes”, as [AP reported](https://apnews.com/article/omegle-chat-app-shutdown-online-abuse-603130f8071085fb313428fd027f0cf0). Australia's eSafety Commissioner [named Chatroulette, HOLLA, Monkey and OmeTV](https://www.esafety.gov.au/newsroom/blogs/stranger-danger-20-how-anonymous-random-chat-app-platforms-are-putting-children-at-risk) among still-active anonymous chat platforms in a 2025 advisory, saying such services can become “gateways to inappropriate content, manipulation, and sexual exploitation”. The draft neither names nor separately addresses them keeping the applicability of the guidelines to them open to interpreataion. 
-
-**3\. What are the age bands and default settings?** 
-
-An **age band** is one of three groups:
-
- - “below 13 years; 
- - 13, 14 & 15 years; 
- - 16 & 17 (below 18 years)”
-
-A few following default settings should apply from the moment a child account is created, with separate settings for Category A (13–15) and Category B (16–17). However, a setting labelled **“adjustable”** can be loosened with a parent's involvement after the platform explains the risk to the child and parent. Meanwhile, the **“core”** protection cannot be loosened.
-
-For children below 13, a platform that offers them accounts must create one only with a parent's “verifiable consent”, keep it “under the parent's control” and let the parent view all activity through supervision tools.
-
-**A few settings common to both categories are:**
-
-- Private account by default.
-- No personalised advertising, 
-- No autoplay, 
-- No algorithmic feeds
-- No recommendation engine 
-- No monetisation  
-- No adult content,
-- No sending or receiving money, gifts or tips  
-- Stopping cues on feeds and short-form video cannot be dismissed.
  
-**Category A (13–15):**
+ On November 25, the Indian Youth Congress asked the Delhi High Court to strike down Rule 4(4), which makes automated blocking of identical content mandatory. It also wants Meta and the government to disclose the keywords or criteria their systems use.
 
-- Account not suggested to unknown adults; 
-- Messages, comments, tags and mentions limited to just known-contacts.
-- Friend or follow requests from an adult account need a parent's approval.
-- Real-time location sharing off, except with known contacts and parental approval.
-- Infinite scroll is off by default, but a parent-set limit is allowed.
-- No Streaks
-- No Likes and comments    
-- No Live streaming and video calls  
-- No Downloading, resharing or remixing the child's content.
-- No Purchases; 
-- No AI chatbots and companions.
-- Break reminders set by the parent and non-dismissible.
-- No notifications during night hours (10:00 pm–07:00 am) 
-- No notifications during school hours (08:00 am–3:00 pm, Monday to Saturday).
+## How content creators were hit
 
-**Category B (16–17):**
+A creator who makes news videos said YouTube flagged videos that questioned the Election Commission during the SIR exercise. The creator also received copyright strikes over purchased background music, which the creator described as a scam. Third parties pick videos at random and claim the music, and YouTube told the creator it could do nothing, the creator said.
 
-- Account should be private but adjustable; 
-- comments, tags and mentions limited to known contacts, adjustable.
-- Messages and chat limited to known contacts on the friend list.
-- Friend or follow requests from adults allowed, with the parent notified.
-- Real-time location sharing with known contacts only.
-- Infinite scroll off but adjustable, with a parent-set limit.
-- Streaks off but adjustable; public popularity counts hidden from public view.
-- Live streaming and video calls available with known contacts.
-- Downloading, resharing or remixing the child's content off, adjustable.
-- Purchases off but adjustable, with a monthly parental limit.
-- AI chatbots and companions allowed with age-appropriate guardrails and no romantic or sexual role-play .
-- Break reminders set by the parent and dismissible with parental permission.
-- Notifications muted during quiet and school hours, adjustable with parental permission.
+To the creator, the deeper problem is that the restricted topics are everyday news.
+
+> "Things like Manipur, SIR, Election Commission, delimitation, Rahul Gandhi, these are very common news topics. So, how would we know beforehand how to avoid them?"
+
+SFLC.in's legal team said creators can fight fake copyright strikes. A creator can send a counter notification and a retraction request to the claimant. If the claimant does not show proof of ownership within 10 to 15 days, the content is supposed toe restored.
+
+## How newsrooms were hit
+
+An content creator who runs a regional digital news platform said political keywords stall reach while other posts grow.
+
+> "When the Manipur incident was happened, Manipur keyword is also flagged. So, if you use Northeast states, so it is also flagged... So we have very striction restriction."
+
+The platform's last post about Manipur was taken down around Diwali too, the content creator said.
+
+A journalist who runs a regional news portal and newspaper in north India said his reach fell for six to seven months. His income fell with it. He wrote to Meta, he said, and the reply praised his content but gave no real reason behind the alleged shadow ban.
+
+> "They just said, 'You are doing a great job. You are uploading your own content. You are using high HD videos and continue doing this.' But from the last six to seven months, it's frustrating that my income also has been lowered."
+
+An editor at a Hindi news channel said its Facebook page fell from 4,000-5,000 new followers a day to 1,000-2,000. The drop lasted about two months from around August. The editor claimed that Facebook limited reach to the channel's 800,000 followers and monetisation stopped, the editor said. Similalry, he claimed that daily views fell from 7-10 million to 1-1.5 million. 
+
+The page recovered on its own in mid-November, the editor said. YouTube reach slowed after the June-July protests. Community guidelines strikes in March had deleted videos and blocked the channel for a week before they were reversed. A YouTube partner suggested new thumbnails and hashtags, the editor said, though the channel's click-through rate was above 15% and impressions stayed near 0.5%.
+
+A news channel still has to cover the story, the editor said. "If delimitation is going on, protest is going on, so we're gonna do on that front only."
+
+A participant from a publication said its English-language section loses most posts it puts on Facebook and Instagram. Posts that mention Rahul Gandhi are removed, the participant said, including normal news such as a report that the prime minister praised him. A 2005 interview with Azam Khan disappeared from Facebook and Instagram within one to two minutes. Meta is a bigger problem than YouTube, the participant said. [The speaker made these points in Hindi; verify details with the speaker]
+
+## "This is entirely opaque"
+
+SFLC.in's legal counsel said the keyword lists that platforms use are not public. Meta has not shared them, the counsel said. Posts that criticise the government, or discuss people the government does not want discussed, get taken down or shadow banned. A shadow ban cuts a post's reach without telling the user.
+
+> "We don't know what these keywords are. This is entirely opaque. Meta has not released the list of these keywords to us."
+
+Re-uploading a flagged post does not help, the counsel said. Under the IT Rules, 2021, identical content is taken down again. SFLC.in's Free Speech Tracker logs patterns instead. During protests, posts about Rahul Gandhi were flagged, as were posts on the delimitation bill at certain points and on Sonia Gandhi's memoir. Users should report such patterns so others know which words to avoid for a while, the counsel said.
+
+The counsel agreed that the topics cannot and should not be avoided, and offered only a workaround. Replace letters with symbols, as people did with the word "death" on Instagram, so automated filters do not catch the word.
+
+> "I understand that this is not the best solution and this is not a solution, this is just a workaround."
+
+Shadow bans are harder to fight. The counsel said they last from one week to 30 days, depending on severity, and that platforms never confirm them.
+
+> "Platforms will never tell you that your content is shadow banned, you will only find it out from your own analytics."
+
+The counsel said a complaint to the grievance officer "is not very helpful at least 95% of the time". Meta has replaced most human moderation with chatbots as a design choice, the counsel said. It is cheaper to defend the few complaints that reach court than to staff reviewers for every complaint.
 
 
-**4\. What is “age assurance”?**
 
-**Age assurance** means the methods used to determine or estimate a user's age or age band, including verification against a reliable record, facial age estimation and age inference from signals. Platforms must make “best efforts” to establish whether a user is a child, and in which age band, using “robust, accurate, proportionate and privacy-preserving methods, rather than relying solely on self-declaration”. 
+> "As it stands right now, there is no real way, legally at least, to challenge a shadow ban."
 
-They must use more than one signal, require “stronger assurance” before a user changes a date of birth from below 18 to 18 or above or accesses adult-restricted content, and treat an unverified account as Category A. A few more obligations are: 
-- Platforms should re-verify a user's age where signals indicate that the user may be significantly younger or older than the entered age, and apply the protections for the user's likely age band until verification is complete. 
-- Accounts suspected to belong to adults should be suspended an dbe asked for re-verification. 
-- Platforms must “provide a route to correct a wrong estimate”; no deadline or accuracy benchmark is set.
 
-**5\. How must platforms stop unsafe contact and grooming?**
 
-Unknown adults are barred from initiating contact with a child through “direct messages, message requests, comments, tags, mentions, ... or any other channel.”
+## What happens next
 
-Platforms must “detect, and act at once on, behavioural patterns that indicate risk”, such as an adult posing as a child or asking for intimate images, and with end-to-end encryption use “proportionate measures that do not break encryption”. The draft sets no time limit for “at once”.
+On November 30, MeitY asked platforms to tell users when they act on a takedown intimation under Rule 3(1)(d). The letter asked for the specific content, the authority that sent the notice and the legal ground. MediaNama [reported the letter](https://www.medianama.com/2026/12/223-it-ministry-social-media-intermediaries-users-ovt-content-takedown-orders/) on December 1. It addresses, in part, the lack of intimation that dominated the SFLC.in call.
+ 
+ At MediaNama's [April 23, 2026 discussion](https://www.medianama.com/2026/05/223-event-report-it-rules-future-of-online-speech-in-india/), news channels described blocked accounts, removed videos and a summons over a thumbnail that officials had not watched.  
 
-**6\. What are the rules on harmful content, recommender systems and AI?**
-
-Platforms should “formally classify, and publish, the categories of content inappropriate for each age band”
-
-The categories must include at least:
-- sexual content, 
-- graphic violence, 
-- suicide and self-harm, 
-- eating disorders, 
-- dangerous stunts, 
-- substance misuse, 
-- gambling, 
-- hate and bullying, 
-
-However, these should also have the exceptions for “legitimate educational, news, health, recovery and artistic content” that the draft leaves undefined. 
-
-Platforms should block the above-mentioned categories and stop recommenders amplifying them or suggesting accounts that mainly post them; test recommenders on new child accounts for at least 14 days of simulated use, at least once a year; and make AI features disclose that they are AI, refuse “romantic, sexual or self-harm-encouraging interactions”, and refuse to create “sexualised, degrading or deceptive images of real children”.
-
-**7\. What does the draft require on anti-addictive design?**
-
-Platforms must show children their usage information, include it in parental supervision tools, and “assess the impact of their existing and future engagement features on the mental health and sleep of children”. The draft conflicts with itself on break reminders: Category A's table says they cannot be dismissed, while the anti-addictive clause lets 13–15-year-olds dismiss them with parental permission.
-
-> “Game mechanics will not pressure children into prolonged play or spending. For child accounts, features such as daily login rewards and reward streaks, penalties for taking breaks, energy or waiting timers, purchase prompts, countdown timers and limited-time offers will be off.”
-
-**8\. What are the rules on children's data, advertising and purchases?**
-
-The draft states that the “sdvertising shown to children will be **contextual and non-personalised**.”
-
-It bars targeting children on interests, behaviour, inferred characteristics, emotional state, vulnerabilities or location beyond the country or State. Platforms must not track children or sell or share their data with advertisers or data brokers, and ads for alcohol, tobacco, gambling, weight-loss products, cosmetic procedures, dating, adult content and high-risk financial products are barred. Loot boxes must disclose “every possible outcome” and “exact odds” and are barred below 16.  
-
-**9\. What must platforms do about child sexual abuse material and children's images?**
-
-The draft requires platforms to use **“classifiers”** to:
-
-> “detect **previously unseen/undetected CSEAM**, including AI-generated material, and grooming, across images, video, livestreams, audio and text.”
-
-Platforms must block re-uploads across search and recommendations, detect text in English and Eighth Schedule languages, including Romanised and code-mixed text, and permanently remove accounts confirmed to be involved. They must act on complaints about intimate or morphed images of a child within 2 hours under the IT Rules, 2021, as amended in 2026, and provide a “round-the-clock expedited pathway” for CSEAM with no timeline set.
-
-**10\. How must platforms handle reporting and complaints?**
-
-The draft requires the platforms to provide "prominent, simple and child-friendly reporting or panic option on every post, profile, message, livestream and game session, reachable within two steps.”
-
-However, final decisions must be taken by trained grievance officers or human reviewers; automated tools may only screen. Every report must be acknowledged and recorded, with reasons and an appeal offered to the reporter. Platforms must display helplines including Child Helpline 1098 and Tele-MANAS 14416.  
-
-**11\. What are the penalties for non-compliance?**
-
-These are "guidelines" and doesn't have legally binding status to them. However, these NCPCR-defined guidelines could become a useful reference when the social media intermediaries are put to scrutiny either by a lawsuit or by the government investigation or enquiry. 
-
-The draft adds that where it conflicts with “any law in force, the law will prevail”. Data protection obligations for the children data under the DPDP Act, 2023 and DPDP Rules, 2025 apply from May 13, 2027.
-
-**12\. What comes next?**
-
-Within 3 months of issue, platforms must deploy age assurance, appoint a child-safety nodal officer, publish a child-safety policy, enable two-step reporting, put hash matching in place, apply the age-band defaults and contact, advertising, anti-addictive and purchase safeguards, launch parental tools and submit a gap assessment. It also asks the platforms to file yearly report published by February. 
-
-Meanwhile, within 6 months, platforms should also run the first recommender tests and Child Rights and Safety Impact Assessment.  
-
-However, the draft does not say who verifies or examines the reports or what happens if none is filed.
-
-Also Read: 
-- [SC directs CSAM regulations for intermediaries; rejects social media ban for children](https://www.medianama.com/2026/10/223-sc-csam-regulations-intermediaries-social-media-ban/) 
-- [Event report: Age Verification and Restricting Social Media for Children](https://www.medianama.com/2026/06/223-event-report-age-verification-social-media-children/) 
-
+ 
+ 
+  Also read 
+ 

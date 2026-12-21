@@ -1,3 +1,296 @@
+# West Bengal police seeks log-in and device details of 24 accounts over Modi-Adani video essay
+
+*Access a copy of the OCR-parsed version of the Culcutta Police's notice to X:* [text file]  
+
+The West Bengal (WB) Police has asked X to hand over the creation details, log-in details and device details of 24 X accounts, including lawyer Arti Raghavan's, according to the letter's screenshot dated December 7, 2026. Raghavan is a lawyer who appeared as counsel for Kunal Kamra in [the Bombay High Court challenge to the IT Rules](https://www.medianama.com/2026/02/223-kunal-kamra-sahyog-portal-challenge).
+
+> X has informed me that the Cyber Crime Police from Kolkata are asking for my user details as i’m allegedly part of a CONSPIRACY to malign the reputation and commercial credibility of the company, and incite hostility towards the govt. Merry Xmas to me!
+> – [Arti Raghavan, lawyer](https://x.com/ArtiRaghavan/status/2134594417113862375)
+
+ This legal notice follows a complaint by a representative from Adani Enterprises Limited about a video essay ([original URL](https://www.youtube.com/watch?v=XEK8QRXSKLM)) on Prime Minister Narendra Modi and Gautam Adani that has been [blocked](https://www.medianama.com/2026/10/223-youtube-removes-modi-adani-video/) in India just after a few days of its release. 
+
+Listing the 24 URLs, the West Bengal police said that the complainant filed by Soumyadip Banerjee of Adani Enterprises Limited alleged that the content posted by the following accounts was a **conspiracy to malign the reputation and commercial credibility of the Adani Group**, and to "deceive its investors and stakeholders, secure wrongful gains as well as incite public hostility against the Government and disturb public peace and tranquillity" 
+
+**What did WB police sought:** 
+
+The WB police asked for "creation details, log-in details and device details" of the accounts at 24 URLs, "as soon as possible". 
+
+The listed URLs are: 
+1. https://x.com/sabeer (creator of Modi-Adani video essay)
+2. https://x.com/ArtiRaghavan (Represented Kunal Kamra's Challenge to IT Rules)
+3. https://x.com/SFLCin (Software Freedom Law Centre)
+4. https://x.com/TheSiasatDaily (Hyderabad-based news publication)
+5. https://x.com/TheRebel_IN (Claims to be "Independent journalist")
+6. https://x.com/Apurvasrani (Bollywood editor and screenwriter)
+7. https://x.com/Rashtrabhasha_ (Marathi language advocacy account)
+8. https://x.com/Samhitab4u (Co-founder of Hyderabad-based Uncanned)
+9. https://x.com/IntelFrontUnit (Account suspended)
+10. https://x.com/sdgunge (Youtuber)
+11. https://x.com/thodkyaat (Marathi News Website)
+12. https://x.com/Shobi4567as (account doesn't exist)
+13. https://x.com/User_Maine
+14. https://x.com/RoshanKrRaii
+15. https://x.com/Nargis_Bano78
+16. https://x.com/kumar_talukdar1
+17. https://x.com/_morphiine_
+18. https://x.com/vizhpuneet
+19. https://x.com/karbari_ansari
+20. https://x.com/Nasreene123
+21. https://x.com/sumonseng
+22. https://x.com/RishikeshPawa20
+23. https://x.com/imabidsheikh1
+24. https://x.com/ManseSpeaks
+
+Typically, the police writes to X or any other social media intermediay, seeking the user identification details, which is legally known as Basic Subscriber Information (BSI). However, increasing various police departments have been [seeking extensive data records](https://www.medianama.com/2026/12/223-ap-police-notice-x-user-data-pawan-kalyan-pm-modi/), including, linked email IDs. registered mobile numbers. IP records, and vaguely undefined ["any other relevant data" ](https://www.medianama.com/2026/04/223-telangana-police-uapa-teluguscribe-user-data-x/)that could help in their investigations. 
+
+In October 2026, the [Culcutta HC also asked the intermediaries](https://www.medianama.com/2026/10/223-calcutta-hc-ip-logs-adani-modi-video/), YouTube, X and Instagram etc, to provide the user information, including IP logs, of the anonymous accounts from the intermediaries in a “sealed cover” within two weeks after the intermediaries receives the order. 
+
+**A brief timeline of the case:**
+
+- **October 9, 2026:** Sabeer Bhatia publishes "How Modi and Adani Stole India | The Friendship Files" on YouTube, in collaboration with "Shadow Citizens".
+- **October 12, 2026:** MediaNama [reports](https://www.medianama.com/2026/10/223-youtube-removes-modi-adani-video/) that YouTube has blocked access to the video in India, saying it received "a legal complaint from a government entity" and blocked it "after review". YouTube does not name the entity or the legal provision.
+- **October 18–19, 2026:** Mumbai Police's Cyber Police Station [sent X a notice ](https://www.medianama.com/2026/10/223-mumbai-police-x-takedown-notice-modi-adani-video/)under Section 79(3)(b) of the IT Act, read with IT Rules, asking it to remove 24 posts about the video essay. The notice refers to a "well-known company" and does not name Modi or Adani. The next day, the Deputy Commissioner of Police (Cyber Crime), Crime Branch, sends another notice, marked "TOP PRIORITY / CONFIDENTIAL" and "TOP MOST URGENT", listing three URLs from Bhatia's account.
+- **October 26, 2026:** In Adani Enterprises Limited's Rs 50 crore defamation suit, the Calcutta High Court [directed](https://www.medianama.com/2026/10/223-calcutta-hc-ip-logs-adani-modi-video/) YouTube, X and Instagram to disable access to copies of the video, restrains its publication and circulation, and bars Bhatia from re-sharing it. It also orders the platforms to preserve subscriber information, IP logs and access logs of anonymous accounts and submit them in a "sealed cover", and restrains advertisements and revenue sharing on the listed URLs.  
+- **November 21, 2026:** Adani Enterprises Limited, through an authorised representative, files a written complaint with the Bidhannagar Cyber Crime Police Station against Bhatia and unknown persons, according to the requisition.
+- **December 7, 2026:** The Bidhannagar Cyber Crime Police Station sends the requisition to X Corp. seeking creation, log-in and device details of 24 accounts, with the Section 94 BNSS notice attached.
+
+**Also read**
+
+- [YouTube blocks Modi-Adani video essay after government complaint](https://www.medianama.com/2026/10/223-youtube-removes-modi-adani-video/)
+- [Mumbai Police asks X to remove 24 Modi-Adani video posts](https://www.medianama.com/2026/10/223-mumbai-police-x-takedown-notice-modi-adani-video/)
+- [Calcutta HC seeks IP logs in a 'sealed cover' for Adani-Modi video](https://www.medianama.com/2026/10/223-calcutta-hc-ip-logs-adani-modi-video/)
+ 
+
+# Rs 92.5 crore siphoned from Bank of Maharashtra payment portal in cyberattack
+
+Central Government-owned public sector bank, Bank of Maharashtra, was breached, and about Rs 92.5 crore was stolen from its corporate payments system over four days, between December 14 and 17, Pune Police had said to the [Indian Express.](https://indianexpress.com/article/cities/pune/cyber-attack-bank-of-maharashtra-otp-system-hacked-bcci-mukhya-mantri-gram-sadak-yojana-11013166/) 
+
+The bank's disclosure to the National Stock Exchange and the BSE came on December 19, in a [letter](https://archives.nseindia.com/corporate/MAHABANK_19122026140726_LettertoSE_Cyber_breach_incident_19122026.pdf) filed under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, described it as "a cyber security incident" and didn't disclose exact amount that was lost due the cyberattack and how the consumers money was siphoned. 
+
+However it further claimed that this cyberattack "expected not to have a material impact on Bank's operation / business continuity", based on their preliminary findings, and that a detailed assessment was under way.
+
+A day later, the Board of Control for Cricket in India (BCCI) [separately confirmed ](https://www.bcci.tv/news/article/bcci-statement-on-bank-of-maharashtra-cyber-attack)that Rs 3.92 crore had been debited from its account in the breach, and that the bank had reversed the full The Board also said its "funds are fully secure" and that it had "suffered no financial loss".
+
+**Why it matters:** 
+
+Bank of Maharashtra is at least the third publicly owned bank in recent months to confirm a breach in which customer money or customer data was compromised. Some of them are: 
+
+- **Bank of Baroda (July 2026):** Bank of Baroda [confirmed](https://www.medianama.com/2026/07/223-bank-of-baroda-forensic-probe-customer-data-dark-web/) unauthorised access to "certain data" through an employee's email account and ordered a forensic probe, while saying its core banking systems were not affected. A threat actor had [claimed](https://indianexpress.com/article/technology/tech-news-technology/bank-of-baroda-confirms-security-incident-data-breach-hackers-10805797) to have taken about 1 TB of data. This had not been independently verified.
+- **State Bank of India (October 2026):** SBI [confirmed](https://www.medianama.com/2026/10/223-sbi-data-breach-3897-customers-dark-web/) that the personal details of 3,897 customers, including mobile numbers, dates of birth and home addresses, were found on the dark web among approximately 3.75 lakh other leaked records, and said the incident would have no material impact on its business.
+- **Central Bank of India (October 2026):** The bank filed a complaint with the Mumbai police alleging that 187 unauthorised transfers moved [Rs 13.97 crore](https://www.medianama.com/2026/10/223-central-bank-of-india-rs-13-97-crore-fraud/) from its settlement account with the Reserve Bank of India (RBI) between October 15 and 17. It later attributed the transfers to a technical issue in the interface environment of its localised RTGS server, said no customer accounts were affected, and the Indian Financial Technology and Allied Services said the Structured Financial Messaging System was "safe and secure".
+- **State Bank of India website (December 2026):** After screenshots and [an archived copy](https://web.archive.org/web/20261207193753/https://home.sbi.bank.in/) of home.sbi.bank.in showing a defacement circulated online, SBI [called claims](https://www.medianama.com/2026/12/223-sbi-hack-archived-pages-compromised-website/) that its website had been hacked "false and misleading". [MediaNama found](https://www.medianama.com/2026/12/223-sbi-hack-archived-pages-compromised-website/) that the live page's source still carried an HTTrack marker and a February 2026 timestamp, consistent with a restored older version. 
+- **Bank of India (December 19, 2026):** On the same day as Bank of Maharashtra's disclosure, Bank of India [disclosed](https://bfsi.eletsonline.com/bank-of-maharashtra-boi-cyber-incidents/) an unauthorised access attempt on its Kenya mobile banking application, hosted on a third-party cloud platform, took the app offline and paused core banking operations at its Kenya centre as a precaution. [Mint](https://livemint.com/industry/banking/cyber-attacks-india-banks-bank-of-maharashtra-bank-of-india-ai-11797764481850.html) reported the same disclosure, hours after Bank of Maharashtra's. No loss of customer money was reported in either account of the Bank of India attempt.
+
+Similarly, India's private financial sector is also facing the cyberattacks. Some of the recent incidents are:
+
+- **PayU:** Gurugram Cyber Police [arrested](https://www.medianama.com/2026/11/223-payu-cloud-server-breach/) two men in connection with an alleged cyberattack on PayU Payments Private Limited's cloud servers, through which attackers transferred Rs 25.67 crore to multiple bank accounts without authorisation.
+- **ZebPay:** SaaS startup MoEngage [suffered](https://www.medianama.com/2026/11/223-moengage-cyberattack-zebpay-third-party-security/) a cyberattack last month, with hackers gaining unauthorised access to its cloud infrastructure using stolen credentials. This could have impacted PayU users' privacy.
+- **RazorPay:** It [faced](https://www.medianama.com/2026/12/223-razorpay-77-cr-hit-breach-india-malaysia/) two cybersecurity incidents in its operations in India and Malaysia in October and November 2026, which resulted in losses of Rs 76.9 crore.
+- **NaviPay:** Cert-In [flagged](https://www.medianama.com/2026/12/223-navi-ipo-risk-factors-cert-in/) two "medium-severity" vulnerabilities on Navi's web portal, hosted on the domain Navi.com.
+- **Rs. 300 Cr loss:** In October, AI-powered cyberattacks reportedly siphoned off about Rs. 300 crore from smaller non-banking financial companies (NBFCs) across India over roughly two months, leading to more than 150 first information reports (FIRs). [Read more](https://www.medianama.com/2026/10/223-ai-cyberattacks-siphon-rs-300-crore-nbfcs/)
+- **Rs. 65 Cr loss:** In November, hackers possibly using AI diverted approved loans at 12 non-banking financial companies (NBFCs) in Delhi-NCR over three months, taking over Rs 65 crore. [Read more](https://www.medianama.com/2026/11/223-ai-hackers-approved-loans-nbfc/)
+- **Cert-In notice:** 
+- 
+Concerning these kind of cyberattacks, in November, the Indian Computer Emergency Response Team (CERT-In) [identified](https://www.medianama.com/2026/11/223-cert-in-agentic-ai-financial-cyberattacks-bfsi/) the use of AI-driven agentic offensive frameworks in cyberattacks across multiple sectors, while reporting unauthorised financial transactions involving organisations outside the banking, financial services and insurance (BFSI) sector.
+
+Between January 2025 and June 2026, CERT-In recorded 9.18 lakh cyber incidents targeting banks, including 56 targeted intrusion campaigns, according to [government data placed in Parliament in August](https://www.moneycontrol.com/news/business/banks/rbi-asks-banks-to-strengthen-cyber-defences-hire-specialists-amid-rising-attacks-14105939.html). As the hackers are adopting to the AI advancements, this appears to be only increasing in the future. 
+## How the money was stolen from Bank of Maharashtra
+
+Between December 14 and 17, attackers got into the bank's systems and tampered with the maker and checker roles that govern who can initiate and approve a payment, along with the one-time password (OTP) facility that authenticates it, police said to [The Indian Express](https://indianexpress.com/article/cities/pune/cyber-attack-bank-of-maharashtra-otp-system-hacked-bcci-mukhya-mantri-gram-sadak-yojana-11013166/). It also reported that police are focused on [MahaPay](https://www.mahapay.org/), the bank's integrated payments platform for corporate and government clients, and that a deputy commissioner of police had cited unauthorised entry into the MahaPay server. MahaPay Technologies Info Solutions Private Limited is a Pune-based privately owned company. 
+
+Pune Police Commissioner Amitesh Kumar further said the attackers had "infiltrated the banking network and **compromised the OTP (one-time password) system".**
+
+Police put the loss at about Rs 92.5 crore, moved in 1,113 transactions to beneficiary accounts in 57 banks. Of that, about Rs 88 crore came from an account linked to the Mukhya Mantri Gram Sadak Yojana ([MMGSY](https://woms.mahaonline.gov.in/)), the state's rural roads programme, and about Rs 3.5 crore from a BCCI-linked account, the police commissioner said. This figure is slightly lower than what BCCI had disclosed, Rs 3.92 crore. MediaNama could independently verify these claims.
+## What the bank has done since money loss
+
+The bank reversed the full amount to every affected account: the BCCI, the MMGSY account held under the Maharashtra Rural Road Development Agency, other corporate customers, and individual account holders, according to [The Indian Express](https://indianexpress.com/article/cities/mumbai/bank-of-maharashtra-cyberattack-rs-92-crore-pune-police-cbi-11014435/). Chandrakant Pulkundwar, Secretary in the state's Rural Development and Panchayat Raj Department, told the paper that the department had received a letter confirming the credit and "has not suffered any loss".
+
+ Among the total reported loss, Rs 92.5 crore, about only Rs 17.5 crore had been recovered or frozen as of December 20, the paper reported. 
+
+On the regulatory side, the bank approached the Indian Cyber Crime Coordination Centre (I4C) on December 17 and the Pune Police the next day, and an FIR was registered at the cyber crime police station on December 19. Its exchange filing said it had "taken necessary steps", that a detailed assessment was underway and that "appropriate remedial measures are being implemented as required". 
+
+The bank has not described those measures in detail, has not officially confirmed the amount involved, and has not said whether any customer-side data, as distinct from money, was exposed or leaked or breached.
+# The mule account and traceability problem
+
+The police account describes a transfer chain built to outrun a freeze. In the first layer, the money went to beneficiary accounts in 57 banks in 1,113 transactions. By the second, the count had grown to 156 banks and 7,900 transactions.
+
+> "On this front, we are dealing with a very dynamic situation, as the amount is being further sent to more and more accounts. So we are in a pursuit with cybercriminals who are sending the money forward to more and more accounts, and investigation agencies are trying to identify and freeze them." – a senior officer associated with the investigation, to The Indian Express
+
+Six banks received more than 80 per cent of the amount, the paper reported. Pune Police Commissioner Amitesh Kumar convened an emergency meeting of their representatives on the morning of December 19, the day the first information report was registered, to have the beneficiary accounts identified and frozen.
+
+Tracing the origin is slower. Officers told the paper that IP addresses had been masked through "eight-nine layers", with pings traced to Kashmir, the United States, Canada and Africa, and that they were examining whether virtual private networks or proxy servers were used. I4C is coordinating the account freezes through its Cyber Fraud Mitigation Centre. The National Critical Information Infrastructure Protection Centre (NCIIPC) and the Central Bureau of Investigation (CBI) are also examining the case. No arrests had been announced as of December 20.
+## Also read
+
+- [Ten things wrong with India's cybersecurity system: what the experts say](https://www.medianama.com/2026/07/223-india-cybersecurity-problems/)
+- [SBI confirms data of 3,897 customers exposed on dark web](https://www.medianama.com/2026/10/223-sbi-data-breach-3897-customers-dark-web)
+ 
+
+ 
+# Regulating social media and gaming platforms for children: The lowdown of NCPCR draft guidelines:
+
+*Access a copy of the guidelines archived here: ([Pdf](https://www.medianama.com/wp-content/uploads/2026/12/draft-guidelines-social-media-gaming.pdf))*
+
+The National Commission for Protection of Child Rights (NCPCR), the statutory child-rights body under the Union Ministry of Women and Child Development, has issued [draft guidelines ](https://ncpcr.gov.in/public/viewPdf/17975890186b25081ac891f_draft-guidelines-social-media-gaming.pdf)that would require social media and gaming platforms to switch on child-safety protections by default for every user below 18 in India. 
+
+Meanwhile, for the13–15-year-olds, the features like autoplay, algorithmic feeds, personalised advertising, monetisation and AI chatbots would be off from account creation. As the children grow, the next age band, 16-17 years old will slightly exposed access but with parental controls and supervision. 
+
+The draft is open for public consultation until January 20, 2027. Readers can submit their response to these guidelines via [NCPCR's consultation page](https://ncpcr.gov.in/suggestion/index.php).
+
+Here is a detailed lowdown of the "Guidelines on the Responsible, Safe and Age-Appropriate Use of Social Media and Gaming Platforms by Children"
+
+**1\. Who is a child under the draft?**
+
+The draft defines a **child** as “a person who has **not completed eighteen years of age**”
+
+It takes that definition from the Juvenile Justice (Care and Protection of Children) Act, 2015.
+
+**2\. Which platforms do the draft guidelines cover?**
+
+The draft applies to “social media platforms, online gaming platforms and similar services” and “other services that are used by, or are likely to be accessed by, children”
+
+It lists messaging, video-sharing, audio and other communication services, AI services and education services, and covers services offered in India “whether or not” the operator is located in India. A platform whose terms exclude children must still prevent and detect underage use and apply the guidelines to every child who uses it.
+
+The draft defines a **platform** as one that “primarily functions as a **social** **media intermediary** or an **online gaming intermediary.**”
+
+This could include major services children use in India, like Facebook, Instagram, X (formerly Twitter), Snapchat, Reddit, Discord and WhatsApp, video-sharing services such as YouTube, and gaming platforms such as Roblox.
+
+The scope can also reache stranger-chat services. Omegle, which paired users at random by video or text, shut down in November 2023 after 14 years; its founder wrote that some had misused it, “including to commit unspeakably heinous crimes”, as [AP reported](https://apnews.com/article/omegle-chat-app-shutdown-online-abuse-603130f8071085fb313428fd027f0cf0). Australia's eSafety Commissioner [named Chatroulette, HOLLA, Monkey and OmeTV](https://www.esafety.gov.au/newsroom/blogs/stranger-danger-20-how-anonymous-random-chat-app-platforms-are-putting-children-at-risk) among still-active anonymous chat platforms in a 2025 advisory, saying such services can become “gateways to inappropriate content, manipulation, and sexual exploitation”. The draft neither names nor separately addresses them keeping the applicability of the guidelines to them open to interpreataion. 
+
+**3\. What are the age bands and default settings?** 
+
+An **age band** is one of three groups:
+
+ - “below 13 years; 
+ - 13, 14 & 15 years; 
+ - 16 & 17 (below 18 years)”
+
+A few following default settings should apply from the moment a child account is created, with separate settings for Category A (13–15) and Category B (16–17). However, a setting labelled **“adjustable”** can be loosened with a parent's involvement after the platform explains the risk to the child and parent. Meanwhile, the **“core”** protection cannot be loosened.
+
+For children below 13, a platform that offers them accounts must create one only with a parent's “verifiable consent”, keep it “under the parent's control” and let the parent view all activity through supervision tools.
+
+**A few settings common to both categories are:**
+
+- Private account by default.
+- No personalised advertising, 
+- No autoplay, 
+- No algorithmic feeds
+- No recommendation engine 
+- No monetisation  
+- No adult content,
+- No sending or receiving money, gifts or tips  
+- Stopping cues on feeds and short-form video cannot be dismissed.
+ 
+**Category A (13–15):**
+
+- Account not suggested to unknown adults; 
+- Messages, comments, tags and mentions limited to just known-contacts.
+- Friend or follow requests from an adult account need a parent's approval.
+- Real-time location sharing off, except with known contacts and parental approval.
+- Infinite scroll is off by default, but a parent-set limit is allowed.
+- No Streaks
+- No Likes and comments    
+- No Live streaming and video calls  
+- No Downloading, resharing or remixing the child's content.
+- No Purchases; 
+- No AI chatbots and companions.
+- Break reminders set by the parent and non-dismissible.
+- No notifications during night hours (10:00 pm–07:00 am) 
+- No notifications during school hours (08:00 am–3:00 pm, Monday to Saturday).
+
+**Category B (16–17):**
+
+- Account should be private but adjustable; 
+- comments, tags and mentions limited to known contacts, adjustable.
+- Messages and chat limited to known contacts on the friend list.
+- Friend or follow requests from adults allowed, with the parent notified.
+- Real-time location sharing with known contacts only.
+- Infinite scroll off but adjustable, with a parent-set limit.
+- Streaks off but adjustable; public popularity counts hidden from public view.
+- Live streaming and video calls available with known contacts.
+- Downloading, resharing or remixing the child's content off, adjustable.
+- Purchases off but adjustable, with a monthly parental limit.
+- AI chatbots and companions allowed with age-appropriate guardrails and no romantic or sexual role-play .
+- Break reminders set by the parent and dismissible with parental permission.
+- Notifications muted during quiet and school hours, adjustable with parental permission.
+
+
+**4\. What is “age assurance”?**
+
+**Age assurance** means the methods used to determine or estimate a user's age or age band, including verification against a reliable record, facial age estimation and age inference from signals. Platforms must make “best efforts” to establish whether a user is a child, and in which age band, using “robust, accurate, proportionate and privacy-preserving methods, rather than relying solely on self-declaration”. 
+
+They must use more than one signal, require “stronger assurance” before a user changes a date of birth from below 18 to 18 or above or accesses adult-restricted content, and treat an unverified account as Category A. A few more obligations are: 
+- Platforms should re-verify a user's age where signals indicate that the user may be significantly younger or older than the entered age, and apply the protections for the user's likely age band until verification is complete. 
+- Accounts suspected to belong to adults should be suspended an dbe asked for re-verification. 
+- Platforms must “provide a route to correct a wrong estimate”; no deadline or accuracy benchmark is set.
+
+**5\. How must platforms stop unsafe contact and grooming?**
+
+Unknown adults are barred from initiating contact with a child through “direct messages, message requests, comments, tags, mentions, ... or any other channel.”
+
+Platforms must “detect, and act at once on, behavioural patterns that indicate risk”, such as an adult posing as a child or asking for intimate images, and with end-to-end encryption use “proportionate measures that do not break encryption”. The draft sets no time limit for “at once”.
+
+**6\. What are the rules on harmful content, recommender systems and AI?**
+
+Platforms should “formally classify, and publish, the categories of content inappropriate for each age band”
+
+The categories must include at least:
+- sexual content, 
+- graphic violence, 
+- suicide and self-harm, 
+- eating disorders, 
+- dangerous stunts, 
+- substance misuse, 
+- gambling, 
+- hate and bullying, 
+
+However, these should also have the exceptions for “legitimate educational, news, health, recovery and artistic content” that the draft leaves undefined. 
+
+Platforms should block the above-mentioned categories and stop recommenders amplifying them or suggesting accounts that mainly post them; test recommenders on new child accounts for at least 14 days of simulated use, at least once a year; and make AI features disclose that they are AI, refuse “romantic, sexual or self-harm-encouraging interactions”, and refuse to create “sexualised, degrading or deceptive images of real children”.
+
+**7\. What does the draft require on anti-addictive design?**
+
+Platforms must show children their usage information, include it in parental supervision tools, and “assess the impact of their existing and future engagement features on the mental health and sleep of children”. The draft conflicts with itself on break reminders: Category A's table says they cannot be dismissed, while the anti-addictive clause lets 13–15-year-olds dismiss them with parental permission.
+
+> “Game mechanics will not pressure children into prolonged play or spending. For child accounts, features such as daily login rewards and reward streaks, penalties for taking breaks, energy or waiting timers, purchase prompts, countdown timers and limited-time offers will be off.”
+
+**8\. What are the rules on children's data, advertising and purchases?**
+
+The draft states that the “sdvertising shown to children will be **contextual and non-personalised**.”
+
+It bars targeting children on interests, behaviour, inferred characteristics, emotional state, vulnerabilities or location beyond the country or State. Platforms must not track children or sell or share their data with advertisers or data brokers, and ads for alcohol, tobacco, gambling, weight-loss products, cosmetic procedures, dating, adult content and high-risk financial products are barred. Loot boxes must disclose “every possible outcome” and “exact odds” and are barred below 16.  
+
+**9\. What must platforms do about child sexual abuse material and children's images?**
+
+The draft requires platforms to use **“classifiers”** to:
+
+> “detect **previously unseen/undetected CSEAM**, including AI-generated material, and grooming, across images, video, livestreams, audio and text.”
+
+Platforms must block re-uploads across search and recommendations, detect text in English and Eighth Schedule languages, including Romanised and code-mixed text, and permanently remove accounts confirmed to be involved. They must act on complaints about intimate or morphed images of a child within 2 hours under the IT Rules, 2021, as amended in 2026, and provide a “round-the-clock expedited pathway” for CSEAM with no timeline set.
+
+**10\. How must platforms handle reporting and complaints?**
+
+The draft requires the platforms to provide "prominent, simple and child-friendly reporting or panic option on every post, profile, message, livestream and game session, reachable within two steps.”
+
+However, final decisions must be taken by trained grievance officers or human reviewers; automated tools may only screen. Every report must be acknowledged and recorded, with reasons and an appeal offered to the reporter. Platforms must display helplines including Child Helpline 1098 and Tele-MANAS 14416.  
+
+**11\. What are the penalties for non-compliance?**
+
+These are "guidelines" and doesn't have legally binding status to them. However, these NCPCR-defined guidelines could become a useful reference when the social media intermediaries are put to scrutiny either by a lawsuit or by the government investigation or enquiry. 
+
+The draft adds that where it conflicts with “any law in force, the law will prevail”. Data protection obligations for the children data under the DPDP Act, 2023 and DPDP Rules, 2025 apply from May 13, 2027.
+
+**12\. What comes next?**
+
+Within 3 months of issue, platforms must deploy age assurance, appoint a child-safety nodal officer, publish a child-safety policy, enable two-step reporting, put hash matching in place, apply the age-band defaults and contact, advertising, anti-addictive and purchase safeguards, launch parental tools and submit a gap assessment. It also asks the platforms to file yearly report published by February. 
+
+Meanwhile, within 6 months, platforms should also run the first recommender tests and Child Rights and Safety Impact Assessment.  
+
+However, the draft does not say who verifies or examines the reports or what happens if none is filed.
+
+Also Read: 
+- [SC directs CSAM regulations for intermediaries; rejects social media ban for children](https://www.medianama.com/2026/10/223-sc-csam-regulations-intermediaries-social-media-ban/) 
+- [Event report: Age Verification and Restricting Social Media for Children](https://www.medianama.com/2026/06/223-event-report-age-verification-social-media-children/) 
+
 
 
 # Delhi HC asks OGAI to produce Teen Patti technical evaluation report in sealed envelope
