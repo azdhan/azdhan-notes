@@ -1,4 +1,44 @@
+# Kerala HC orders government and Meta to submit blocking order behind Mangalam Online's Facebook page
+
+The Kerala High Court on December 21, 2026 directed the respondents to place on record a copy of the order under which Mangalam Publications' Facebook page, ["Mangalam Online",](https://www.facebook.com/onlineMangalam/photos/) was restricted in India. According tot he [blog post ](https://sflc.in/sflc-in-assists-mangalam-publications-in-challenging-the-restriction-of-its-facebook-page-before-the-kerala-high-court/)by SFLC, the court also directed the respondents to give the blocking order and details of the further steps available to the publication. 
+
+The respondents in the case are: 
+- Meta, 
+- Ministry of Electronics and Information Technology (MeitY), 
+- State of Kerala through the Secretary of the Home Department, the Director General of Police and 
+- Kerala State Police Chief, the Inspector General of Police under the Cyber Operations, who is the Kerala Police nodal officer designated under Section 79(3)(b)  of the IT Act. 
+
+SFLC.in, which assisted Mangalam through its RightsLine initiative, reported the direction after the court admitted the petition filed by Sajan Varghese, managing editor of Mangalam Publications (India) Private Limited. This is an interim direction to produce the order. The court has not held that the restriction was unlawful, and it has not ordered the page restored. 
+
+**Why it matters:** 
+
+The Malayalam publication had to approach courts because it does not know who issued the order, when, under what law, or against which post, video or comment said to be unlawful. Without the issuing authority and the order itself, a creator or publisher cannot challenge the action in any meaningful way. 
+
+So, without a legal order, no one can tell tell whether the order was passed under Section 69A of the Information Technology Act, 2000, within the safeguards guarented under the Information Technology (Blocking) Rules, 2009, or under Section 79(3)(b) of the IT Act read with Rule 3(1)(d) of the Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021. It also cannot know which committee reviewed it, what remedy lies against it, or even which government to approach first.
+
+Since these blocking order secretive by default, in several cases, creators, journalists and publications have had to go to court first just to obtain the blocking order and the reasons for it, and only then to challenge the block itself. For example, Dowry Calculator creator [Tanul Thakur](https://www.medianama.com/2022/05/223-order-delhi-high-court-meity-section-69a-petition/), [The Caravan](https://www.medianama.com/2024/03/223-govts-sec-69a-blocking-order-restricts-press-freedom-caravan-petition/), 4PM News editor [Sanjay Sharma](https://www.medianama.com/2026/05/223-delhi-high-court-restores-4pm-youtube-channel-orders-temporary-block-objectionable-videos/), [Prateek Sharma (@DrNimoYadav)](https://www.medianama.com/2026/03/223-meity-blocking-order-x-account-drnimoyadav-ai-content/), [Kumar Nayan (@Nher_who)](https://www.medianama.com/2026/04/223-drnimoyadav-kumar-nayan-meity-x-account-block-delhi-hc), [Sandeep Singh (@ActivistSandeep)](https://www.medianama.com/2026/03/223-section-69a-crackdown-multiple-x-accounts-withheld-india-response-legal-demands/), [@Polytikles](https://www.medianama.com/2026/07/223-inside-petition-journalists-challenge-blocking-instagram-reel-related-aps-ai-data-center/), and Cockroach Janta Party founder [Abhijeet Dipke](https://www.medianama.com/2026/05/223-timeline-cockroach-janta-partys-account-withholds-website-blocking-delhi-hc-petition) have gone to courts just to get the blocking order. 
+
+In December, MeitY [told](https://www.medianama.com/2026/12/223-section-793b-it-act-disclosure-takedown-notices-it-ministry-delhi-hc/) Delhi High Court that the orders issued under Section 79(3)(b) of the IT Act do not mandate it to disclose the legal notice. 
+
+**Some background:** 
+
+Mangalam Publications was set up in April 1969 and it publishes the Mangalam daily from seven editions in Kerala, along with a weekly and several magazines. While Mangalam Online began in 2000, the Facebook page was created on October 8, 2011.
+
+According to the figures specified in the petition, In 2025, the page regularly drew between 1,00,000 and 2,00,000 views a day.  Through 2026, average daily views on the page fell to about 10,000 to 20,000. SFLC.in puts Facebook monetisation revenue at about USD 1 to 2 a day.
+
+**What the petition argues**
+
+The petition, dated December 17, 2026, argues that the restriction, imposed without any notice to Mangalam, breaches Article 19(1)(a), which protects freedom of speech and expression including the press, and Article 19(1)(g), which protects the right to practise journalism as a profession. It  also invokes Articles 14 and 21 on arbitrariness, due process and natural justice.  
+
+The whole page has been restricted in India, not a specific post. The petition calls that disproportionate. It relies on the proportionality requirements in Anuradha Bhasin judgement and  K.S. Puttaswamy.
  
+Varghese asks the court to direct the respondents to produce and publish the blocking order, to call for and set aside that existing blocking order, and to restore the page at facebook.com/mangalamonline.
+
+Also Read: 
+- [Keyword-based shadow bans? Journalists, content creators raise concerns over platform censorship](https://www.medianama.com/2026/12/223-shadow-bans-takedowns-journalists-content-creators-platform-censorship/)
+-  [Instagram restores Wayanad Literature Festival post in India without explaining why it was restricted](https://www.medianama.com/2026/12/223-instagram-restores-wayanad-literature-festival-post/)
+
+  
 # Posts with certain keywords taken down automatically without any reason: Content creators at SFLC discussion
  
 Various content creators and journalists have said that certain posts with keywords related to Prime Minister Narendra Modi, Manipur, the Election Commission, the delimitation bill and Rahul Gandhi, Sonia Gandhi lose reach, raising concerns about shadow ban or either completely takendown or blocked in India without any notice neither from the Indian law enforcement or the social media platforms. 
