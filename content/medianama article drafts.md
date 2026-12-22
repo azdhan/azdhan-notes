@@ -1,3 +1,87 @@
+ 
+# Posts with certain keywords taken down automatically without any reason: Content creators at SFLC discussion
+ 
+Various content creators and journalists have said that certain posts with keywords related to Prime Minister Narendra Modi, Manipur, the Election Commission, the delimitation bill and Rahul Gandhi, Sonia Gandhi lose reach, raising concerns about shadow ban or either completely takendown or blocked in India without any notice neither from the Indian law enforcement or the social media platforms. 
+
+They raised these concerns at an online discussion that the Software Freedom Law Centre, India (SFLC.in) held under Chatham House rule and hence we have anonymised all the speakers at the discussion. Here are a few core concerns raised by them at the discussion attended by MediaNama: 
+
+  **Is Sahyog integrated into Meta's takedown system?**
+
+At the discussion, a participant alleged that Meta had given the API access to Sahyog Portal. An API, or application programming interface, lets two computer systems talk directly. With this link, the participant said, any government body can submit a takedown request on Sahyog. A nodal officer approves the request, and the post comes down. SFLC.in's counsel also cited API access and a two-to-three-hour deadline to act on a legal order.
+
+On August 20, the Press Information Bureau's (PIB) fact-check unit said the API integration took place in 2025 at Meta's request, as MediaNama [reported](https://www.medianama.com/2026/11/223-youth-congress-delhi-hc-meta-rahul-gandhis/) then. However, we are not sure if this integration has taken place for automated removals without  human intervention or to call for the human intervention. 
+
+> "The API integration with Meta took place in 2025 at the request of Meta." -- [PIB](https://x.com/PIBFactCheck/status/2090356817385971793)
+
+Nonetheless, as The Hindu [reported](https://www.medianama.com/2026/04/223-meta-instantly-blocks-content-india/) in April that India is among few countries where Meta automatically blocks the content flagged on by the law enforcement officials. It could mean that Meta might be using the API integration for censoring the information without human intervention at all. We are not sure yet. 
+
+To confirm this, and if Meta is maintaining a list of keywords handed by the Indian government or any other ministry, MediaNama has written to both Ministry of Electronics and Information Technology (MeitY) and Meta. Neither has replied to us. You can view the questions we asked [here](https://www.medianama.com/2026/11/223-meta-instagram-keyword-hashtag-blocking-india/). 
+
+A day earlier, Indian Express [reported](https://indianexpress.com/article/business/india-social-media-blocking-orders-sahyog-portal-10837791/) that about nearly 1.95 lakh content was flagged in just five months. "One blocking order, on an average, every 68 seconds. Around 1,275 every day. Nearly 1.95 lakh in just five months," wrote Indian express. 
+
+To understand how spread the Sahyog Portal is, looko at Ministry of Home Affairs response to Gujrat HC. The Home Ministry has told that 16,000 police stations are enabled on Sahyog, the [May 2026 MediaNama event report](https://www.medianama.com/2026/05/223-event-report-it-rules-future-of-online-speech-in-india/) noted. If India’s 28 states are counted and the 8 Union Territories are excluded, the roughly 16,000 police stations with control over the Sahyog portal average out to about 571 such stations per state.
+
+**The censorship impact on content creators**
+
+A creator who makes news videos said YouTube flagged videos that questioned the Election Commission during the SIR exercise. The creator also received copyright strikes over purchased background music, which the creator described as a scam. Third parties pick videos at random and claim the music, and YouTube reportedly told the creator it could do nothing, the creator said.
+
+To the creator, the deeper problem is that the restricted topics are everyday news.
+
+> "Things like Manipur, SIR, Election Commission, delimitation, Rahul Gandhi, these are very common news topics. So, how would we know beforehand how to avoid them?"
+
+SFLC.in's legal team said creators can fight fake copyright strikes. A creator can send a counter notification and a retraction request to the claimant. If the claimant does not show proof of ownership within 10 to 15 days, the content is supposed to be restored.
+
+**The censorship impact on news** 
+
+An content creator who runs a regional digital news platform said political keywords stall reach while other posts grow.
+
+> "When the Manipur incident was happened, Manipur keyword is also flagged. So, if you use Northeast states, so it is also flagged... So we have very striction restriction."
+
+The platform's last post about Manipur was taken down around Diwali too, the content creator said.
+
+A journalist who runs a regional news portal and newspaper in north India said his reach fell for six to seven months. His income fell with it. He wrote to Meta, he said, and the reply praised his content but gave no real reason behind the alleged shadow ban.
+
+> "They just said, 'You are doing a great job. You are uploading your own content. You are using high HD videos and continue doing this.' But from the last six to seven months, it's frustrating that my income also has been lowered."
+
+
+How their numbers fell without their knowledge: 
+- An editor at a Hindi news channel said its Facebook page fell from 4,000-5,000 new followers a day to 1,000-2,000. The drop lasted about two months from around August. 
+- The editor claimed that Facebook limited reach to the channel's 800,000 followers and monetisation stopped, the editor said.
+- Similarly, the editor claimed that daily views fell from 7-10 million to 1-1.5 million. 
+
+The page recovered on its own in mid-November, the editor said. YouTube reach slowed after the June-July protests. Community guidelines strikes in March had deleted videos and blocked the channel for a week before they were reversed. Another YouTube partner apparently suggested new thumbnails and hashtags, the editor said, though the channel's click-through rate was above 15% and impressions stayed near 0.5%.
+
+ "If delimitation is going on, protest is going on, so we're gonna do on that front only," the editor lamented the situation how the platforms are apparently deprioritising the creators who cover the critical contemporary issues. 
+
+Another participant from a publication said its English-language section loses most posts it puts on Facebook and Instagram. **Posts that mention Rahul Gandhi are removed**, the participant said, including normal news such as a report that the prime minister praised him. A 2005 interview with Azam Khan disappeared from Facebook and Instagram within one to two minutes, said the editor without notice. 
+
+**'An opaque censorship system'**
+
+If there are any specific keywords that are prohibited on the platform, SFLC.in's legal counsel said the keyword lists that platforms use are not public. Meta has not shared them, the counsel said. Posts that criticise the government, or discuss people the government does not want discussed, get taken down or shadow banned, he added.  
+
+> "We don't know what these keywords are. This is entirely opaque. Meta has not released the list of these keywords to us."
+
+Re-uploading a flagged post does not help, the counsel said. Under the IT Rules, 2021, identical content is taken down again. SFLC.in's Free Speech Tracker logs patterns instead. During protests, posts about Rahul Gandhi were flagged, as were posts on the delimitation bill at certain points and on Sonia Gandhi's memoir. Users should report such patterns so others know which words to avoid for a while, the counsel said.
+
+The counsel agreed that the topics cannot and should not be avoided, and offered only a workaround. Replace letters with symbols, a [leet speak method](https://en.wikipedia.org/wiki/Leet), could help to evade the auto-censorship they suggested though they wouldn't want a standard like this. 
+
+> "I understand that this is not the best solution and this is not a solution, this is just a workaround."
+
+
+
+**'Shadow bans are harder to fight'.** 
+
+SFLC legal counsel said they last from one week to 30 days, depending on severity, and that platforms never confirm them.
+
+> "Platforms will never tell you that your content is shadow banned, you will only find it out from your own analytics.... As it stands right now, there is no real way, legally at least, to challenge a shadow ban."
+
+The counsel said a complaint to the grievance officer "is not very helpful at least 95% of the time". Meta has replaced most human moderation with chatbots as a design choice, the counsel said. It is cheaper to defend the few complaints that reach court than to staff reviewers for every complaint.
+
+  Also read:
+  -  [Youth Congress asks Delhi HC to strike down IT Rule 4(4)](https://www.medianama.com/2026/11/223-youth-congress-delhi-hc-meta-rahul-gandhis/)
+  -  [Section 79(3)(b) of IT Act doesn’t mandate disclosure of legal notice, IT Ministry tells Delhi HC](https://www.medianama.com/2026/12/223-section-793b-it-act-disclosure-takedown-notices-it-ministry-delhi-hc/) 
+ 
+
 # West Bengal police seeks log-in and device details of 24 accounts over Modi-Adani video essay
 
 *Access a copy of the OCR-parsed version of the Culcutta Police's notice to X:* [text file]  
