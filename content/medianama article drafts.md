@@ -1,4 +1,120 @@
+# SEBI cautions investors against unregulated platforms offering fractional real estate ownership through digital tokens
 
+The Securities and Exchange Board of India (SEBI), India's securities regulator [asked](https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797848868907.pdf) investors to be "very careful" before investing through platforms offering fractional ownership in real estate, and said investors who want a regulated route should use SEBI-registered Real Estate Investment Trusts ([REITs](https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=42)) and [SM-REITs.](https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=48)
+
+Fractional home ownership refers to the idea when several people own one property together. Instead of a single buyer taking on the whole asset, the property is split into portions, and each investor holds an agreed share, explains Adani Realty in a [blogpost](https://www.adanirealty.com/blogs/the-ultimate-guide-to-fractional-real-estate-investing).
+
+SEBI noted that certain technology platforms are offering real-estate investments through shares, units, or digital tokens while promising capital appreciation and regular income. These platforms are not regulated by SEBI and do not fall under the [SEBI (Real Estate Investment Trusts) Regulations, 2014](https://www.sebi.gov.in/legal/regulations/apr-2026/securities-and-exchange-board-of-india-real-estate-investment-trusts-regulations-2014-last-amended-on-april-18-2026-_101013.html), it added. Therefore, if a dispute arises, investors will have no recourse to SEBI's grievance redressal mechanisms, it said.
+ 
+  **The asset tokenisation** 
+
+Though this press release is about land investments and digital tokens offered by the companies, it might not be directly referring to asset tokenisation that was reiterated at Global Fintech Fest, (GFF 2026).
+
+At GFF 2026. Maharashtra Chief Minister Devendra Fadnavis [announced](https://www.medianama.com/2026/09/223-maharashtra-land-tokenization-devendra-fadnavis/) a proposed law titled "Architecture of Maharashtra Digitisation and Exchange of Land Token Asset (DELTA) Act." This act would enable the tokenisation of land, estimating the opportunity at Rs 50 lakh crore. 
+
+At the same event, the Reserve Bank of India (RBI) too said it is [considering](https://www.medianama.com/2026/09/223-rbi-gold-tokenization-gff-2026/) gold tokenisation, and SEBI and the RBI are set to launch Demat 2.0 and a tokenised corporate bond.
+
+Meanwhile, asset tokenisation, as Nandan Nilekani explained at GFF 2026, means taking an asset, bundling all its attributes into a token, and making that token portable to another person. Similarly. and in March 2025 Nilekani [argued](https://www.medianama.com/2025/04/223-tokenization-land-assets-nandan-nilekani/) that tokenising fragmented land could unlock capital, since landowners cannot easily sell land or use it as collateral for credit.
+
+Also read:
+
+- [Maharashtra is working on a land tokenisation act: CM Devendra Fadnavis at GFF](https://www.medianama.com/2026/09/223-maharashtra-land-tokenization-devendra-fadnavis/)
+- [Nandan Nilekani's vision for asset tokenisation in India](https://www.medianama.com/2026/09/223-nandan-nilekanis-asset-tokenization/)
+
+# India's Competition Commission to examine Meta over blocking rival AI agents on WhatsApp
+
+India's competition regulator, the Competition Commission of India (CCI), said it will examine allegations that Meta is abusing its dominant position by blocking rival AI agents on WhatsApp, [Reuters reported](https://www.reuters.com/world/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-rival-ai-agents-2026-12-22/). The scrutiny follows a confidential filing on December 19 by the non-profit Together We Fight Society, which is seeking an interim order lifting the ban while the review is underway.
+
+Together We Fight Society (TWFS) is a Jaipur-based non-profit incorporated in May 2021 intended to take up public interest litigations (PLI) on issues including corruption, transparency and the environment, as MediaNama [reported in an interview with Dharnia](https://www.medianama.com/2021/09/223-interview-together-we-fight-society-apple/). Earlier. TWFS also challenged Apple's App Store practices, including its 30% in-app purchase fee. Later, [CCI investigation later found](https://www.reuters.com/technology/india-antitrust-probe-finds-apple-abused-position-apps-market-2024-07-12/) that Apple had exploited its dominant position in the market for app stores on iOS. Apple denied wrongdoing and the case was ongoing, as Reuters too noted.
+
+In parallel, the e Ministry of Electronics and Information Technology (MeitY) said it will call Meta to discuss its restrictive policy for AI agents on WhatsApp, said Ashwini Vaishnaw on, December 18, reported [The Times of India](https://timesofindia.indiatimes.com/business/india-business/govt-to-call-meta-over-wa-bar-on-rival-ai-assistants/articleshow/136862176.cms).
+
+> “We will call Meta to discuss why they have come up with a restrictive policy,”
+> – Ashwini Vaishnaw, Union IT Minister
+
+MediaNama had earlier reported that an individual user complained to CCI on December 12 seeking the regulator's clarification on whether it intended to intervene. Read MediaNama's [previous coverage](https://www.medianama.com/2026/12/223-meta-muse-ai-agent-india-whatsapp-competition-concerns/) here. 
+ 
+ **What is Meta's Muse AI agent, and what is it used for?**
+
+Muse is Meta's personal AI agent, a service that acts on a user's behalf rather than only answering questions. It was launched in India on December 16, just two days after rival agents, including Instinct, lost WhatsApp access in India and several other markets on December 14.
+
+Using the AI agents, users can generally delegate tasks such as shopping, booking tickets and travel, sending emails, ordering food and chasing refunds through WhatsApp's interface or Muse's [dedicated application.](https://play.google.com/store/apps/details?id=com.facebook.aura&hl=en_IN). As [reported](https://www.medianama.com/2026/12/223-meta-muse-ai-agent-india-whatsapp-competition-concerns/) by MediaNama, Meta has partnered with nearly 20 brands in India, including Zomato, Swiggy and MakeMyTrip, and has integrated UPI payments into the agent.  
+
+  **Why is it a competition issue?**
+
+WhatsApp prohibits AI providers from using its business platform while AI is the primary functionality of their service, “as determined by Meta in its sole discretion”. The update to the WhatsApp business application programming interface (API) policy, effective January 15, 2026, affected general-purpose chatbots such as ChatGPT and Perplexity, as well as Indian services such as Haptik AI and PuchAI, as MediaNama [reported](https://www.medianama.com/2025/10/223-whatsapp-bans-external-ai-providers-business-api/) in October 2025. Meta's own agent, Muse, operates on WhatsApp.
+
+Together We Fight Society argues in its filing that the policy “confers on Meta an unreviewable discretion over which of its competitors' products are permitted (on WhatsApp)” and that, “by reserving that position to Muse, Meta converts a network built by its users for messaging into an advantage in a different market”.
+
+> “For an Indian startup without a marketing budget, a chat thread on an application already installed on more than 500 million phones is the lowest-cost route to users.” -- Together We Fight Society  
+
+**India joins other markets where Meta's AI agent access on WhatsApp  has come under scrutiny:**
+
+- **[United Kingdom](https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp):** The Competition and Markets Authority opened an investigation on December 9, 2026, and imposed interim measures requiring Meta to allow other AI agents to operate on WhatsApp under the same terms that applied immediately before the investigation began.
+- **[European Economic Area (EEA)](https://www.medianama.com/2026/05/223-meta-free-whatsapp-access-ival-ai-chatbots-amid-eu-probe/):** Meta accepted the European Commission's order and allowed third-party AI agents to operate on its WhatsApp Business API in the region.
+- **[Brazil](https://www.gov.br/cade/en/matters/news/cade-launches-administrative-inquiry-against-meta):** The General Superintendence of Brazil's Administrative Council for Economic Defence (CADE) launched an administrative inquiry in January into alleged abuse of Meta's dominant position.
+- **[Turkey](https://kursunpartners.com/legal-bulletin/development/competition-board-meta-ai-whatsapp-investigation/):** The country's Competition Board opened an investigation in July over the same issue.
+ 
+Also Read: 
+- [Why enterprises aren't ready for AI Agents yet](https://www.medianama.com/2026/06/223-enterprise-ai-agent-deployment/) 
+- [Why AI Agents Need Digital IDs in Commerce](https://www.medianama.com/2026/02/223-agentic-commerce-india-ai-impact-summit/) 
+
+ 
+# MeitY summons Meta officials over content takedowns: Here's what we think
+
+Amidst the ongoing and growing spree of online censorship, the Ministry of Electronics and Information Technology (MeitY) has [taken cognizance](https://x.com/GoI_MeitY/status/2135315843924046171) of content takedowns and blockings by Meta on Instagram and Facebook, and summoned Meta officials to explain the reasoning behind that.  
+
+**How India stands in global takedowns**
+
+According to the figures in [Meta's transparency reporting](https://transparency.meta.com/reports/content-restrictions/), India recorded 54.4 lakh content restrictions standing only next to Indonesia
+
+[Chart to be placed here]
+ 
+**A brief list of Meta's recent run-ins with Indian government**: 
+
+- **Meta summoned over Prime Minister's reel removal:** Meta briefly removed a Facebook reel posted by Prime Minister Narendra Modi on July 23, 2026, during protests over the NEET-UG paper leak, restored it the same day, and [attributed](https://www.medianama.com/2026/07/223-india-summons-meta-global-affairs-chief/) the removal to a glitch in its automated filters. MeitY called that explanation "not reasonable" and summoned Meta global affairs president Joel Kaplan in person, asking why an official account with close to 400 million views was not recognised as one, and why users were shown notice of a legal request when no public evidence showed the government had sought it.
+
+- **Parliamentary panel sought Zuckerberg's apology:** The Parliamentary Standing Committee on Communications and Information Technology, chaired by Bharatiya Janata Party MP Nishikant Dubey, [asked](https://www.medianama.com/2026/08/223-it-panel-zuckerberg-apology-modi-facebook-video/) Meta chief executive Mark Zuckerberg to apologise within three days for the Prime Minister's video removal, warning that safe harbour under Section 79 of the Information Technology Act, 2000 could be withdrawn if he did not, treating an erroneous removal as the act of a publisher, not an intermediary.
+
+- **MeitY summoned Meta over CSAM ads on Instagram:** After a BBC investigation [found](https://www.medianama.com/2026/07/223-bbc-investigation-meity-summon-meta-instagram-ads-promoting-child-sexual-abuse-material/) paid ads using terms such as "rape video" and linking to Telegram channels selling child sexual abuse material for as little as Rs 99, MeitY said on July 4, 2026, it would summon Meta, then reportedly ordered all such ads disabled and a detailed explanation within seven days.
+
+- **WhatsApp ordered to hold usernames in India:** MeitY [issued a notice](https://www.medianama.com/2026/07/223-meity-notice-whatsapp-usernames-feature-prohibits-india-consultation-concludes/) directing WhatsApp not to roll out its usernames feature in India until consultations concluded to the government's satisfaction, arguing it could increase impersonation, phishing, fraud and digital arrest scams.
+
+- **Platforms told to prioritise government complaints:** In its October 8, 2026 advisory, MeitY [asked](https://www.medianama.com/2026/10/223-meity-labelling-social-media-synthetic-content/) platforms to accord priority to complaints from "authorised government agencies" on content with "potential implications for public order", and to label manipulated, synthetic or misleading content presented as a current event.
+
+- **Users must now be told of government takedowns:** After representations from affected users and High Court petitions, MeitY [wrote](https://www.medianama.com/2026/12/223-it-ministry-social-media-intermediaries-users-ovt-content-takedown-orders/) on November 30, 2026, asking intermediaries acting under Rule 3(1)(d) of the Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021, read with Section 79(3)(b) of the IT Act, to tell users the content affected, the action taken, the authority behind the intimation, and the legal grounds.
+
+- **Meta officials met the opposition over censorship:** Though not with Indian government, amid the Indian Youth Congress's campaign against online censorship, Meta officials [met](https://www.medianama.com/2026/11/223-meta-congress-youth-wing-online-censorship-campaign/) opposition members in November 2026, while a petition in the Delhi High Court sought to strike down Rule 4(4) of the IT Rules, arguing the API link and three-hour deadline "leave no scope for any human examination of individual items".
+
+ **MediaNama's take**
+
+MeitY can't act innocent when it comes to online censorship that had unleashed and scaled by India's centralised censorship facilitator Sahyog Portal. Because we cannot assume that Meta has been censoring information on its own whims or policies, though it is quite possible as of the allegations around[ keyword-based restrictions](https://www.medianama.com/2026/12/223-shadow-bans-takedowns-journalists-content-creators-platform-censorship/) on its platforms that several content creators and journalists have been flagging. An ambiguity Meta should definitely clarify. 
+
+However, before we put all the blame on Meta, we'll have to note how we have gotten here and MeitY's role in it. The Ministry of Home Affairs's Indian Cybercrime Coordination Centre (14C) that created and operates [Sahyog portal](https://www.medianama.com/2025/04/223-explained-what-is-the-sahyog-portal-that-x-called-out-for-censorship/). While MHA has created the infrastructure to facilitate the takedowns, MeitY has [amended the rules to facilitate the takedowns](https://www.medianama.com/2026/02/223-meity-shortens-takedown-timelines-impact-on-users/) that have now become automated without human oversight or reason. 
+
+Meta has [told](https://www.medianama.com/2026/12/223-meta-api-sahyog-portal-takedown-time-2hrs/) the Madras High Court that it now processes Sahyog Portal requests in 1.7 to 1.8 hours on average through "enhanced internal automation." We are raised multiple questions over the content moderation process at Meta. [Read them here. ](https://www.medianama.com/2026/12/223-meta-api-sahyog-portal-takedown-time-2hrs/)
+
+A government that scales the portal, opens it to about [16,000 police stations](https://www.medianama.com/2026/05/223-event-report-it-rules-future-of-online-speech-in-india/), flags over 1.95 lakh items in just five months, making it [one blocking order every 68 seconds](https://indianexpress.com/article/business/india-social-media-blocking-orders-sahyog-portal-10837791/), as The Indian Express reported and issues 5,358 takedown notices, covering 190,633 URLs, making it[ one URL every six minutes ](https://www.medianama.com/2026/11/223-gujarat-police-one-url-every-six-minutes-sahyog/)as the Gujrat police's RTI response revealed and amends the IT Rules to mandate the take downs under [just three-hours](https://www.medianama.com/2026/02/223-meity-shortens-takedown-timelines-impact-on-users/) can't definitely claim the Innocence over current free speech restrictions that India is facing. 
+
+Nonetheless, MeitY's summons should at least result in some productive outcomes in the favour of free speech-- unlike the previous summons that felt more like [theatrics](https://x.com/nixxin/status/2135323134752629217), as MediaNama's editor has pointed out on X. He further added: 
+
+> **This is theatre from MEITY.**
+> 
+> Apar and i wrote about this in April. 
+> 1. Give a platform 3hrs to decide, and they'll block by default .
+> 2. Ask a platform to give API for blocking and the ministry will block indiscriminately by default 
+> 3. Enable hundreds of govt agencies the ability to send takedown requests without accountability , and platform will block out of fear.
+> 
+> Meta is at fault for the API. MEITY is at fault for the censorship by default system it created.
+> 
+> -- [Nikhil Pahwa, MediaNama editor.](https://x.com/nixxin/status/2135323134752629217) 
+
+Infact, since MietY has at least acknowledged the censorship that has gone evidently overboard, it should amend the IT Rules in the favour of free speech after consulting with concerned experts publicly. India standing second only to Indonesia, a country that is considered an [authoritarian regime](https://www.economist.com/briefing/2026/05/14/indonesias-president-is-jeopardising-the-economy-and-democracy), is a position no electoral democracy should accept as normal.
+
+**Also read:**
+
+ - [ Exclusive: Meta’s API link to Sahyog Portal brought content takedown time to under 2 hrs](https://www.medianama.com/2026/12/223-meta-api-sahyog-portal-takedown-time-2hrs/)
+ - [Keyword-based shadow bans? Journalists, content creators raise concerns over platform censorship](https://www.medianama.com/2026/12/223-shadow-bans-takedowns-journalists-content-creators-platform-censorship/)
 # TRAI leaves dedicated private telecom connections to open markets under its watch
 
 The Telecom Regulatory Authority of India (TRAI) suspended the tariffs for all Domestic Leased Circuits (DLCs). A DLC is a private, dedicated telecom link between two or more locations of the same customer, like banks, hospitals or government offices. 
