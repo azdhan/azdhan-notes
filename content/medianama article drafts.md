@@ -1,3 +1,139 @@
+ **# Meta’s API link to Sahyog Portal brought average takedown time under two hours: Its affidavit in Madras HC
+
+Meta has told the Madras High Court that it has set up an API integration linking the Ministry of Home Affair’s (MHA) Sahyog Portal directly to its systems, and that it acts on content-removal requests filed through the portal in about 1.7 to 1.8 hours on average using their “enhanced internal automation”
+
+MediaNama reviewed a copy of Meta's affidavit, which an advocate shared with us on the condition of anonymity.
+
+What Meta said on the API integration:
+
+"Meta has not only onboarded onto the Sahyog Portal but has also successfully implemented an Application Programming Interface (API) integration. This integration directly connects the Sahyog Portal with Meta's systems, enabling a nearly immediate exchange of information." [...] "this integration and Meta's further process improvements have enabled it to action unlawful content within the prescribed 3 hour timeline. Through enhanced internal automation, Meta has achieved an average turn around time of 1.7 to 1.8 hours for content removal requests submitted on the Sahyog Portal, with MHA and the Indian Cybercrime Coordination Centre (I4C) recognizing Meta's compliance rate as the swiftest among the industry."
+
+– Meta's affidavit in Madras HC.
+
+What Meta API integration with Sahyog portal mean: 
+
+An API (application programming interface) key is the software link that lets two systems or apps exchange data automatically, without a person manually sending and processing each request each time.
+
+In short, an API key enables one system (like Meta) to communicate with another system (like Sahyog portal) to process a certain information (like taking down certain flagged post/URL). 
+
+Meta requested for API integration with Sahyog, says Govt: 
+
+On August 20, the Press Information Bureau's (PIB) fact-check unit [said](https://x.com/PIBFactCheck/status/2090356817385971793): "The API integration with Meta took place in 2025 at the request of Meta," while calling the [Indian Express article](https://indianexpress.com/article/business/india-social-media-blocking-orders-sahyog-portal-10837791/) as a "misleading" article. However, the PIB response did not clarify what the integration allows agencies to do.
+
+On top of this automated censorship mechanism, MediaNama [learnt](https://www.medianama.com/2026/10/223-meity-labelling-social-media-synthetic-content/) that the Ministry of Electronics and Information Technology (MeitY) has asked social media platforms to give priority to complaints from “authorised government agencies” about content with “potential implications for public order.” 
+
+What is the case about: Meta made this disclosure in an affidavit before the Madras High Court in Dr G. Chandrabose's petition, W.P. (Crl.) No. 2249 of 2026 against the Director General of Police and 25 others, including all major intermediaries. He alleges a digital smear campaign between May and June 2026 against the DMK and its leaders, through false, fabricated, morphed, defamatory and AI-generated content. Meta noted that the URLs named in the complaints were already inaccessible and would cooperate with law enforcement agencies in producing user-account information. Meta says it already preserves removed content and associated records for 180 days under Rule 3(1)(g) of the 2021 IT Rules.  
+
+In the same affidavit, Meta laid out its three-step process to deal the content on its platform:
+
+1. AI to remove 'violent or unlawful content': Meta said that it employs "technology like Artificial Intelligence ("AI") and machine learning ("ML") to combat violating / unlawful content" to remove the content or to disable the account if it violates Meta's policies.
+    
+2. If removed content is reuploaded, Meta identifies it: It also said that when it identifies a certain content as violating its policies, it said it uses "technology to action identical instances of such content" and also "to action any identical instances of content that may be uploaded in the future."
+    
+3. Automated tools to identify and remove CSAM content: Meta said it has deployed automated tools, to identify and remove content depicting rape, child sexual abuse material (CSAM) and other sexually explicit content specified under the with Rule 4(4) of the 2021 IT Rules.
+    
+
+What are don’t know: 
+
+- Who takes the final decision of takedown? If an URL is flagged on Sahyog portal by the concerned law enforcement offiical, is removal determined by a Meta employee reviewing that specific content? Or, just Meta's so-called enhanced “internal automation,” takes the final decision without any human intervention? We are not sure where the human-in-the-loop happens– if at all it does.
+    
+- Does the flag itself trigger takedown by default? Does the designated official’s submission through the Sahyog portal, possibly via their Meta API integration, seeking the removal of certain content is sufficient for Meta's internal systems to call a takedown without any reasoned challenge?
+    
+- What exactly has Meta automated? Which steps has its "enhanced internal automation" taken over, like  receiving and matching requests, judging illegality or policy violation, removing content, disabling accounts, and which parts of the process still require manual approval?
+    
+- Does Meta independently test the request? Before taking down the content, does Meta even check the requesting officer's authority, the specificity of the URL and the content it holds? Does Meta test this with the fundamental right to speech and the reasonable restrictions laid out under the and the Article 19? Or, does Meta just accept the mere flagging via Sahyog portal to remove the content? 
+    
+- How does Meta match the identical copies of already flagged content? For copies already online or uploaded later, who or what decides that content is identical enough to block under Rule 4(4), and is that match human-reviewed before any account action?
+    
+
+We have emailed these questions to Meta seeking clarity. We will update the copy if they will respond. 
+
+The scale of online censorship in India:
+
+In April 2026, [The Hindu reported](https://www.medianama.com/2026/04/223-meta-instantly-blocks-content-india/), citing an anonymous source from Meta, that India is among the few countries where Facebook and Instagram now automatically restrict content "at scale and based on local law requirements." 
+
+To illustrate the scale of this automated censorship using Sahyog portal, a few figures: 
+
+For every 68 seconds, one blocking order was issued using Sahyog Portal, [Indian Express reported](https://indianexpress.com/article/business/india-social-media-blocking-orders-sahyog-portal-10837791/). Cumulatively, about nearly 1.95 lakh content was flagged in just five months, it reported.
+
+On average, Gujarat Police flagged one URL every six minutes on Sahyog Portal, revealed a [RTI reply](https://www.medianama.com/2026/11/223-gujarat-police-one-url-every-six-minutes-sahyog/).  Gujarat Police have issued 5,358 takedown notices, covering 190,633 URLs, to all intermediaries through the Sahyog Portal over the past two years, possibly since October 2024, when MHA launched the portal.
+
+About 16,000 police stations have access to the Sahyog portal as per the Ministry of Home Affairs (MHA) submission to the Gujarat High Court, said Rahil Chatterjee, Principal Associate at Ikigai Law, at a [MediaNama discussion on IT Rules and censorship.](https://www.medianama.com/2026/05/223-event-report-it-rules-future-of-online-speech-in-india/)
+
+Interestingly, Indian Cyber Crime Coordination Centre (I4C), which comes under the MHA and operates Sahyog Portal, said that it does not hold records of the Sahyog Portal, including “details of notices issued, actions taken, investigation outcomes, and jurisdiction-specific statistics” in an [RTI reply](https://www.medianama.com/2026/10/223-i4c-sahyog-portal-takedown-records-rti/) to MediaNama. It stated that its function is just to facilitate the takedowns. 
+
+The legal challenge to automated takedowns: 
+
+On November 25, Manu Jain of the Indian Youth Congress (IYC) [moved the Delhi High Court](https://www.medianama.com/2026/11/223-youth-congress-delhi-hc-meta-rahul-gandhis/) to strike down Rule 4(4) of the IT Rules, arguing the volume of requests, the API link and the three-hour deadline "leave no scope for any human examination of individual items". 
+
+Concerning the scale of automated censorship, Meta’s officials [reportedly](https://www.medianama.com/2026/11/223-meta-congress-youth-wing-online-censorship-campaign/) held a closed door meeting in November 2026 with India’s opposition party members. 
+
+When [LiveLaw’s reels were blocked](https://www.medianama.com/2026/10/223-instagram-restores-livelaw-reel/) within 15 minutes of uploading (later  restored), [LiveLaw too has challenged the automated content takedowns](https://www.medianama.com/2026/11/223-delhi-hc-livelaws-content-blocking-it-rules/). In this case, the Delhi High Court issued notice in that case on November 19, 2026.
+
+Note: Readers can follow Dr G. Chandrabose's petition, using this case number: W.P. (Crl.) No. 2249 of 2026
+
+Also read
+
+- [Is Meta blocking keywords and hashtags in India at the government's request?](https://www.medianama.com/2026/11/223-meta-instagram-keyword-hashtag-blocking-india/)
+    
+- [Meta's officials met Congress amid censorship campaign](https://www.medianama.com/2026/11/223-meta-congress-youth-wing-online-censorship-campaign/)**
+# WhatsApp Business API numbers are going offline as SIM binding rolls out
+
+As [WhatsApp has already begun rolling out SIM binding](https://www.medianama.com/2026/12/223-whatsapp-rolling-out-sim-binding-india/) in India, with a new notice appearing on devices running the latest version of the app from 18 December, the rollout is now started impacting the businesses who rely on WhatsApp Business API. 
+
+Gagandeep Singh Sapra, Delhi-based entreprenuer of multiple companies including a cloud kitchen, co-working space, cloud hosting and education [posted](https://x.com/TheBigGeek/status/2135636496892023052) that their business support desk numbers are linked to the WhatsApp Business Platform, Meta's application programming interface (API) for businesses and these were "going offline one by one." 
+
+https://x.com/TheBigGeek/status/2135636496892023052 
+
+He further added that because of SIM binding messages could not reach the mobile numbers that do not have a WhatsApp application installed on the device. The SIM could have been on a non-Android and non-iOS feature phones, where even if WhatsApp is available, we are not sure if messaging platforms would deploy SIM binding for such small user base. 
+
+In an [earlier post the same day](https://x.com/TheBigGeek/status/2135625588526457315), he said WhatsApp Business numbers had started disconnecting from devices where SIM binding could not be verified, and stressed that these numbers were not on the WhatsApp client mobile application, only on the WhatsApp Business API with Meta.
+
+> **"We lost all our templates, we have to now verify the number all over again** and then wait for our send limits to come back, what cruel joke this SIM binding is on a business - no one thought through of what will happen even at @Meta or their muse is crazy" – Gagandeep Singh Sapra, [post on X](https://x.com/TheBigGeek/status/2135723471636451583),  
+
+Meanwhile, Shachin Bharadwaj, another Entrepreneur who runs WhatsApp-based business, TaskEye. It can let the users to complete certain checklists and send photos on WhatsApp, for the employer to see live reports without installing any dedicated app.
+
+ He too wrote on X that WhatsApp specifically does not allow the app to be installed and used for Business API numbers, he [wrote](https://x.com/shachinb/status/2135961844955394107). He then asked: how is SIM binding supposed to work for such cases? He asked for better support from WhatsApp while tagging[ Kunal Shah](https://www.medianama.com/2026/06/223-kunal-shah-cred-ceo-lead-whatsapp-meta/), the new CEO of WhatsApp. 
+
+> "Does anybody know what’s the way for Business API numbers? [@WhatsApp](https://x.com/WhatsApp) specifically doesn’t allow you to install and use their app for such numbers. So how is SIM binding supposed to work for such cases? There need to better support for this [@kunalb11](https://x.com/kunalb11)" -- Shachin Bharadwaj
+ 
+**Some context:** 
+
+The Department of Telecommunications (DoT), India's telecom ministry, issued its SIM binding directions in [November 2025](https://www.medianama.com/2025/11/223-dot-sim-binding-directions-to-whatsapp-and-telegram/).  The directions require certain messaging apps, including WhatsApp and Telegram among others, that use a mobile number to identify users to keep each account tied to the KYC-verified SIM registered to it.  
+
+At MediaNama's [13 November 2026 discussion](https://www.medianama.com/2026/11/223-dot-sim-binding-rules-what-stops-working/) on the technical issues, telecom expert Parag Kar set out the three ways an app can check a SIM, and the limit of each:
+
+- **Ask the operating system whether the registered SIM is still in the phone.** This is a yes-or-no answer from the handset. It needs no cellular signal, so it works on Wi-Fi, but it establishes only that the SIM is present, not that the operator still considers the subscription active.
+- **Ask the operator through GSMA CAMARA.** CAMARA, the GSMA standard interface for operator network services, lets an app ask whether a SIM is active on the network. It needs connectivity and is a billable lookup.
+- **Send an SMS from the handset to the operator**, as payment apps do at registration. It also needs connectivity and an active subscription.
+
+ DoT later told platforms to run these checks [every 24 hours](https://www.medianama.com/2026/11/223-dot-clarifies-sim-binding-24-hour-checks/), according to a source familiar with the implementation. 
+
+**Recent updates around SIM binding:**
+
+- **On December 10,** 2026, DoT told six messaging apps (WhatsApp, Telegram, JioChat, Arattai, ShareChat and Signal) that existing users could continue while platforms took graded steps, binding accounts “to the extent technically feasible”, as [MediaNama reported](https://www.medianama.com/2026/12/223-dot-softens-sim-binding-mandate/).
+- **On December 12,**, a Press Information Bureau release [dropped](https://www.medianama.com/2026/12/223-dot-changes-sim-binding-mandate-again-48-hours/) that feasibility qualifier, fixed SIM binding for new accounts to January 1, 2027, and restored the endpoint for existing users: prompts and phased restrictions first, and “ultimately log out a non-compliant account” after adequate opportunity.
+- **On December 15**, IFF wrote to DoT, to the Home Ministry committee and to the parliamentary committees on subordinate legislation, asking DoT to publish the four unpublished documents that carry the operative requirements, pause the checks from January 1, 2027, and hold a public consultation, as [MediaNama reported](https://www.medianama.com/2026/12/223-dot-softens-sim-binding-mandate/).
+
+**Why WhatsApp Business API could break:** 
+
+As detailed above, the distinction between the initial check, like UPI apps, and the other two methods illustrates the is the whole technical problem and the inconvenience it would cost to the users.  
+Moreover, the business use cases via WhatsApp Business API is something that would break depending on how SIM binding is working for businesses and if Meta would plan any feasible alternate solution specifically for the businesses. 
+
+MediaNama's recent discussion on SIM binding anticipated the impact on the business cases, especially in the instances where one number shared by several staff, API and CRM integrations, desktop sessions away from the registered phone. We have identified the those specific use cases from the discussion [here](https://www.medianama.com/2026/11/223-dot-sim-binding-rules-what-stops-working/). 
+
+We are not sure how SIM binding would work with API-only use cases, because DoT has neither published neither the threat model nor the exact technical operating criteria for the platforms to follow and for the users to know. 
+
+MediaNama also listed [ten questions DoT has yet to answer](https://www.medianama.com/2026/11/223-questions-dot-must-answer-on-sim-binding/), including why DoT hasn't consulted public and experts to such a regualtion that would have wide impact on the regular users as well as businesses. 
+
+**Also read:**
+ 
+- [DoT changes its stance on SIM binding in under 48 hours, drops technical feasibility qualifier](https://www.medianama.com/2026/12/223-dot-changes-sim-binding-mandate-again-48-hours/)
+- [MHA committee rejects WhatsApp's risk-based SIM-binding proposal](https://www.medianama.com/2026/12/223-mha-committee-whatsapp-sim-binding-proposal/)
+- [IFF asks DoT to withdraw SIM binding mandate and hold public consultations](https://www.medianama.com/2026/12/223-iff-dot-withdraw-sim-binding/)
+ 
+
+
 # SEBI cautions investors against unregulated platforms offering fractional real estate ownership through digital tokens
 
 The Securities and Exchange Board of India (SEBI), India's securities regulator [asked](https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797848868907.pdf) investors to be "very careful" before investing through platforms offering fractional ownership in real estate, and said investors who want a regulated route should use SEBI-registered Real Estate Investment Trusts ([REITs](https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=42)) and [SM-REITs.](https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=48)
