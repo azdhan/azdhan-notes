@@ -63,3 +63,8 @@ ISSUES WITH / IN AI:
 1. Reasoned by Nikhil Pahwa
 2. https://importai.substack.com 
 
+# courses 
+[[thinking with ai stanford]]
+
+
+
