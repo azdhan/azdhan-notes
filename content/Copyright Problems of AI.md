@@ -1,5 +1,8 @@
 #technology/ai #techpolicy/ai 
 # copyright
+
+under US and India copyright law and bernes convention, creators get the copyright protections the moment the work is created, not when it is registered. therefore it is important to have a provable evidence in courts. 
+
 Under the copyright debate, these are the few aspects that can be used to bring in the fair use doctrine to argue against the copyright infringement:
 - transformative usage: satire/comedy, critique, explanation    
 - incidental usage (like stock footage)
@@ -15,7 +18,7 @@ Under the copyright debate, these are the few aspects that can be used to bring 
 
 # what we should/can do?
 1. lets not make ai system train on the publicly available personal data. 
-	1. why? personal data is personal data irrespective of whether it is in public or private. if not, it can lead up to severe personality rights and identity theft related issues. but, celebs can go to courts and try/claim to protect it, but what about the common individuals?
+	1. why? personal data is personal data irrespective of whether it is in public or private. if not, it can lead up to severe personality rights and identity theft related issues. but, celebs can go to courts and try/claim to protect it, but what about the common individuals? in that case, then the question to be asked: how do we design the system that allows the identification of personal data?
 	2. if the publicly available private info is fed into ai systems (like almost every other major ai company) and that govt/surveillance-state has the access to it, then is it not a concern?
 2. should the private company's datasets be [opened](https://www.linkedin.com/posts/nikhilpahwa_openai-usage-for-defence-military-spying-activity-7151820857168781312-OcOP/) up for the people/govt to scrutinise?
 	1. something similar happened when NYT sued openai and the court wanted to see the logs, the chatgpt [claimed](https://www.medianama.com/2025/06/223-openai-pushes-back-against-courts-data-retention-order/) the "privacy" of the users as the reason to not to disclose the data. but, eventually it had to receed to the court and yet to [open](https://www.medianama.com/2025/12/223-us-court-openai-release-20m-chatgpt-logs-copyright-case/) the datasets for the courts to scrutinise (not sure)
