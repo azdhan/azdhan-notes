@@ -18,7 +18,7 @@ what could be the reasons for cheating/infidelity:
 if a person cheats and breaks the marriage for that person, the affair may still break along with the affair itslef esepcaily if the affiar iss led with the ficticious/adventerous tale away from the so called happy marriage-- if they had a happy marriage. 
 
 connected: 
-[[notes from india's private investigator for relationships on infidelity]] \ [[mating in captivity notes]]
+[[notes from india's private investigator for relationships on infidelity]] \ [[mating in captivity]]
 
 
 # public mobility and women

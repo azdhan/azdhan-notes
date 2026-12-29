@@ -1,3 +1,3 @@
 books that i am currently reading: 
-- [[mating in captivity notes]]
+- [[mating in captivity]]
 - 

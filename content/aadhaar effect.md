@@ -5,9 +5,6 @@ aadhaar is about identification of people. sometimes for the public service deli
 ## where i disagree with the authors
 **privacy is not a problem to the commers, they might argue** they cite that the villagers had seen some benefits and therefore they accepted it despite any qualms about the privacy. that doesnt mean that are okay with the privacy invasion. 
 - you cant claim the unconsented consent of the uneducated/unaware commers while you keep mum about the explicit/evidential illustrations of privacy violations and poor safeguards. 
-
-
-
 ## some questions to ponder later 
 
 what did these guys thought of aahdar duringits SC hearing: srinivas kodalli, kiran jonnalagadda, [usha ramanathan](https://www.google.com/search?q=usha+ramanathan+on+aadhaar&sca_esv=3091aafe0b9f6d1a&sxsrf=APpeQnu4nYdDN_73Uw3TAA2_LEGN8rkL9w%3A1783957193289&ei=yQZVarScEaevseMPrJPd4AE&biw=1310&bih=845&ved=0ahUKEwj0pLO2_s-VAxWnV2wGHaxJFxwQ4dUDCBA&uact=5&oq=usha+ramanathan+on+aadhaar&gs_lp=Egxnd3Mtd2l6LXNlcnAiGnVzaGEgcmFtYW5hdGhhbiBvbiBhYWRoYWFyMgYQABgWGB4yCxAAGIAEGIoFGIYDMgsQABiABBiKBRiGAzILEAAYgAQYigUYhgMyBRAAGO8FMggQABiABBiiBDIIEAAYgAQYogRI2BJQ8wRY3hBwAXgBkAEAmAHyAaAB5A-qAQUwLjguM7gBA8gBAPgBAZgCDKACihDCAgoQABhHGNYEGLADwgIKEAAYgAQYFBiHAsICBRAAGIAEmAMAiAYBkAYGkgcFMS44LjOgB6QmsgcFMC44LjO4B4cQwgcGMC4xMC4yyAcYgAgB&sclient=gws-wiz-serp) and anand venkatanarayanan, jean dreaze, devdutt pattnaik, (hasgeek yoiutube channel has some good lectures on aadhaar)

@@ -42,7 +42,7 @@ The broken windows theory states that visible signs of minor disorder, vandalism
 # l,ove / life
 you arrive at their best weekend and expect the best days feven from the rainy weekdays. its like you went to goa and immediately feel like you want to settle there but you hate it the week you have moved in. this is tyhe analogy given by [val](https://www.youtube.com/watch?v=5UD1rVxfEGE), one of the best personal essay narrators on youtube., her argument is
 - see the people fully for waht they are
-- but, once you stop being a tourist you start begin to see the seasons change and you adapt it. but, each adapt means that they are each compromise? this again conects with the idea discussed in [[mating in captivity notes]]
+- but, once you stop being a tourist you start begin to see the seasons change and you adapt it. but, each adapt means that they are each compromise? this again conects with the idea discussed in [[mating in captivity]]
 - there is nothing wrong in calling out the behaviour of the partner rather than understanding/accepting all the time. how do we develop then? 
 
 

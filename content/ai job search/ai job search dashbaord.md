@@ -1,6 +1,107 @@
 # AI Job Search Dashboard
 
 <!-- NEW DAY BLOCKS GO DIRECTLY BELOW THIS LINE (latest day on top). One "## Month, Date, Year" block per day, table sorted by Score descending. -->
+## December 29, 2026
+
+**Source:** LinkedIn jobs-guest (`linkedin-search` CLI): 25 keywords x 3 locations (remote / Hyderabad / Bengaluru) + freehire public API: India
+**Queries:** `policy writer` | `policy researcher` | `culture writer` | `film critic` | `editorial writer` | `opinion writer` | `thought leadership` | `tech journalist` | `research writer` | `tech policy reporter` | `technology policy correspondent` | `digital policy analyst` | `internet governance fellow` | `staff writer` | `tech policy` | `assistant editor` | `content policy analyst` | `trust and safety analyst` | `editorial technologist` | `columnist` | `opinion editor` | `science writer` | `copy editor` | `sub-editor` | `features writer`
+**Results:** 87 new unique cards after dedupe (62 linkedin / 25 freehire)
+**Filter:** posted in last 24 hours (`--jobage 1`), title gate applied | scored 2026-12-29 (title-level triage, no postings fetched)
+
+Ranking: same framework as the older blocks - Tech 30 / Exp 25 / Behavioral 15 / Career 30, title-level triage (no full postings fetched). ✓ = Remote / Hyderabad / Bengaluru | ? = city not stated, remote unconfirmed | ⚠ = other city, relocation likely. Ties broken by location preference (remote, Hyderabad, Bengaluru), then newer posting.
+
+| # | Score | Verdict | Role | Company | Loc | Posted | Apply | Notes |
+| --- | ----- | ------- | ---- | ------- | --- | ------ | ---- | ----- |
+| 1 | 68 | Good Fit | Multimedia Journalist | AIM | ✓ Bengaluru | Dec 29 | [Apply](https://in.linkedin.com/jobs/view/multimedia-journalist-at-aim-4507019185) | [li] multimedia journalist, AIM |
+| 2 | 66 | Good Fit | Senior Manager / Principal, Data Governance & Responsible AI | Athena Infonomics | ✓ Remote | Dec 29 | [Apply](https://in.linkedin.com/jobs/view/senior-manager-principal-data-governance-responsible-ai-at-athena-infonomics-4505838026) | [li] data governance & responsible AI, principal |
+| 3 | 66 | Good Fit | Executive Editor- Business | Jagran New Media | ✓ Remote | Dec 29 | [Apply](https://in.linkedin.com/jobs/view/executive-editor-business-at-jagran-new-media-4505846700) | [li] executive editor business, Jagran New Media |
+| 4 | 62 | Good Fit | Senior Consultant, Information Governance & Privacy Services \| Technology | FTI Consulting | ✓ Remote | Dec 29 | [Apply](https://in.linkedin.com/jobs/view/senior-consultant-information-governance-privacy-services-technology-at-fti-consulting-4506898476) | [li] info governance & privacy consulting, tech |
+| 5 | 62 | Good Fit | Content Writer (Art, Culture & Creative Storytelling) | Arts To Hearts Project | ✓ Remote | Dec 29 | [Apply](https://in.linkedin.com/jobs/view/content-writer-art-culture-creative-storytelling-at-arts-to-hearts-project-4505586098) | [li] content writer art/culture/creative storytelling |
+| 6 | 62 | Good Fit | English Content Writer | ITV Digital (India News, NewsX, Inkhabar, The Daily Guardian) | ⚠ Okhla | Dec 29 | [Apply]() | [fh] English content writer, news networks |
+| 7 | 60 | Good Fit | Principal Data & AI Governance Analyst | Providence India | ✓ Hyderabad | Dec 28 | [Apply](https://in.linkedin.com/jobs/view/principal-data-ai-governance-analyst-at-providence-india-4503168442) | [li] principal data & AI governance analyst |
+| 8 | 60 | Good Fit | Tech & Data - AI Governance - Senior Manager | PwC Acceleration Center India | ✓ Bengaluru | Dec 28 | [Apply](https://in.linkedin.com/jobs/view/tech-data-ai-governance-senior-manager-at-pwc-acceleration-center-india-4435691454) | [li] AI governance senior manager, PwC |
+| 9 | 58 | Moderate Fit | Research-Based Video Scriptwriter & Content Producer | K.R. Mangalam University | ✓ Remote | Dec 29 | [Apply](https://in.linkedin.com/jobs/view/research-based-video-scriptwriter-content-producer-at-k-r-mangalam-university-4507023710) | [li] research-based video scriptwriter & producer |
+| 10 | 56 | Moderate Fit | Manager, Data Governance | Standard Chartered India | ✓ Bengaluru | Dec 29 | [Apply](https://in.linkedin.com/jobs/view/manager-data-governance-at-standard-chartered-india-4505837732) | [li] data governance manager, banking |
+| 11 | 54 | Moderate Fit | Trust & Safety Associate | Accenture in India | ✓ Bengaluru | Dec 29 | [Apply](https://in.linkedin.com/jobs/view/trust-safety-associate-at-accenture-in-india-4507000524) | [li] trust & safety associate, Accenture |
+| 12 | 52 | Moderate Fit | Legal Editor | The Bar Bulletin | ✓ Remote | Dec 29 | [Apply](https://in.linkedin.com/jobs/view/legal-editor-at-the-bar-bulletin-4505854160) | [li] legal editor, legal publication |
+| 13 | 50 | Moderate Fit | Associate or Senior Editor (Computer Science) | Springer Nature | ✓ Remote | Dec 29 | [Apply](https://in.linkedin.com/jobs/view/associate-or-senior-editor-computer-science-at-springer-nature-4505877467) | [li] associate/senior editor CS, academic publisher |
+| 14 | 50 | Moderate Fit | Senior Editor or Associate Editor | Springer Nature | ✓ Remote | Dec 28 | [Apply](https://in.linkedin.com/jobs/view/senior-editor-or-associate-editor-at-springer-nature-4490295536) | [li] senior/associate editor, Springer Nature |
+| 15 | 50 | Moderate Fit | Founder Brand & Thought Leadership Manager | XSEED Education | ⚠ Gurugram | Dec 28 | [Apply]() | [fh] founder brand & thought leadership, education |
+| 16 | 48 | Moderate Fit | Communications Intelligence Analyst | Moody's Corporation | ✓ Remote | Dec 29 | [Apply](https://in.linkedin.com/jobs/view/communications-intelligence-analyst-at-moody-s-corporation-4491540764) | [li] communications intelligence analyst, Moody's |
+| 17 | 48 | Moderate Fit | YouTube Content Strategist | RupeeQ | ✓ Remote | Dec 29 | [Apply](https://in.linkedin.com/jobs/view/youtube-content-strategist-at-rupeeq-4505868654) | [li] YouTube content strategist, fintech |
+| 18 | 46 | Moderate Fit | Assistant Manager / Manager - Research | ARPAN | ✓ Remote | Dec 29 | [Apply](https://in.linkedin.com/jobs/view/assistant-manager-manager-research-at-arpan-4496711333) | [li] assistant manager/manager research, ARPAN |
+| 19 | 44 | Weak Fit | Regulatory Affairs Lead | Adani Green Energy Ltd. | ✓ Remote | Dec 28 | [Apply](https://in.linkedin.com/jobs/view/regulatory-affairs-lead-at-adani-green-energy-ltd-4473394622) | [li] regulatory affairs lead, energy |
+| 20 | 44 | Weak Fit | Content Editor, CS4 (Customer Service Stores Solutions) Content | Amazon | ✓ Hyderabad | Dec 29 | [Apply](https://in.linkedin.com/jobs/view/content-editor-cs4-customer-service-stores-solutions-content-at-amazon-4506881555) | [li] content editor, Amazon customer service |
+| 21 | 44 | Weak Fit | Script Writer | Primetrace | ✓ Bengaluru | Dec 29 | [Apply](https://in.linkedin.com/jobs/view/script-writer-at-primetrace-4503204023) | [li] script writer, Primetrace |
+| 22 | 42 | Weak Fit | Data Research – Associate | S&P Global | ✓ Hyderabad | Dec 28 | [Apply](https://in.linkedin.com/jobs/view/data-research-%E2%80%93-associate-at-s-p-global-4505802165) | [li] data research associate, S&P Global |
+| 23 | 42 | Weak Fit | Junior Research Analyst | Diligent | ✓ Bengaluru | Dec 29 | [Apply](https://in.linkedin.com/jobs/view/junior-research-analyst-at-diligent-4496481095) | [li] junior research analyst, Diligent |
+| 24 | 40 | Weak Fit | Assistant Editor: ELT | Viva Books Private Limited | ✓ Remote | Dec 29 | [Apply](https://in.linkedin.com/jobs/view/assistant-editor-elt-at-viva-books-private-limited-4505051857) | [li] assistant editor, ELT publishing |
+| 25 | 40 | Weak Fit | Copywriting Senior Analyst | Accenture in India | ✓ Remote | Dec 29 | [Apply](https://in.linkedin.com/jobs/view/copywriting-senior-analyst-at-accenture-in-india-4506892968) | [li] copywriting senior analyst, consulting |
+| 26 | 40 | Weak Fit | District Transformation Fellow – Tourism & Economic Development | Skilido | ✓ Remote | Dec 28 | [Apply](https://in.linkedin.com/jobs/view/district-transformation-fellow-%E2%80%93-tourism-economic-development-at-skilido-4505028587) | [li] district transformation fellow, tourism/econ dev |
+| 27 | 40 | Weak Fit | Lead Governance Risk & Compliance Analyst | Providence India | ✓ Hyderabad | Dec 28 | [Apply](https://in.linkedin.com/jobs/view/lead-governance-risk-compliance-analyst-at-providence-india-4499245803) | [li] lead GRC analyst, Providence |
+| 28 | 40 | Weak Fit | Punjab State Project Head – Survey & Research | SCORE | ⚠ Chandigarh | Dec 28 | [Apply]() | [fh] survey & research project head, Chandigarh |
+| 29 | 38 | Weak Fit | Copywriting Manager | Accenture in India | ✓ Remote | Dec 29 | [Apply](https://in.linkedin.com/jobs/view/copywriting-manager-at-accenture-in-india-4506899607) | [li] copywriting manager, consulting |
+| 30 | 38 | Weak Fit | AI Analyst | Persistent Systems | ✓ Hyderabad | Dec 29 | [Apply](https://in.linkedin.com/jobs/view/ai-analyst-at-persistent-systems-4505054848) | [li] AI analyst, IT consulting |
+| 31 | 36 | Weak Fit | Content and Research Intern | AMAMRI LAWYERS | ✓ Remote | Dec 28 | [Apply](https://in.linkedin.com/jobs/view/content-and-research-intern-at-amamri-lawyers-4505577628) | [li] content & research intern, law firm |
+| 32 | 36 | Weak Fit | Technical Content Writer | CloudLeap | ✓ Hyderabad | Dec 28 | [Apply](https://in.linkedin.com/jobs/view/technical-content-writer-at-cloudleap-4505008422) | [li] technical content writer, CloudLeap |
+| 33 | 34 | Weak Fit | Solutions Architect, Trust & Safety \| TP.ai | TP | ✓ Remote | Dec 28 | [Apply](https://in.linkedin.com/jobs/view/solutions-architect-trust-safety-tp-ai-at-tp-4498469525) | [li] solutions architect, trust & safety |
+| 34 | 34 | Weak Fit | Content Writer (B2B SaaS) | Infrasity | ✓ Remote | Dec 28 | [Apply](https://in.linkedin.com/jobs/view/content-writer-b2b-saas-at-infrasity-4505584786) | [li] content writer, B2B SaaS |
+| 35 | 34 | Weak Fit | Beauty Editor | Riceē | ⚠ Noida | Dec 29 | [Apply]() | [fh] beauty editor, lifestyle, onsite Noida |
+| 36 | 34 | Weak Fit | Senior Content Writer | Whizz HR | ⚠ Mumbai | Dec 29 | [Apply]() | [fh] senior content writer, HR/staffing |
+| 37 | 32 | Weak Fit | Content Writer | Whizz HR | ✓ Remote | Dec 29 | [Apply](https://in.linkedin.com/jobs/view/content-writer-at-whizz-hr-4507031508) | [li] content writer, HR/staffing agency |
+| 38 | 32 | Weak Fit | YouTube Scriptwriter - Surat Only \| Full-Time | BunnySpride | ✓ Remote | Dec 29 | [Apply](https://in.linkedin.com/jobs/view/youtube-scriptwriter-surat-only-full-time-at-bunnyspride-4505069235) | [li] YouTube scriptwriter, Surat-only |
+| 39 | 32 | Weak Fit | Sr Content Writer | Moon Technolabs | ✓ Remote | Dec 29 | [Apply](https://in.linkedin.com/jobs/view/sr-content-writer-at-moon-technolabs-4505065816) | [li] sr content writer, tech vendor |
+| 40 | 32 | Weak Fit | Senior Content Writer | Coceptual Media | ✓ Remote | Dec 28 | [Apply](https://in.linkedin.com/jobs/view/senior-content-writer-at-coceptual-media-4504795468) | [li] senior content writer, Dehradun agency |
+| 41 | 32 | Weak Fit | Technical Writer | iConsultera | ? India | Dec 28 | [Apply]() | [fh] technical writer, location unstated |
+| 42 | 32 | Weak Fit | Digital Copywriter | Nuance Consultancy | ⚠ Mumbai | Dec 29 | [Apply]() | [fh] digital copywriter, consultancy |
+| 43 | 30 | Weak Fit | Compliance Analyst, Staff A-2 | Blackbaud India | ✓ Hyderabad | Dec 28 | [Apply](https://in.linkedin.com/jobs/view/compliance-analyst-staff-a-2-at-blackbaud-india-4505588580) | [li] compliance analyst, Blackbaud |
+| 44 | 30 | Weak Fit | Senior Associate - Research | HSBC | ✓ Bengaluru | Dec 28 | [Apply](https://in.linkedin.com/jobs/view/senior-associate-research-at-hsbc-4506803533) | [li] senior associate research, HSBC finance |
+| 45 | 30 | Weak Fit | Junior Content Writer – EdTech / Education | BrandMind | ⚠ Gurugram | Dec 29 | [Apply]() | [fh] junior content writer, edtech |
+| 46 | 30 | Weak Fit | Finance Content Writer | RMoney | ⚠ Noida | Dec 28 | [Apply]() | [fh] finance content writer, Noida |
+| 47 | 28 | Poor Fit | Content Writer | Logelite Private Limited | ✓ Remote | Dec 29 | [Apply](https://in.linkedin.com/jobs/view/content-writer-at-logelite-private-limited-4505053383) | [li] content writer, digital agency Lucknow |
+| 48 | 28 | Poor Fit | Content Writer (English & Hindi) | Omninet Technologies Pvt. Ltd | ✓ Remote | Dec 29 | [Apply](https://in.linkedin.com/jobs/view/content-writer-english-hindi-at-omninet-technologies-pvt-ltd-4505876193) | [li] content writer EN/Hindi, Lucknow |
+| 49 | 28 | Poor Fit | Content Writer in Mumbai | Simit Bhagat Studios | ✓ Remote | Dec 29 | [Apply](https://in.linkedin.com/jobs/view/content-writer-in-mumbai-at-simit-bhagat-studios-4506891049) | [li] content writer, Mumbai studio |
+| 50 | 28 | Poor Fit | English Content Writer | Fox Digital Techno Services | ✓ Remote | Dec 29 | [Apply](https://in.linkedin.com/jobs/view/english-content-writer-at-fox-digital-techno-services-4505049881) | [li] English content writer, Salem |
+| 51 | 28 | Poor Fit | Medical Content Writer | DrPlus Private Limited | ✓ Remote | Dec 29 | [Apply](https://www.linkedin.com/jobs/view/4505851196) | [li] medical content writer, health |
+| 52 | 28 | Poor Fit | Content Writer | Jigrain | ✓ Remote | Dec 29 | [Apply](https://in.linkedin.com/jobs/view/content-writer-at-jigrain-4505069222) | [li] content writer, Jigrain |
+| 53 | 28 | Poor Fit | Copy & Content Writer | Scrabble & Jigsaw | ✓ Bengaluru | Dec 28 | [Apply]() | [fh] copy & content writer, Bangalore |
+| 54 | 28 | Poor Fit | Copywriter | Speshally.nhs | ⚠ Mumbai | Dec 29 | [Apply]() | [fh] copywriter, Mumbai |
+| 55 | 26 | Poor Fit | Content Writer | PriceSenz | ✓ Remote | Dec 28 | [Apply](https://in.linkedin.com/jobs/view/content-writer-at-pricesenz-4505564938) | [li] content writer, Kochi |
+| 56 | 26 | Poor Fit | Regulatory Affairs Associate | Dr. Reddy's Laboratories | ✓ Hyderabad | Dec 28 | [Apply](https://in.linkedin.com/jobs/view/regulatory-affairs-associate-at-dr-reddy-s-laboratories-4506814562) | [li] regulatory affairs associate, pharma |
+| 57 | 26 | Poor Fit | Content Writer - SEO,GEO,AEO | LG Home Comfort | ⚠ Mumbai | Dec 29 | [Apply]() | [fh] SEO/GEO/AEO content writer, brand |
+| 58 | 26 | Poor Fit | Content Writer | Rohnium | ⚠ Guindy | Dec 28 | [Apply]() | [fh] content writer, Chennai suburb |
+| 59 | 24 | Poor Fit | Video Editor - Content Associate WFO | BrightCHAMPS | ✓ Remote | Dec 29 | [Apply](https://in.linkedin.com/jobs/view/video-editor-content-associate-wfo-at-brightchamps-4505066163) | [li] video editor, WFO content associate |
+| 60 | 24 | Poor Fit | AI Video Creator & Video Editor | TMRW House of Brands | ✓ Hyderabad | Dec 29 | [Apply](https://in.linkedin.com/jobs/view/ai-video-creator-video-editor-at-tmrw-house-of-brands-4505063341) | [li] AI video creator/editor, craft role |
+| 61 | 24 | Poor Fit | Video Editor & AI Creative Specialist | Blacksheep Advertising | ✓ Hyderabad | Dec 29 | [Apply](https://in.linkedin.com/jobs/view/video-editor-ai-creative-specialist-at-blacksheep-advertising-4504781703) | [li] video editor & AI creative, ad agency |
+| 62 | 24 | Poor Fit | AI Video Creator & Editor | Nobero | ✓ Hyderabad | Dec 29 | [Apply](https://in.linkedin.com/jobs/view/ai-video-creator-editor-at-nobero-4505060532) | [li] AI video creator & editor, craft |
+| 63 | 24 | Poor Fit | Product Analyst - II | Lokal | ✓ Bengaluru | Dec 29 | [Apply](https://in.linkedin.com/jobs/view/product-analyst-ii-at-lokal-4507027257) | [li] product analyst II, tech product |
+| 64 | 24 | Poor Fit | Content Writing (Performance Marketing) | Brandshark | ✓ Bengaluru | Dec 28 | [Apply](https://in.linkedin.com/jobs/view/content-writing-performance-marketing-at-brandshark-4504795495) | [li] content writing, performance marketing |
+| 65 | 24 | Poor Fit | Assistant Vice President- Regulatory Reporting | HSBC | ✓ Bengaluru | Dec 28 | [Apply](https://in.linkedin.com/jobs/view/assistant-vice-president-regulatory-reporting-at-hsbc-4506802530) | [li] AVP regulatory reporting, HSBC |
+| 66 | 24 | Poor Fit | Copywriter - Social Media | The Brand Saloon | ⚠ Mumbai | Dec 28 | [Apply]() | [fh] social media copywriter, ad agency |
+| 67 | 22 | Poor Fit | Data Analyst | Green Software Tech | ✓ Remote | Dec 29 | [Apply]() | [fh] data analyst, remote |
+| 68 | 22 | Poor Fit | Content Writer Internship | REACHARYA | ✓ Remote | Dec 28 | [Apply]() | [fh] content writer internship, remote |
+| 69 | 22 | Poor Fit | AI Video Editor | California Burrito | ✓ Bengaluru | Dec 29 | [Apply](https://in.linkedin.com/jobs/view/ai-video-editor-at-california-burrito-4505848214) | [li] AI video editor, brand creative |
+| 70 | 22 | Poor Fit | Copy Writing Intern | Famyo | ✓ Bengaluru | Dec 29 | [Apply](https://in.linkedin.com/jobs/view/copy-writing-intern-at-famyo-4505068317) | [li] copy writing intern, entry-level |
+| 71 | 22 | Poor Fit | AI Video Editor | Zee labs | ✓ Bengaluru | Dec 28 | [Apply](https://in.linkedin.com/jobs/view/ai-video-editor-at-zee-labs-4505010496) | [li] AI video editor, craft role |
+| 72 | 20 | Poor Fit | Video Editor | Amratpal A Vision | ✓ Remote | Dec 28 | [Apply](https://in.linkedin.com/jobs/view/video-editor-at-amratpal-a-vision-4504793960) | [li] video editor, craft role |
+| 73 | 20 | Poor Fit | Information Security Analyst | Experian | ✓ Hyderabad | Dec 29 | [Apply](https://in.linkedin.com/jobs/view/information-security-analyst-at-experian-4499240590) | [li] information security analyst, practitioner |
+| 74 | 20 | Poor Fit | GMS-Senior-Social Engineering Defence Analyst | EY | ✓ Hyderabad | Dec 29 | [Apply](https://in.linkedin.com/jobs/view/gms-senior-social-engineering-defence-analyst-at-ey-4505070716) | [li] social engineering defence analyst, security |
+| 75 | 20 | Poor Fit | Junior videographer cum editor | Asha Sweet Center | ✓ Bengaluru | Dec 29 | [Apply](https://in.linkedin.com/jobs/view/junior-videographer-cum-editor-at-asha-sweet-center-4505059641) | [li] junior videographer-cum-editor, craft |
+| 76 | 20 | Poor Fit | Content Writer-Marathi | sugar.fit | ✓ Bengaluru | Dec 28 | [Apply](https://in.linkedin.com/jobs/view/content-writer-marathi-at-sugar-fit-4505585236) | [li] content writer Marathi, health brand |
+| 77 | 20 | Poor Fit | Assistant Manager – BIS & Medical Device regulatory Services | Corpseed | ⚠ Noida | Dec 29 | [Apply]() | [fh] BIS/medical device regulatory, consulting |
+| 78 | 18 | Poor Fit | Senior Data Analyst(Pharmaceutical) | Space Inventive | ✓ Remote | Dec 29 | [Apply](https://in.linkedin.com/jobs/view/senior-data-analyst-pharmaceutical-at-space-inventive-4505865806) | [li] senior data analyst, pharma |
+| 79 | 18 | Poor Fit | Video Editor Intern | Techsnap | ✓ Hyderabad | Dec 28 | [Apply](https://in.linkedin.com/jobs/view/video-editor-intern-at-techsnap-4504793804) | [li] video editor intern, craft |
+| 80 | 18 | Poor Fit | Field Tech Analyst | NTT DATA | ? India | Dec 28 | [Apply]() | [fh] field tech analyst, IT services |
+| 81 | 18 | Poor Fit | Field Tech Analyst | careers.nttdata.com | ? India | Dec 28 | [Apply]() | [fh] field tech analyst, NTT DATA careers |
+| 82 | 18 | Poor Fit | Business Analyst - Experience in Insurance Sector | FUZIXEL TECHNOLOGIES PRIVATE LIMITED | ⚠ Pune Division | Dec 29 | [Apply]() | [fh] business analyst, insurance |
+| 83 | 18 | Poor Fit | Graphic Designer and Video Editor | CitizenEarth | ⚠ Gurugram | Dec 29 | [Apply]() | [fh] graphic designer & video editor |
+| 84 | 18 | Poor Fit | Copywriter Intern | Let's Build Brands | ⚠ Hauz Khas | Dec 28 | [Apply]() | [fh] copywriter intern, ad agency |
+| 85 | 12 | Poor Fit | Senior Investment Analyst - Equity Research | Market Sentiment | ✓ Bengaluru | Dec 29 | [Apply]() | [fh] investment analyst, equity research |
+| 86 | 12 | Poor Fit | Quality Analyst (BPO) | Thoth AI | ⚠ Pasig | Dec 28 | [Apply]() | [fh] quality analyst BPO, Philippines |
+| 87 | 10 | Poor Fit | Sales Development Manager - Biopharma & Life Science Research ( Blr/ Mumbai) | Danaher Corporation | ✓ Bengaluru | Dec 29 | [Apply]() | [fh] sales, biopharma life sciences |
+
+**Snapshot:** 0 Strong Fit · 8 Good Fit · 10 Moderate Fit · 28 Weak Fit · 41 Poor Fit (62 linkedin / 25 freehire)
+**Top pick:** #1 Multimedia Journalist, AIM (68, ✓ Bengaluru) - also #2 Senior Manager / Principal, Data Governance & Responsible AI, Athena Infonomics (66, ✓ Remote) and #3 Executive Editor- Business, Jagran New Media (66, ✓ Remote).
 ## December 28, 2026
 
 **Source:** LinkedIn jobs-guest (`linkedin-search` CLI): 25 keywords x 3 locations (remote / Hyderabad / Bengaluru) + freehire public API: India

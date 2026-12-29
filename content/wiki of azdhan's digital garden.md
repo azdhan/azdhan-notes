@@ -274,7 +274,7 @@ Long notes that explain one subject from the start.
 - [[vocab, terms & phrases]]
 - [[QUOTES to remember and recall]]
 - [[Quotes from Why Men Don't Listen and Women Can't Read Maps_ How We're Different and What to Do About it]]
-- [[mating in captivity notes]]
+- [[mating in captivity]]
 - [[The Beginning of Infinity - Explanations That Transformed the World by David Deutsch]]
 - [[book notes and longform notes]]
 - [[the great read list]]
