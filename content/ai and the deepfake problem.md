@@ -30,8 +30,12 @@
 21. ARRESTS: Bihar man is [arrested](https://www.hindustantimes.com/india-news/bihar-man-held-for-creating-ai-deepfake-of-president-pm-cyber-case-registered-101767422289040-amp.html) for deepfaking modi and murmu and someone else from 2 years ago also got arrested for rashmika mandanna deefakes?
 22. politician chidambaram [fell](https://x.com/i/trending/2007122783503847825) for AI gen images
 
+
+# ai deepfake political ads 
+- [list](https://x.com/zoo_bear/status/2137162027122688120?wN=F6r9Ktk_yigRxfwxBjs) by zubair | there is a company as well that is running 
+- There are institutions in Sri Lanka that are [teaching](https://x.com/pranesh/status/2138152170595963048?EC=IVS-N3qxzP-o_Eqx-lk) courses on hate mongering stuff online against british. who is paying? 
 # interesting stuff 
 1. one minute[ short film](https://x.com/bymaximise/status/2019822220407894360?s=20) on AI and deepfake trust. 
 # undone stories 
 1. [[Who Owns and Regualtes Unreal Deepfake Synthetic Identities]]
-2. 
+

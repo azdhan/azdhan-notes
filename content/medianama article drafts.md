@@ -1,4 +1,139 @@
- **# Meta’s API link to Sahyog Portal brought average takedown time under two hours: Its affidavit in Madras HC
+# MeitY's online safety consultation proposes new tiered takedown grievances and no prior hearing for 'unverified' users.  
+
+Access a copy of the consultation paper here: [PDF](https://static.mygov.in/innovateindia/2026/12/24/mygov-999999999228200913.pdf) and [OCR-ed text file](https://www.medianama.com/wp-content/uploads/2026/12/online-safety-regualtions-original-OCR-complete-Copy.txt)
+
+The Ministry of Electronics and Information Technology (MeitY)'s [Consultation Paper on Online Safety in India](https://innovateindia.mygov.in/online-safety/) proposes a complaint-based framework for online harms, while defining the harmful content and imposing a well-defined obligations on online service providers (OSPs), and provide effective and timely remedies. Rather than leaving grievances at the platform-level under the existing intermediary framework of the Information Technology Act, 2000 (IT Act), the paper paper proposes a online safety framework around them.
+
+For content takedowns, the paper proposes a decentralised grievance mechanism. A user would approach the OSP or the intermediary platform first, then a State-level mechanism, then a national-level mechanism, and finally the High Court. 
+
+However, for serious harms such as deepfakes and non-consensual intimate imagery, the process starts with a preliminary assessment at the platform-level, after which the information is removed immediately. But, the paper doesn't specify the exact threshold for the timeframes for the assessment or the removal. It could mean that the current timelines under the IT Rules might apply. 
+
+For other harmful activities, only a verified user gets a chance to respond before the takedown determination, while an unverified user faces immediate takedown. The core details, like removal procedures, standards for verification, and how to handle false or frivolous complaints, are deferred to codes of practice that are not yet defined. An Online Safety Fund, part-financed by penalties under the proposed law, would support the system, as per the proposed online safety draft.
+
+Meanwhile, the annexed report, the March 2026 report of Parliament's Committee on the Empowerment of Women on cyber crimes and the cyber safety of women ([PDF](https://sansad.in/getFile/app/lsscommittee/Empowerment%20of%20Women/18_Empowerment_of_Women_4.pdf?source=app)), recommends expanding the Sahyog portal in four ways:
+
+- beyond takedown notices to law-enforcement data requests;
+- beyond social media intermediaries to messaging, dating, cloud and virtual-asset platforms;
+- AI-based detection feeding takedowns; and
+- strict enforceable timelines backed by dashboards for monitoring compliance and penalties.
+
+These are the committee's recommendations, reproduced in the consultation paper's annexure and not direct proposals in MeitY's consultation paper
+
+***The consultation is open for public feedback.** Comments and recommendations should be submitted by January 31, 2027, to MeitY at https://innovateindia.mygov.in/online-safety/ or via email to [onlinesafety@gov.in](mailto:onlinesafety@gov.in). Readers who would like share a copy of their submission with MediaNama can also send them to us at [nikhil@medianama.com](mailto:nikhil@medianama.com).*
+
+  **What MeitY's paper proposes on takedowns and user grievances**
+
+The paper proposes recognising online harmful behaviour distinct from conduct already found to be criminal, so users can initiate complaints with OSPs and the framework can define the harms, place well-defined obligations and provide "effective and timely remedies". It also set the additional OSP duties, including a senior contact for authorities and grievances, preservation of information in machine-readable form, and timely cooperation with law enforcement. 
+
+**What exists today**
+
+Under the current IT Rules, the platform's Grievance Officer must acknowledge a complaint within 24 hours and resolve it within seven days and specified removal complaints must be resolved within 36 hours, and a complaint by an individual about prima facie nudity, sexual acts, impersonation or morphed images must trigger removal measures within two hours. Removed content and associated records must be preserved for 180 days for investigation (Rule 3(1)(g)).
+
+An aggrieved person can appeal a Grievance Officer's decision to a Grievance Appellate Committee within 30 days; the committee is to endeavour to resolve the appeal within 30 calendar days, its order must be complied with, and a compliance report must be uploaded (Rule 3A). The Rules provide no further appeal, which is why the IT minister pointed aggrieved users to the [constitutional courts](https://www.medianama.com/2023/04/223-grievance-appellate-committee-appeal-it-rules/).
+
+**What the paper proposes**
+
+After the platform-level grievance reporting, the user can approach the state-level mechanism, then a national-level mechanism, then the High Court is proposed. But, the paper doesn't clarify whether this system would replace current GACs or sit beside them. 
+
+The new proposed mechanism is:
+
+- **Tier 1 (online service provider):** Complaints are first handled directly by the platform. The paper says OSPs "have to invest in addressing the concerns and grievances of their users", but it sets no timeline or outcome share for this tier. 
+- **Tier 2 (State-level mechanism):** If grievances are not addressed at the OSP/platform-level, users can escalate to a State-level mechanism, which the paper calls "crucial" and says must be "as close as possible to citizens". Larger States would need a mechanism below the State level and wants the platforms to designate State-level Grievance Redressal Officer.
+- **Tier 3 (Central authority):** If citizens do not get their grievances addressed at the State level, or are unsatisfied with the redressal, a national-level mechanism should redress them effectively. The diagrams name this tier the Central-level Grievance Redressal Authority. The paper does not specify its composition or how its members would be appointed.
+- **Judicial appeal:** Parties still unsatisfied after the national tier can approach the High Court, shown as the final step in both of Section 19's diagrams.
+
+Meanwhile, as discussed above, for serious cases like, child abuse, digital arrest, sextortion, non-consensual intimate images and deepfakes, the paper's serious-harms diagram has the OSP "make a preliminary assessment", which "may report to LEA" [law enforcement agency], after which the information is "removed immediately.
+
+**Unverified users gets immediate takedowns without a hearing**
+
+Under the proposed online safety draft, a verified user is shown getting a "chance to respond" before the platform makes a takedown determination. If the user is satisfied, the matter ends, and if not, it escalates to the State-level officer, the Central-level authority and then the chance to approach High Courts. 
+
+However, an unverified user gets a straight "immediate takedown", with no chance to be heard before the content removal. The paper does not clarify whether such a user can contest the removal after the verification post-takedown and receive reasons behind censorship, or get the content restored if user challenges.
+
+The paper argues that it protects pseudonyms and says that "verification does not mean that a person should only use the real name." Nonetheless, the actual verification standards to a future code of practice, so how verification would work (mobile number, government ID, or something else) is undefined at this stage and could be clarified by code of conduct rules in the future.
+
+  **The annexed parliamentary committee report's push to expand Sahyog**
+
+The paper annexes the Fourth Report of the Committee on the Empowerment of Women (2025–26) on cyber crimes and the cyber safety of women. In that report, its acknowledges the Sahyog portal's facilitator duty under the IT Act. Then the committee would widen that single-purpose facilitator access in four directions. These are the committee's recommendations, annexed to MeitY's paper are: 
+
+**1. Beyond takedowns, towards law-enforcement data requests.** Sahyog would carry requests for information about users, not only orders to remove content. That is a different kind of state power. Section 79(3)(b) works by threatening an intermediary's safe harbour if it does not remove or disable access to unlawful information; a data request instead compels disclosure about a person, which the existing Rules handle separately, under Rule 3(1)(j), through a written order stating its purpose. 
+
+The Ministry of Home Affairs (MHA) describes them as an upcoming phase, while MeitY's submission describes Sahyog in the present tense as enabling "structured unlawful content removal notices and data access requests", with agencies able to lodge first information reports (FIRs) against intermediaries that do not comply. The Hindustan Times had already [reported](https://www.hindustantimes.com/india-news/sahyog-2-0-to-enable-user-data-requests-panel-report-101774293034572.html) in March 2026, based on the committee's report, that the government was considering this expansion.
+
+> "**In the upcoming phase,** the platform is proposed to be augmented with functionalities enabling LEAs to submit data requisition requests to ESPs in a structured and streamlined manner. This enhancement is aimed at minimizing procedural delays and expediting lawful data access for investigation and prosecution of cybercrime cases."
+> – Committee on the Empowerment of Women, Fourth Report, annexed to the consultation paper
+
+**2. Beyond social media: messaging and dating platforms are included.** The report notes that every emerging intermediary category would have to plug into the same compliance channel built for social-media takedowns. That includes services where communication is private, end-to-end encrypted, and/or not public speech at all. 
+
+The parliament report does not clarify how content takedown would happen on a messaging service, or what a dating app should disclose, or how a cloud provider or a "virtual asset service provider" fits a criteria that is originally written for a public post/speech.
+
+> "All major and emerging Intermediaries, including social media companies, messaging services, cloud platforms, dating apps, and Virtual Asset Service Providers, must be mandated to integrate their systems with Sahyog for seamless, time-bound compliance."
+> – Committee on the Empowerment of Women, Fourth Report, annexed to the consultation paper
+
+**3. AI detection, scaled up on top of the AI platforms already run.**  The committee wants MeitY  and MHA to expand the Proactive Monitoring Tool, which is a machine-learning classification, severity scoring, age estimation and secure image-hash repositories, built for child sexual exploitative and abuse material (CSEAM) and to wire it into the National Cybercrime Reporting Portal so alerts trigger takedown and investigation immediately. 
+
+It also wants a specialised central infrastructure for deepfake verification as well. Meanwhile, platforms already use AI-systems to recognise the illegal/harmful content as Meta told the Madras High Court. The social media giant said it uses artificial intelligence and machine learning to remove violating content, actions identical re-uploads and future copies, and deploys automated tools against child sexual abuse material, through what it called "[enhanced internal automation](https://www.medianama.com/2026/12/223-meta-api-sahyog-portal-takedown-time-2hrs/)". 
+
+The parliamentary report also argues that that there is no "developed mechanism to scrutinise platforms' algorithmic profiling and amplification of synthetic content, and users have minimal transparency and no meaningful remedy".
+
+> "The Committee further recommend that this enhanced tool be integrated with the National Cybercrime Reporting Portal and law-enforcement workflows to ensure real-time alerts, faster assessment of incoming reports, and immediate initiation of takedown and investigation procedures."
+> – Committee on the Empowerment of Women, Fourth Report, annexed to the consultation paper
+
+**4. Timelines backed by penalties and dashboards for monitoring.**  The committee also recorded at its sitting that a takedown time of 36–72 hours was too long and should preferably fall below 36 hours, and asked for onboarding of all intermediaries on Sahyog, proactive blocking with StopNCII-like tools, monthly takedown reports, regional-language support through BHASHINI and Digital Investigation Support Centres as well in all States and Union Territories, and gender-segregated grievance data from the Grievance Appellate Committees (GACs).
+
+> "The Committee recommend that MeitY establish clearly enforceable timelines, automated compliance dashboards, and financial or legal penalties for non-compliance in the removal of harmful content affecting women and children."
+> – Committee on the Empowerment of Women, Fourth Report, annexed to the consultation paper
+
+ **The current censorship scale**
+
+That expansion would widen a system whose scale has already been revealed several times, in different numbers and at different points, including inside this paper:
+
+- **16,484 links, illegal content, apps and websites** had been taken down through Sahyog till July 31, 2025, MHA told the committee and also clarified that no action had been initiated against intermediaries so far for failing to remove the flagged content.
+- **About 1.95 lakh items flagged in five months**, at roughly one blocking order every 68 seconds, [The Indian Express reported](https://indianexpress.com/article/business/india-social-media-blocking-orders-sahyog-portal-10837791/) in August 2026.
+- **[190,633 URLs](https://www.medianama.com/2026/11/223-gujarat-police-one-url-every-six-minutes-sahyog/)** covered by 5,358 Gujarat Police notices over two years, about one URL every six minutes.
+- **About 16,000 police stations** have [access to the portal](https://www.medianama.com/2026/05/223-event-report-it-rules-future-of-online-speech-in-india/), according to MHA's submission to the Gujarat High Court, discussed at MediaNama's November discussion.
+
+Sahyog portal that facilitates the takedown notices has become a high-volume channel for censorship, while its operator, I4C, [says it holds no records](https://www.medianama.com/2026/10/223-i4c-sahyog-portal-takedown-records-rti/) of notices, actions or outcomes because its role is "limited to facilitation". Journalists and creators have separately flagged [keyword-based restrictions](https://www.medianama.com/2026/12/223-shadow-bans-takedowns-journalists-content-creators-platform-censorship/) on Meta's platforms, and whether the government requested them remains unclarified. 
+
+  **AI deepfakes behind for faster takedowns requests**
+
+The committee's push for faster takedowns stems from the  AI deepfake pornography, synthetic explicit content and AI-enabled impersonation.  The report acknowledged that it has "greatly complicated detection, takedown, and forensic tracking", while offenders increasingly use encrypted platforms, virtual private networks (VPNs), spoofed identities, virtual numbers and dark-web infrastructure, making the law enforcement difficult. 
+
+> "The Committee observe that new-generation technologies such as Generative AI, IoT devices, machine learning, and 5G, while leapfrogging ease of life, have created sophisticated avenues for exploitation as well. Deepfake pornography, synthetic explicit content, and AI-enabled impersonation have greatly complicated detection, takedown, and forensic tracking. Offenders increasingly leverage encrypted platforms, VPNs, cloud servers, spoofed identities, virtual numbers, and dark web infrastructure, making attribution and investigation more challenging. These rapidly evolving technological complexities always outpace regulatory, investigative, and institutional capacities and pose compelling challenges." – Committee on the Empowerment of Women, Fourth Report
+
+**MHA to come up with SOP for standardising takedowns related to child and women**
+
+The committee also found that police "often hesitate to register women-related cybercrimes due to technical unfamiliarity or jurisdictional confusion". 
+
+Addressing such issues, the report noted that MHA is formulating a national standard operating procedure (SOP) for reporting, investigation, evidence collection and takedown in crimes against women and children. The committee wants it to prescribe "a standard 24-hour timeline for initiating takedown requests through SAHYOG, especially in cases where continued online availability exacerbates harm to the woman". This SOP would address all state police and law enforcement officials as well, it noted. 
+ 
+It further said: 
+- **Remove intimate and sexual content at near-immediate speed.** Content involving intimate-image abuse, impersonation, CSAM/CSEAM and malicious deepfakes should get "the highest priority" and be removed "at the earliest upon detection or reporting". The committee also finds it "worrisome that foreign platforms often fail to comply promptly with takedown requests, even in cases involving women, thereby prolonging victim distress and enabling further dissemination of harmful content".
+- **Auditing of platforms and police:** The SOP must mandate "periodic compliance audits, district-wise performance dashboards, and reporting of pendency, takedown timelines, and prosecution progress", plus a grievance escalation route for victims when police stations fail to act. MeitY, in turn, should audit major platforms and impose penalties or initiate proceedings under Rule 7 of the IT Rules where compliance gaps appear.
+
+> "The SOP must, therefore, explicitly mandate same-day registration of complaints involving NCII, deepfake pornography, stalking, impersonation, and CSAM, irrespective of territorial jurisdiction. Such cases must be immediately categorised as “urgent” and escalated to district cyber cells. The Committee also find it imperative that the SOP prescribe a standard 24-hour timeline for initiating takedown requests through SAHYOG, especially in cases where continued online availability exacerbates harm to the woman."
+> – Committee on the Empowerment of Women, Fourth Report, annexed to the consultation paper
+
+While the scale and speed is also required to curb the spread of the harmful content further, it comes with a free speech trade off. For instance, a three-hour window might be necessary in a genuinely time-sensitive setting such as an [election silence period](https://www.medianama.com/2026/04/223-2019-election-code-ethics-india-3hr-content-takedown-mandate/), TechNiti founder Snehashish Ghosh has argued, but former MeitY official Rakesh Maheshwari argued in [MediaNama's discussion on IT Rules ](https://www.medianama.com/2026/05/223-event-report-it-rules-future-of-online-speech-in-india/)that "simply sharing a URL and asserting that it is unlawful is not good enough". We are yet to how MHA will frame its SOP that would preserve the free speech. 
+
+Challenging such unreasonable censorship, Indian Youth Congress has approached the Delhi High Court challenging Rule 4(4) of IT Rules. It argued that the API link and three-hour deadline "[leave no scope for any human examination of individual items](https://www.medianama.com/2026/11/223-youth-congress-delhi-hc-meta-rahul-gandhis/)", and similarly, LiveLaw challenged its reels being [blocked within 15 minutes](https://www.medianama.com/2026/11/223-delhi-hc-livelaws-content-blocking-it-rules/) of upload. 
+
+  **MHA's new takedown system could run parallel to Sahyog portal**
+
+The annexed report also records government systems that could run alongside Sahyog, without stating how they would be connected-- if at all. MHA said it is standardising the Internet Crime Against Children Child Online Protection System (ICACCOPS) across all States and Union Territories, in collaboration with social media platforms integrated with the International Centre for Missing & Exploited Children, 
+
+To strengthen detection and takedown of child sexual exploitative and abuse material nationwide, in the annexed report MHA said it is standardising the Internet Crime Against Children Child Online Protection System (ICACCOPS) across all States and Union Territories, in collaboration with social media platforms integrated with the International Centre for Missing & Exploited Children. 
+
+If created and implemented, could run alongside Sahyog portal. However, the paper never says whether ICACCOPS feeds into Sahyog or runs parallel to it. Samanvaya, I4C's coordination platform, already [shares](https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2287674&reg=48&lang=2) suspect information including names, addresses, bank details and SIM/IMEI data between States, with mapping through the Pratibimb module
+
+The committee also wants police coordination moved off informal channels entirely. It asked for the "uniform integration of AI-based alerts into the SAHYOG and JCCT [Joint Cyber Crime Coordination Team] ecosystems so that actionable intelligence reach States immediately rather than through disarrayed channels such as informal WhatsApp groups, which lack traceability and accountability".
+
+**Also read:**
+- [Meta's API link to Sahyog Portal brought content takedown time to under 2 hrs](https://www.medianama.com/2026/12/223-meta-api-sahyog-portal-takedown-time-2hrs/)
+- [How India's content takedown framework was built](https://www.medianama.com/2026/04/223-indias-content-takedown-framework-built-gone-wrong-nama/) 
+
+ 
+ **# Meta’s API link to Sahyog Portal brought average takedown time under two hours: Its affidavit in Madras HC
 
 Meta has told the Madras High Court that it has set up an API integration linking the Ministry of Home Affair’s (MHA) Sahyog Portal directly to its systems, and that it acts on content-removal requests filed through the portal in about 1.7 to 1.8 hours on average using their “enhanced internal automation”
 

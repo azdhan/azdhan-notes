@@ -39,6 +39,8 @@ nothing has yet been said that hasnt been said - a roman poet
 - I divide my officers into four groups. There are clever, diligent, stupid, and lazy officers. Usually two characteristics are combined. Some are clever and diligent – their place is the General Staff. The next lot are stupid and lazy – they make up ninety percent of every army and are suited to routine duties. Anyone who is both clever and lazy is qualified for the highest leadership duties, because he possesses the intellectual clarity and the composure necessary for difficult decisions. One must beware of anyone who is stupid and diligent – he must not be entrusted with any responsibility because he will always cause only mischief. -  [Kurt von Hammerstein-Equord](https://rationalwiki.org/wiki/Hanlon's_razor#cite_note-9) 
 - Two things are infinite, the universe and human stupidity, and I am not yet completely sure about the universe.-  [Albert Einstein](https://rationalwiki.org/wiki/Albert_Einstein "Albert Einstein") 
 
+"Study hard so that you can master technology, which allows us to master nature. Remember that the Revolution is what is important, and each one of us, alone, is worth nothing. Above all, always be capable of feeling deeply any injustice committed against anyone, anywhere in the world. This is the most beautiful quality in a revolutionary." -- che guvera in a [letter](https://x.com/ShephaliBhatt/status/2138118654852309480?Ki=B6GUthqGrDMdoXqQZiE) to his kids 
+
 # life / love / tragedy 
  The salvation of man is through love and in love -- vicktor frankl 
 
