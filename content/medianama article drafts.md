@@ -1,3 +1,85 @@
+# MeitY's Online Safety paper proposes 'all information' retention and seeks data and technical assistance from DNS and VPN providers. 
+
+Access a copy of the consultation paper here: [PDF](https://static.mygov.in/innovateindia/2026/12/24/mygov-999999999228200913.pdf) and [OCR-ed text file](https://www.medianama.com/wp-content/uploads/2026/12/online-safety-regualtions-original-OCR-complete-Copy.txt)
+
+The Ministry of Electronics and Information Technology (MeitY)'s [Consultation Paper on Online Safety in India](https://innovateindia.mygov.in/online-safety/), released on December 24, 2026, proposes that every online service provider (OSP) preserve and retain all information in machine-readable form and cooperate with law enforcement, including by giving timely access to data.
+
+On top of these, the paper further adds service-provider-specific duties for Virtual private network (VPN) and Domain name service (DNS) providers. Under this, only VPNs would have to register with the government and both VPNs and DNS companies would have to furnish data to the Indian government and provide technical assistance to law enforcement officials for "investigations and prosecutions or where necessary or expedient on grounds of national security, defence of India and public order."
+
+However, the paper does not state what categories of information must be retained mandatorily, for how long and under what conditions and who may obtain them and the rules or safeguards that should guide the data fetching procedure.
+
+***The consultation is open for public feedback.** Comments and recommendations should be submitted by January 31, 2027, to MeitY at [Consultation Paper on Online Safety – Innovate India](https://innovateindia.mygov.in/online-safety/) or via email to [onlinesafety@gov.in](mailto:onlinesafety@gov.in). Readers who would like to share a copy of their submission with MediaNama can also send them to us at [nikhil@medianama.com](mailto:nikhil@medianama.com).*
+
+**Data retention 'responsibilities' for online service providers**
+
+Under the responsibilities of online service providers, the paper's general duties include:
+
+- **Routine retention:** every OSP must "preserve and retain all information in a machine-readable manner."
+- **Providing data on request:** OSPs further separately requires cooperation that includes timely access to data for investigation purposes. It does not state whose request triggers access, in what form, or within what timeline the OSPs should respond to the data access requests.
+- **Technical assistance:** the same clause also requires broad and vague "all technical cooperation, support and assistance" for investigations and prosecution purposes. 
+
+**What data fetching exists currently under IT Act:**
+
+That general wording is wider than the retention power that already exists in the Information Technology Act, 2000 (IT Act). [Section 67C(1) of the IT Act](https://indiacode.gov.in/server/api/core/bitstreams/770a7d02-48f2-4274-bab9-10d0f48ee264/content) requires an intermediary to preserve and retain "such information as may be specified" for a duration and in a manner the Central Government prescribes, and Section 67C(2) sets a penalty of up to Rs 25 lakh for intentional or knowing contravention. More importantly, the paper suggests the data fetching of "all information" making it more ambiguous. 
+
+Providing data on a specific request is already governed separately, and more narrowly under the Rule 3(1)(j) of the IT Rules that requires an intermediary, on receipt of an order, to provide information under its control or possession, or assistance, to a lawfully authorised government agency within seventy-two hours, for identity verification, investigation, prosecution or cyber security incidents. 
+
+Similarly, under Rules 3(1) of the IT Rules, it require preservation of removed content and associated records for 180 days for investigation, and retention of registration information for 180 days after cancellation or withdrawal. This consultation paper does not state how its own retention duty would sit alongside the existing requirements. 
+
+The data request can happen under the [Section 94 of the Bharatiya Nagarik Suraksha Sanhita, 2023](https://indiacode.gov.in/server/api/core/bitstreams/73f93470-5f6a-4f0f-bc23-1309e32b9554/content) that lets a court, or a police officer in charge of a station by written or electronic order, require the submission of data to government that may likely to contain digital evidence where it is necessary or desirable for an investigation, inquiry, trial or other proceeding. 
+
+**VPN and DNS providers: registration for VPNs, data assistance for both**
+
+The paper's VPN-specific proposal says users rely on VPNs to hide their identity and location, get around age-verification checks and content restrictions, and evade the safety controls that OSPs build in. It then sets out two duties. 
+
+The government can seek the data in two possible ways: 
+- in the ordinary course of investigations and prosecutions, or
+- whenever the government deems it necessary or expedient for national security, defence or public order.
+
+ Whereas for DNS, the fraud maybe carried out through lookalike web addresses URLs, addressing the [cybersquatting](https://www.cloudflare.com/learning/dns/what-is-cybersquatting/), the paper says citizens searching for government welfare schemes, bank customer care or trusted brands routinely land on lookalike websites registered by fraudsters, and that scamsters squat on misspelt or near-identical domains to deceive consumers, steal banking credentials and extort legitimate businesses. 
+
+> "Businesses and citizens have been victims of issues of misuse of trademarks and identifiers of government and banks by fraudsters. The concerns of phishing and cybersquatting may best be addressed by ensuring that domain name service providers ensure that deceptively similar tradenames and popular names are issued subject to safeguards."– Consultation Paper on Online Safety in India, Section 25
+
+Both VPNs and DNS companies have to furnish data under their control and provide all technical support and assistance for investigations and prosecutions, or where necessary or expedient on national security, defence or public order grounds. Unlike VPN providers, DNS providers are given no registration requirements.
+
+DNS providers also need to establish a "mechanism for receiving and responding to orders of courts and Government in a timely manner to prevent fraud."
+ 
+**What already exists: CERT-In's 2022 directions**
+ 
+The [cybersecurity directions](https://www.medianama.com/2022/04/223-summary-cert-in-cybersecurity-directions/) issued by CERT-In in April 2022 issued under the provision lets the government to call for information and give directions to service providers, intermediaries, data centres and other persons. The Directions state that failure to comply may invite punitive action under section 70B(7), which carries imprisonment of up to one year, a fine of up to Rs 1 crore, or both. They took effect 60 days after issue. 
+
+All covered entities must maintain logs of their ICT systems for a rolling period of 180 days within Indian jurisdiction, and provide them with an incident report or on CERT-In's order. DNS and domain providers are not named in the subscriber-records list that follows, although the generic 180-day log duty is stated for covered entities generally. 
+
+The CERT-In 2022 directions states that data centres, virtual private server (VPS) providers, cloud providers, like Google cloud, and VPN service providers must additionally register seven specified items for each subscriber and have to retain the user data for five-years. 
+
+> "shall be required to register the following accurate information which must be maintained by them for a period of 5 years or longer duration as mandated by the law after any cancellation or withdrawal of the registration as the case may be: 
+> 
+> a. Validated names of subscribers/customers hiring the services
+> b. Period of hire including dates 
+> c. IPs allotted to / being used by the members 
+> d. Email address and IP address and time stamp used at the time of registration / on-boarding 
+> e. Purpose for hiring services 
+> f. Validated address and contact numbers 
+> g. Ownership pattern of the subscribers / customers hiring services"
+> – CERT-In Directions, April 28, 2022, paragraph (v)
+
+However, CERT-In's [FAQs on the Cyber Security Directions, May 2022](https://www.cert-in.org.in/PDF/FAQs_on_CyberSecurityDirections_May2022.pdf) later clarified that enterprise and corporate VPNs are excluded and only VPNs that offers internet proxy-like services to general subscribers are covered. Concerning the data storage jurisdiction, the FAQs say logs may be stored outside India provided the obligation to produce them to CERT-In is met within a undefined "reasonable time." 
+
+**The impact of CERT-In 2022 directions**
+
+After these directions were issued, in June 2022, ExpressVPN and Surfshark [removed their physical VPN servers from India](https://www.medianama.com/2022/06/223-surfshark-expressvpn-exit-india-cybersecurity-directions/), with ExpressVPN saying customers could still obtain an Indian IP address through a virtual location on infrastructure abroad. However, provider with no Indian server can still serve the Indian VPN, like [ExpressVPN's virtual-location](https://www.expressvpn.com/support/knowledge-hub/virtual-server-locations/) servers. 
+
+In response to this, Pune-based SnTHostings [challenged them](https://www.medianama.com/2022/10/223-snthostings-petition-cert-cybersecurity-directions/), alleging they exceeded CERT-In's powers and infringed privacy and business rights. CERT-In later [wrote to VPN companies](https://www.medianama.com/2023/05/223-certin-vpn-providers-notice-cybersecurity-directions/) asking about compliance with the Directions. Whether retained subscriber records helped any specific investigation, CERT-In said in a March 2023 Right to Information response that[ it did not know how many entities had complied](https://www.medianama.com/2023/03/223-rti-cert-in-cybersecurity-directions-compliance-status/) with  [cybersecurity directions](https://www.medianama.com/2022/04/223-summary-cert-in-cybersecurity-directions/) issued by CERT-In in April 2022 and had not sought compliance status from all entities. A few months later CERT-In was [exempted from the Right to Information Act](https://www.medianama.com/2023/11/223-cert-in-rti-act-exemption/).
+
+ In January 2025, reports said Google Play and Apple's App Store had [removed multiple VPN applications in India](https://gadgets360.com/internet/news/google-play-app-store-vpn-applications-removed-report-7410012), including Cloudflare's 1.1.1.1 app, following government orders, and coverage linked the removals to the 2022 Directions. That is a reported removal of apps from stores, not evidence in the material reviewed that VPN use itself, or VPN technology, was banned.
+
+**Also read:**
+
+* [CERT-In notices to VPN providers on compliance](https://www.medianama.com/2023/05/223-certin-vpn-providers-notice-cybersecurity-directions/)
+* [VPN servers removed from India after the 2022 Directions](https://www.medianama.com/2022/06/223-surfshark-expressvpn-exit-india-cybersecurity-directions/)
+ 
+ 
+
 # MeitY's online safety consultation proposes new tiered takedown grievances and no prior hearing for 'unverified' users.  
 
 Access a copy of the consultation paper here: [PDF](https://static.mygov.in/innovateindia/2026/12/24/mygov-999999999228200913.pdf) and [OCR-ed text file](https://www.medianama.com/wp-content/uploads/2026/12/online-safety-regualtions-original-OCR-complete-Copy.txt)
